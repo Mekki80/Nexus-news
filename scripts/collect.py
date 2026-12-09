@@ -1,7 +1,7 @@
 import concurrent.futures, datetime as dt, hashlib, html, json, os, re, sys, urllib.request
 from pathlib import Path
 from difflib import SequenceMatcher
-from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit
+from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit, urljoin
 import feedparser
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'site/data/news.json'
@@ -11,6 +11,27 @@ def clean(s):
  return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', str(s or ''))).split())
 def urlclean(url):
  p=urlsplit(url);return urlunsplit((p.scheme,p.netloc,p.path,urlencode([(k,v) for k,v in parse_qsl(p.query) if not k.startswith('utm_') and k not in ('fbclid','gclid')]),''))
+def image_from_entry(entry, base):
+ # Use publisher-provided RSS thumbnails/enclosures, not arbitrary scraped images.
+ candidates=[]
+ for item in entry.get('media_thumbnail',[]):
+  candidates.append(item.get('url'))
+ for item in entry.get('media_content',[]):
+  if item.get('medium')=='image' or str(item.get('type','')).startswith('image/'):
+   candidates.append(item.get('url'))
+ for item in entry.get('enclosures',[]):
+  if str(item.get('type','')).startswith('image/'):
+   candidates.append(item.get('href') or item.get('url'))
+ for raw in candidates:
+  if not isinstance(raw,str):continue
+  url=urljoin(base,raw.strip())
+  try:
+   parsed=urlsplit(url)
+   host=parsed.hostname or ''
+   if parsed.scheme=='https' and host and not parsed.username and not parsed.password and len(url)<1800 and not (host=='nytimes.com' or host.endswith('.nytimes.com') or host=='nyt.com' or host.endswith('.nyt.com')) and not re.search(r'(?:logo|avatar|pixel|tracking|placeholder|favicon)',parsed.path,re.I):
+    return url
+  except ValueError:continue
+ return None
 def fetch(source):
  try:
   req=urllib.request.Request(source['url'],headers={'User-Agent':'NexusPersonalReader/1.0 (+RSS reader)'})
@@ -24,20 +45,45 @@ def fetch(source):
    timestamp=e.get('published_parsed') or e.get('updated_parsed')
    published=dt.datetime(*timestamp[:6],tzinfo=UTC).isoformat() if timestamp else None
    score=55+15*bool(re.search(r'launch|starship|rocket|ceasefire|sanction|offensive|model|release|rintama|pakote|laukaisu|putin',title,re.I))
-   items.append(dict(id=hashlib.sha256(url.encode()).hexdigest()[:20],title=title,url=url,summary=summary,published=published,source=source['name'],category=source['category'],kind=source.get('kind','media'),score=score,related=[]))
+   image=image_from_entry(e,url)
+   items.append(dict(image=image,id=hashlib.sha256(url.encode()).hexdigest()[:20],title=title,url=url,summary=summary,published=published,source=source['name'],category=source['category'],kind=source.get('kind','media'),score=score,related=[]))
   return items,dict(name=source['name'],category=source['category'],ok=True,count=len(items))
  except Exception as exc:
   return [],dict(name=source['name'],category=source['category'],ok=False,error=type(exc).__name__)
-def norm(title):return ' '.join(re.findall(r'\w+',title.lower()))
+STOP=set('the a an of in on to for with and by at from as is are has have after over says said new latest news this that will its it s about into more what how ja tai on ovat sen se että kanssa mukaan uusi uudet uutiset näin tämä mitä kun miten myös jälkeen'.split())
+def norm(title):return ' '.join(re.findall(r'\w+',title.casefold()))
+def tokens(title):return {w for w in norm(title).split() if w not in STOP and len(w)>1}
+def same_event(a,b):
+ if a['category']!=b['category'] or not a.get('published') or not b.get('published'):return False
+ # Keep official/state claims distinguishable and avoid matching across distant events.
+ try:
+  if abs((dt.datetime.fromisoformat(a['published'])-dt.datetime.fromisoformat(b['published'])).total_seconds())>36*3600:return False
+ except (ValueError,TypeError):return False
+ if (a.get('kind')=='state')!=(b.get('kind')=='state'):return False
+ for key in ('title','fi_title'):
+  if not a.get(key) or not b.get(key):continue
+  x,y=norm(a[key]),norm(b[key]);u,v=tokens(x),tokens(y)
+  if min(len(u),len(v))<3:continue
+  # Different explicit numbers may indicate a distinct mission, model or development.
+  nx,ny=set(re.findall(r'\d+(?:[.,]\d+)?',a[key])),set(re.findall(r'\d+(?:[.,]\d+)?',b[key]))
+  if nx and ny and nx!=ny:continue
+  common=len(u&v); overlap=common/len(u|v)
+  if x==y or (common>=3 and overlap>=.72) or (common>=3 and overlap>=.5 and SequenceMatcher(None,x,y).ratio()>=.87):return True
+ return False
 def group(items):
- for x in items: x['related']=[]
- for i,x in enumerate(items):
-  for y in items[i+1:]:
-   if x['category']!=y['category'] or x['source']==y['source'] or not x['published'] or not y['published']:continue
-   if abs((dt.datetime.fromisoformat(x['published'])-dt.datetime.fromisoformat(y['published'])).total_seconds())>172800:continue
-   if SequenceMatcher(None,norm(x['title']),norm(y['title'])).ratio()>=.78:
-    x['related'].append({k:y[k] for k in ('title','url','source')});y['related'].append({k:x[k] for k in ('title','url','source')})
- for x in items:x['related']=x['related'][:5]
+ # Conservative complete-link grouping prevents a chain of loosely similar headlines.
+ groups=[]
+ for x in items:
+  x['related']=[];x.pop('event_id',None)
+  target=next((g for g in groups if len(g)<12 and all(same_event(x,y) for y in g)),None)
+  if target is None:groups.append([x])
+  else:target.append(x)
+ for members in groups:
+  if len(members)<2:continue
+  event_id=min(x['id'] for x in members)
+  for x in members:
+   x['event_id']=event_id
+   x['related']=[{k:y.get(k) for k in ('id','title','fi_title','url','source','kind','published','fi_summary','summary')} for y in members if y is not x]
 def enrich(items,old,now):
  key=os.environ.get('GEMINI_API_KEY','');model=os.environ.get('GEMINI_MODEL','');state=old.get('ai_usage',{})
  if state.get('day')!=now.date().isoformat():state={'day':now.date().isoformat(),'calls':0}
@@ -90,6 +136,7 @@ def main():
    for x in items:
     prior=byid.get(x['id'],{})
     if not x['published']:x['published']=prior.get('published')
+    if not x.get('image'):x['image']=prior.get('image')
     if prior.get('title')==x['title'] and prior.get('summary')==x['summary']:
      for k in ('fi_title','fi_summary','ai_caution','score'):
       if k in prior:x[k]=prior[k]
