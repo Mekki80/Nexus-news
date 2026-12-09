@@ -202,5 +202,49 @@
     "topic_hint": "robots",
     "url": "https://rss.arxiv.org/rss/cs.RO",
     "limit": 8
+  },
+  {
+    "name": "SpaceX – uutishaku",
+    "category": "space",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=site%3Aspacex.com%20(Starship%20OR%20Falcon%20OR%20Dragon%20OR%20Starlink)&hl=en-US&gl=US&ceid=US%3Aen",
+    "limit": 12
+  },
+  {
+    "name": "JPL – uutishaku",
+    "category": "space",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=site%3Ajpl.nasa.gov%20(Mars%20OR%20spacecraft%20OR%20mission%20OR%20technology)&hl=en-US&gl=US&ceid=US%3Aen",
+    "limit": 12
+  },
+  {
+    "name": "Blue Origin – uutishaku",
+    "category": "space",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=site%3Ablueorigin.com%20(launch%20OR%20engine%20OR%20lunar%20OR%20rocket)&hl=en-US&gl=US&ceid=US%3Aen",
+    "limit": 12
+  },
+  {
+    "name": "Arianespace – uutishaku",
+    "category": "space",
+    "kind": "official",
+    "topic_hint": "europe",
+    "url": "https://news.google.com/rss/search?q=site%3Aarianespace.com%20(launch%20OR%20Ariane%20OR%20satellite)&hl=en-US&gl=US&ceid=US%3Aen",
+    "limit": 12
+  },
+  {
+    "name": "Euroopan avaruusteollisuus – uutishaku",
+    "category": "space",
+    "kind": "official",
+    "topic_hint": "europe",
+    "url": "https://news.google.com/rss/search?q=(site%3Aisaraerospace.com%20OR%20site%3Arfa.space%20OR%20site%3Aandoyaspace.no%20OR%20site%3Asaxavord.com%20OR%20site%3Asscspace.com)%20(launch%20OR%20rocket%20OR%20space)&hl=en-US&gl=US&ceid=US%3Aen",
+    "limit": 12
+  },
+  {
+    "name": "arXiv – astrofysiikka",
+    "category": "space",
+    "kind": "research",
+    "url": "https://rss.arxiv.org/rss/astro-ph.IM",
+    "limit": 8
   }
 ]
