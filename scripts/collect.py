@@ -43,7 +43,9 @@ def enrich(items,old,now):
  if state.get('day')!=now.date().isoformat():state={'day':now.date().isoformat(),'calls':0}
  if not key or not model or os.environ.get('GEMINI_FREE_ONLY')!='true':
   state['status']='configuration_missing'
+  state['missing']=[name for name,ok in [('GEMINI_API_KEY',bool(key)),('GEMINI_MODEL',bool(model)),('GEMINI_FREE_ONLY',os.environ.get('GEMINI_FREE_ONLY')=='true')] if not ok]
   return state
+ state.pop('missing',None)
  if state['calls']>=6:
   state['status']='daily_limit'
   return state
