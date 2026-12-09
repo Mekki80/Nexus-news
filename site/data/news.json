@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T02:37:35.007547+00:00",
-  "last_attempt": "2026-12-09T02:37:35.007547+00:00",
+  "updated": "2026-12-09T02:45:07.575799+00:00",
+  "last_attempt": "2026-12-09T02:45:07.575799+00:00",
   "items": [
     {
       "image": null,
@@ -2169,6 +2169,19 @@
     },
     {
       "image": null,
+      "id": "3afee0413f2665dd0189",
+      "title": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+      "summary": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives Reuters",
+      "published": "2026-12-06T19:12:09+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "score": 55,
+      "related": []
+    },
+    {
+      "image": null,
       "id": "1b8ab041fc2b148a72c9",
       "title": "Pekingissä uitiin ennätysmäärä maailmanennätyksiä – suomalaisille kisoista yksi MM-finaalipaikka - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0tcGF0dENjOTlRY2s0MEo3WTh5ejhuVmF4TE05T1ZkWERhN2VtOUxDNlVvLXQwYW9OM25yWlJmQUhkQQ?oc=5",
@@ -2973,6 +2986,7 @@
       "related": []
     },
     {
+      "image": null,
       "id": "04046ae20e0bcde0ae38",
       "title": "Nato-maat pohtivat yhä vastausta Venäjän hybridi-iskuihin – Valtonen: Emme lähde polttamaan ostoskeskuksia Moskovassa - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5HNHY0STZsVHJKNDBHRTlsLVFKcW11TUhiVmpPMENtcU1tOUwyYldFMHBtNnVrMkp0SUdCanhGdkJDUQ?oc=5",
@@ -4580,8 +4594,8 @@
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "HTTPError"
     },
     {
       "name": "European Spaceflight",
@@ -4646,8 +4660,8 @@
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 35
+      "ok": false,
+      "error": "ValueError"
     },
     {
       "name": "Hugging Face",
@@ -4676,11 +4690,13 @@
   ],
   "errors": [
     "ESA",
-    "Kyiv Independent"
+    "NASASpaceflight",
+    "Kyiv Independent",
+    "Google DeepMind"
   ],
   "ai_usage": {
     "day": "2026-12-09",
-    "calls": 3,
-    "status": "ok"
+    "calls": 4,
+    "status": "http_503"
   }
 }
