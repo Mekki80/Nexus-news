@@ -1,0 +1,107 @@
+[
+  {
+    "name": "NASA",
+    "category": "space",
+    "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+    "kind": "official"
+  },
+  {
+    "name": "ESA",
+    "category": "space",
+    "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+    "kind": "official"
+  },
+  {
+    "name": "SpaceNews",
+    "category": "space",
+    "url": "https://spacenews.com/feed/"
+  },
+  {
+    "name": "NASASpaceflight",
+    "category": "space",
+    "url": "https://www.nasaspaceflight.com/feed/"
+  },
+  {
+    "name": "European Spaceflight",
+    "category": "space",
+    "url": "https://europeanspaceflight.com/feed/"
+  },
+  {
+    "name": "Spaceflight Now",
+    "category": "space",
+    "url": "https://spaceflightnow.com/feed/"
+  },
+  {
+    "name": "Kyiv Independent",
+    "category": "ukraine",
+    "url": "https://kyivindependent.com/rss/"
+  },
+  {
+    "name": "Meduza (EN)",
+    "category": "ukraine",
+    "url": "https://meduza.io/rss/en/all",
+    "filter": "ukrain|russia|kremlin|putin|nato|sanction|war"
+  },
+  {
+    "name": "BBC – Europe",
+    "category": "ukraine",
+    "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+    "filter": "ukrain|russia|kremlin|putin|nato|sanction"
+  },
+  {
+    "name": "TASS",
+    "category": "ukraine",
+    "url": "https://tass.com/rss/v2.xml",
+    "kind": "state",
+    "filter": "ukrain|russia|kremlin|putin|nato|sanction|finland"
+  },
+  {
+    "name": "Yle – uutishaku",
+    "category": "ukraine",
+    "url": "https://news.google.com/rss/search?q=site%3Ayle.fi+Ukraina+OR+Ven%C3%A4j%C3%A4&hl=fi&gl=FI&ceid=FI%3Afi"
+  },
+  {
+    "name": "Reuters – uutishaku",
+    "category": "ukraine",
+    "url": "https://news.google.com/rss/search?q=site%3Areuters.com+Ukraine+OR+Russia&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "ISW – uutishaku",
+    "category": "ukraine",
+    "url": "https://news.google.com/rss/search?q=site%3Aunderstandingwar.org+Ukraine&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "OpenAI",
+    "category": "ai",
+    "url": "https://openai.com/news/rss.xml",
+    "kind": "official"
+  },
+  {
+    "name": "Google DeepMind",
+    "category": "ai",
+    "url": "https://deepmind.google/blog/rss.xml",
+    "kind": "official"
+  },
+  {
+    "name": "Hugging Face",
+    "category": "ai",
+    "url": "https://huggingface.co/blog/feed.xml",
+    "kind": "official"
+  },
+  {
+    "name": "TechCrunch – AI",
+    "category": "ai",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+  },
+  {
+    "name": "Anthropic – uutishaku",
+    "category": "ai",
+    "url": "https://news.google.com/rss/search?q=site%3Aanthropic.com%2Fnews&hl=en-US&gl=US&ceid=US%3Aen",
+    "kind": "official"
+  },
+  {
+    "name": "MIT Technology Review – AI",
+    "category": "ai",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+  }
+]
