@@ -52,7 +52,12 @@ def enrich(items,old,now):
  if not re.fullmatch(r'gemini-[\w.-]+',model):
   state['status']='invalid_model'
   return state
- pending=[x for x in items if not x.get('fi_title')][:12]
+ # Share each translation batch across the three news topics.
+ queues=[[x for x in items if x['category']==category and not x.get('fi_title')] for category in ('space','ukraine','ai')]
+ pending=[]
+ while len(pending)<12 and any(queues):
+  for queue in queues:
+   if queue and len(pending)<12:pending.append(queue.pop(0))
  if not pending:
   state['status']='all_translated'
   return state
