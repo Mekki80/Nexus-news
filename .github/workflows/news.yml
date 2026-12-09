@@ -2,7 +2,7 @@ name: NEXUS news and Pages
 on:
   workflow_dispatch:
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '17,47 * * * *'
   push:
     branches: [main]
 permissions:
