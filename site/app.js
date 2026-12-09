@@ -43,8 +43,26 @@ function render(){const c=$('#content');c.replaceChildren();c.className=view;$('
 if(view==='launches'){LaunchCenter.render(c);return}
 if(view==='settings'){let p=el('section',null,'panel');p.append(el('h3','Aiheiden painotus'),el('p','0 piilottaa aiheen. Merkittävimmät-järjestys ottaa painotukset huomioon.','muted'));for(const [k,name] of Object.entries(cats)){let l=el('label',name+' · '+weights[k]+' %'),r=el('input');r.type='range';r.min=0;r.max=100;r.step=5;r.value=weights[k];r.className='range';r.setAttribute('aria-label',name);r.oninput=()=>{weights[k]=Number(r.value);l.textContent=name+' · '+r.value+' %';store('weights',weights)};p.append(l,r)}c.append(p);let s=el('section',null,'panel');s.append(el('h3','Uutislähteet'));for(const source of data.sources||[]){let l=el('label',null,'setting'),i=el('input');i.type='checkbox';i.checked=!muted.includes(source.name);i.onchange=()=>{muted=i.checked?muted.filter(n=>n!==source.name):[...muted,source.name];store('muted',muted)};l.append(el('span',source.name+(source.ok===false?' · haku epäonnistui':'')),i);s.append(l)}c.append(s);let info=el('section',null,'panel');info.append(el('h3','Asenna puhelimeen'),el('p','Chrome → ⋮ → Asenna sovellus / Lisää aloitusnäyttöön.'),el('p','Asetukset säilyvät tässä selaimessa. Tekoäly on valinnainen.','muted'));c.append(info);return}
 if(view==='digest'){
+ const report=data.digest,attempt=data.digest_attempt||{},today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Helsinki'}),reportPanel=el('section',null,'panel intelligence-report');
+ reportPanel.append(el('div','NEXUS / TILANNEKUVA','report-kicker'),el('h3','Tekoälyn vuorokausianalyysi'));
+ if(report?.generated){
+  reportPanel.append(el('p','Laadittu '+date(report.generated)+' · Aineisto '+date(report.period_start)+' – '+date(report.generated),'muted'));
+  if(report.day!==today)reportPanel.append(el('p','Näytetään edellinen onnistunut analyysi. Uusi katsaus ei ole vielä saatavilla.','warning'));
+  reportPanel.append(el('p','Tekoäly arvioi valikoituja RSS-otsikoita ja kuvauksia, ei kokonaisia artikkeleita. Tämä ei ole riippumaton varmennus. Katsaus käyttää yhteistä aineistoa, ei henkilökohtaisia lähdesuodattimia.','muted'));
+  if(report.source_errors?.length)reportPanel.append(el('p','Aineistosta puuttui lähteitä: '+report.source_errors.join(', '),'warning'));
+  const types={havainto:'Mitä tapahtui',merkitys:'Miksi tämä merkitsee',muutos:'Mikä muuttui',epävarmuus:'Mitä ei tiedetä',propaganda:'Väitteet ja propaganda'};
+  for(const [k,n] of Object.entries(cats)){
+   let section=el('div',null,'report-section '+k);section.append(el('h4',n));
+   const coverage=report.coverage?.[k];if(coverage)section.append(el('p','Aineisto: '+coverage.current+' artikkelia viimeiseltä vuorokaudelta · '+coverage.previous+' edeltävältä','muted'));
+   const rows=report.sections?.[k]||[];if(!rows.length)section.append(el('p','Ei riittävästi analysoitavaa aineistoa.','muted'));
+   for(const row of rows){let item=el('div',null,'report-item');item.append(el('div',types[row.type]||'Havainto','report-type'),el('p',row.text));let links=el('details',null,'report-sources');links.append(el('summary','Lähteet ('+row.sources.length+')'));for(const id of row.sources){let s=report.sources?.[id];if(!s)continue;let r=el('div',null,'source-item');r.append(el('div',s.source+' · '+date(s.published)+(s.kind==='state'?' · valtiollinen lähde':''),'muted'),link(s.title,s.url));links.append(r)}item.append(links);section.append(item)}
+   reportPanel.append(section)
+  }
+ }else{reportPanel.append(el('p','Ensimmäinen analyysi ei ole vielä saatavilla. Uutiskatsaus toimii normaalisti alla.','muted'))}
+ if(attempt.status&&attempt.status!=='ok')reportPanel.append(el('p',attempt.status==='daily_limit'?'Päivän analyysikiintiö käytetty.':attempt.status==='no_recent_news'?'Uutta lähdeaineistoa ei riitä.':'Viimeisin analyysihaku ei tuottanut uutta katsausta.','muted'));
+ c.append(reportPanel);
  const now=Date.now(),recent=available().filter(x=>{let age=now-Date.parse(x.published);return age>=0&&age<86400000}),events=collapseEvents(recent),summary=el('section',null,'panel digest-overview');
- summary.append(el('h3','Viimeiset 24 tuntia'),el('p','Kooste uutislähteiden julkaisuista, ei itsenäinen faktantarkistus tai sotatilanneanalyysi.','muted'));
+ summary.append(el('h3','Uutiskooste – viimeiset 24 tuntia'),el('p','Kooste uutislähteiden julkaisuista, ei itsenäinen faktantarkistus tai sotatilanneanalyysi.','muted'));
  const metrics=el('div',null,'digest-metrics');
  for(const [label,value] of [['Uutiskorttia',events.length],['Lukematonta',events.filter(x=>!isRead(x)).length],['Lähdettä',new Set(recent.map(x=>x.source)).size]]){let metric=el('div',null,'digest-metric');metric.append(el('strong',String(value)),el('span',label));metrics.append(metric)}
  summary.append(metrics);c.append(summary);

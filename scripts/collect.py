@@ -3,6 +3,7 @@ from pathlib import Path
 from difflib import SequenceMatcher
 from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit, urljoin
 import feedparser
+from digest import build as build_digest
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'site/data/news.json'
 SOURCES=json.loads((ROOT/'scripts/sources.json').read_text())
@@ -142,7 +143,12 @@ def main():
       if k in prior:x[k]=prior[k]
     byid[x['id']]=x
  cutoff=(now-dt.timedelta(days=45)).isoformat();items=sorted((x for x in byid.values() if not x.get('published') or x['published']>=cutoff),key=lambda x:x.get('published') or '',reverse=True)[:350]
+ group(items)
+ state=old.get('ai_usage',{})
+ if state.get('day')!=now.date().isoformat():state={'day':now.date().isoformat(),'calls':0}
+ digest,digest_attempt=build_digest(items,old,now,state,statuses)
+ old['ai_usage']=state
  state=enrich(items,old,now);group(items)
- out={'updated':now.isoformat() if any(s['ok'] for s in statuses) else old.get('updated'),'last_attempt':now.isoformat(),'items':items,'sources':statuses,'errors':[s['name'] for s in statuses if not s['ok']],'ai_usage':state}
+ out={'updated':now.isoformat() if any(s['ok'] for s in statuses) else old.get('updated'),'last_attempt':now.isoformat(),'items':items,'sources':statuses,'errors':[s['name'] for s in statuses if not s['ok']],'ai_usage':state,'digest':digest,'digest_attempt':digest_attempt}
  OUT.parent.mkdir(parents=True,exist_ok=True);OUT.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
