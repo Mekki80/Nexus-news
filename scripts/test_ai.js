@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');const AI=require('../site/ai.js');
+const row=(title,extra={})=>({category:'ai',title,...extra});
+assert.ok(AI.matches(row('New Claude model released'),'models'));
+assert.ok(AI.matches(row('Autonomous coding agents'),'agents'));
+assert.ok(AI.matches(row('Humanoid robot'),'robots'));
+assert.ok(AI.matches(row('A new app for image generation'),'apps'));
+assert.ok(AI.matches(row('A paper on evaluation'),'research'));
+assert.ok(AI.matches(row('A new method',{kind:'research'}),'research'));
+assert.ok(AI.matches(row('A new device',{topic_hint:'robots'}),'robots'));
+assert.ok(AI.matches(row('Open-weight model'),'open'));
+assert.equal(AI.matches({category:'space',title:'Rocket agents'},'agents'),false);
+console.log('AI center filters passed');

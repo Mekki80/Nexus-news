@@ -39,7 +39,7 @@ def fetch(source):
   with urllib.request.urlopen(req,timeout=18) as res: feed=feedparser.parse(res.read(5_000_000))
   if not feed.entries and feed.bozo: raise ValueError('Virheellinen RSS')
   items=[]
-  for e in feed.entries[:35]:
+  for e in feed.entries[:source.get('limit',35)]:
    title=clean(e.get('title'));url=urlclean(e.get('link',''));summary=clean(e.get('summary',''))[:450]
    if not title or urlsplit(url).scheme not in ('https','http'): continue
    if source.get('filter') and not re.search(source['filter'],title+' '+summary,re.I): continue
@@ -47,7 +47,7 @@ def fetch(source):
    published=dt.datetime(*timestamp[:6],tzinfo=UTC).isoformat() if timestamp else None
    score=55+15*bool(re.search(r'launch|starship|rocket|ceasefire|sanction|offensive|model|release|rintama|pakote|laukaisu|putin',title,re.I))
    image=image_from_entry(e,url)
-   items.append(dict(image=image,id=hashlib.sha256(url.encode()).hexdigest()[:20],title=title,url=url,summary=summary,published=published,source=source['name'],category=source['category'],kind=source.get('kind','media'),score=score,related=[]))
+   items.append(dict(image=image,id=hashlib.sha256(url.encode()).hexdigest()[:20],title=title,url=url,summary=summary,published=published,source=source['name'],category=source['category'],kind=source.get('kind','media'),topic_hint=source.get('topic_hint'),score=score,related=[]))
   return items,dict(name=source['name'],category=source['category'],ok=True,count=len(items))
  except Exception as exc:
   return [],dict(name=source['name'],category=source['category'],ok=False,error=type(exc).__name__)
@@ -142,7 +142,13 @@ def main():
      for k in ('fi_title','fi_summary','ai_caution','score'):
       if k in prior:x[k]=prior[k]
     byid[x['id']]=x
- cutoff=(now-dt.timedelta(days=45)).isoformat();items=sorted((x for x in byid.values() if not x.get('published') or x['published']>=cutoff),key=lambda x:x.get('published') or '',reverse=True)[:350]
+ cutoff=(now-dt.timedelta(days=45)).isoformat();all_items=sorted((x for x in byid.values() if not x.get('published') or x['published']>=cutoff),key=lambda x:x.get('published') or '',reverse=True)
+ # Keep a share for each subject instead of letting the busiest RSS feeds displace other subjects.
+ reserved={x['id'] for cat in ('space','ukraine','ai') for x in [r for r in all_items if r['category']==cat][:100]}
+ for x in all_items:
+  if len(reserved)>=450:break
+  reserved.add(x['id'])
+ items=[x for x in all_items if x['id'] in reserved]
  group(items)
  state=old.get('ai_usage',{})
  if state.get('day')!=now.date().isoformat():state={'day':now.date().isoformat(),'calls':0}

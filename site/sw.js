@@ -1,4 +1,4 @@
-const CACHE='nexus-v071', SHELL=['./','./index.html','./style.css?v=071','./app.js?v=071','./launches.js?v=071','./ukraine.js?v=071','./manifest.webmanifest','./icon.svg'];
+const CACHE='nexus-v080', SHELL=['./','./index.html','./style.css?v=080','./app.js?v=080','./launches.js?v=080','./ukraine.js?v=080','./ai.js?v=080','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('nexus-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

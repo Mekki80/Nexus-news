@@ -139,5 +139,58 @@
     "category": "ukraine",
     "kind": "media",
     "url": "https://news.google.com/rss/search?q=site%3Akyivindependent.com%20(Ukraine%20OR%20Russia)&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Mistral AI – uutishaku",
+    "category": "ai",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=site%3Amistral.ai%2Fnews&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Microsoft AI – uutishaku",
+    "category": "ai",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=(site%3Ablogs.microsoft.com%20OR%20site%3Amicrosoft.com%2Fen-us%2Fai)%20(AI%20OR%20Copilot%20OR%20agent)&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "NVIDIA – uutishaku",
+    "category": "ai",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=site%3Ablogs.nvidia.com%20(AI%20OR%20robotics%20OR%20model)&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Meta AI – uutishaku",
+    "category": "ai",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=(site%3Aai.meta.com%20OR%20site%3Aabout.fb.com)%20(AI%20OR%20Llama)&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "IEEE Spectrum – Robotics",
+    "category": "ai",
+    "kind": "media",
+    "topic_hint": "robots",
+    "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+  },
+  {
+    "name": "The Robot Report",
+    "category": "ai",
+    "kind": "media",
+    "topic_hint": "robots",
+    "url": "https://www.therobotreport.com/feed/"
+  },
+  {
+    "name": "arXiv – tekoäly",
+    "category": "ai",
+    "kind": "research",
+    "url": "https://rss.arxiv.org/rss/cs.AI",
+    "limit": 8
+  },
+  {
+    "name": "arXiv – robotiikka",
+    "category": "ai",
+    "kind": "research",
+    "topic_hint": "robots",
+    "url": "https://rss.arxiv.org/rss/cs.RO",
+    "limit": 8
   }
 ]
