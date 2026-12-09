@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T02:19:23.411675+00:00",
-  "last_attempt": "2026-12-09T02:19:23.411675+00:00",
+  "updated": "2026-12-09T02:19:57.658198+00:00",
+  "last_attempt": "2026-12-09T02:19:57.658198+00:00",
   "items": [
     {
       "id": "29deaa3c3bfc7e30b098",
@@ -1083,6 +1083,18 @@
       "related": []
     },
     {
+      "id": "73c62ae231986e8eb946",
+      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
+      "summary": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says Reuters",
+      "published": "2026-12-08T13:07:52+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "score": 55,
+      "related": []
+    },
+    {
       "id": "2a6b86a0d702e87ec136",
       "title": "Analyysi: Äärioikeistolainen AfD mursi Saksan suuren tabun – vallanvaihto pikku osavaltiossa ravistelee koko maata - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xMnRNX09XTldhRVNmT3hGejRsWDRRejNsWUdNUkdPb2Zmd2Y2VXhyNWJQdTV1SzRjM2NWUXdoWTBBdw?oc=5",
@@ -1416,18 +1428,6 @@
       "category": "ukraine",
       "kind": "media",
       "score": 70,
-      "related": []
-    },
-    {
-      "id": "73c62ae231986e8eb946",
-      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
-      "summary": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says Reuters",
-      "published": "2026-12-08T01:54:00+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "score": 55,
       "related": []
     },
     {
@@ -4230,6 +4230,9 @@
   "ai_usage": {
     "day": "2026-12-09",
     "calls": 0,
-    "status": "configuration_missing"
+    "status": "configuration_missing",
+    "missing": [
+      "GEMINI_API_KEY"
+    ]
   }
 }
