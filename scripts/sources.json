@@ -103,5 +103,41 @@
     "name": "MIT Technology Review – AI",
     "category": "ai",
     "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+  },
+  {
+    "name": "BOFIT – uutishaku",
+    "category": "ukraine",
+    "kind": "media",
+    "url": "https://news.google.com/rss/search?q=site%3Abofit.fi%20Russia%20economy&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Suomen viranomaiset – uutishaku",
+    "category": "ukraine",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=(site%3Aum.fi%20OR%20site%3Avaltioneuvosto.fi%20OR%20site%3Adefmin.fi)%20(Ven%C3%A4j%C3%A4%20OR%20Ukraina%20OR%20Nato)&hl=fi&gl=FI&ceid=FI%3Afi"
+  },
+  {
+    "name": "NATO – uutishaku",
+    "category": "ukraine",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=site%3Anato.int%20(Ukraine%20OR%20Russia)&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "EU – uutishaku",
+    "category": "ukraine",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=site%3Aconsilium.europa.eu%20(Ukraine%20OR%20Russia)&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Yhdysvaltain hallinto – uutishaku",
+    "category": "ukraine",
+    "kind": "official",
+    "url": "https://news.google.com/rss/search?q=(site%3Astate.gov%20OR%20site%3Awhitehouse.gov)%20(Ukraine%20OR%20Russia)&hl=en-US&gl=US&ceid=US%3Aen"
+  },
+  {
+    "name": "Kyiv Independent – uutishaku",
+    "category": "ukraine",
+    "kind": "media",
+    "url": "https://news.google.com/rss/search?q=site%3Akyivindependent.com%20(Ukraine%20OR%20Russia)&hl=en-US&gl=US&ceid=US%3Aen"
   }
 ]
