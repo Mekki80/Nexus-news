@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-09T19:30:48.688318+00:00",
-  "last_attempt": "2026-12-09T20:00:58.327374+00:00",
-  "errors": [
-    "world: TimeoutError"
-  ],
+  "updated": "2026-12-09T20:31:03.468398+00:00",
+  "last_attempt": "2026-12-09T20:31:03.468398+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -65,13 +63,13 @@
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-11T06:00:00Z",
+      "net": "2026-12-11T13:15:00Z",
       "precision": "Hour",
-      "status": 8,
-      "status_name": "To Be Confirmed",
-      "window_start": "2026-12-11T06:00:00Z",
-      "window_end": "2026-12-11T14:30:00Z",
-      "updated": "2026-12-07T20:55:54Z",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-11T13:15:00Z",
+      "window_end": "2026-12-11T14:35:00Z",
+      "updated": "2026-12-09T20:29:20Z",
       "provider": "Rocket Lab",
       "rocket": "Electron",
       "pad": "Unknown Pad",
@@ -79,7 +77,14 @@
       "europe": false,
       "mission": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json",
+      "change": {
+        "previous_net": "2026-12-11T06:00:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-11T06:00:00Z",
+        "previous_window_end": "2026-12-11T14:30:00Z",
+        "detected": "2026-12-09T20:31:03.468398+00:00"
+      }
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -220,6 +225,32 @@
       "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+    },
+    {
+      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+      "net": "2026-12-19T08:53:00Z",
+      "precision": "Minute",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-19T08:53:00Z",
+      "window_end": "2026-12-19T11:18:00Z",
+      "updated": "2026-12-09T19:54:01Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 40",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Month",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-09T20:31:03.468398+00:00"
+      }
     },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -588,25 +619,6 @@
       "mission": "BlackSky Gen-3 Earth-imaging satellites",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
-    },
-    {
-      "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-      "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-11-24T19:21:29Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
     },
     {
       "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
@@ -2440,13 +2452,13 @@
       {
         "id": "548df42c-ae26-4cc9-921a-f0042941911a",
         "name": "Electron | BlackSky Gen-3 6",
-        "net": "2026-12-11T06:00:00Z",
+        "net": "2026-12-11T13:15:00Z",
         "precision": "Hour",
-        "status": 8,
-        "status_name": "To Be Confirmed",
-        "window_start": "2026-12-11T06:00:00Z",
-        "window_end": "2026-12-11T14:30:00Z",
-        "updated": "2026-12-07T20:55:54Z",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-11T13:15:00Z",
+        "window_end": "2026-12-11T14:35:00Z",
+        "updated": "2026-12-09T20:29:20Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Unknown Pad",
@@ -2588,6 +2600,25 @@
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+      },
+      {
+        "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
+        "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+        "net": "2026-12-19T08:53:00Z",
+        "precision": "Minute",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-19T08:53:00Z",
+        "window_end": "2026-12-19T11:18:00Z",
+        "updated": "2026-12-09T19:54:01Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
       },
       {
         "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -2949,25 +2980,6 @@
         "mission": "BlackSky Gen-3 Earth-imaging satellites",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
-      },
-      {
-        "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
-        "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-11-24T19:21:29Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
       },
       {
         "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
