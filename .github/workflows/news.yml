@@ -24,6 +24,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: node --check site/app.js
+      - run: node scripts/test_release.js
+      - run: node --check site/sw.js
       - run: node scripts/test_ukraine.js
       - run: python scripts/economy.py
       - run: node scripts/test_launches.js
