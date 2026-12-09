@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T03:03:09.362020+00:00",
-  "last_attempt": "2026-12-09T03:03:09.362020+00:00",
+  "updated": "2026-12-09T03:12:25.883027+00:00",
+  "last_attempt": "2026-12-09T03:12:25.883027+00:00",
   "items": [
     {
       "image": null,
@@ -2308,6 +2308,19 @@
       "category": "ukraine",
       "kind": "media",
       "score": 55,
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "3e11b9d158c488a71ff3",
+      "title": "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVJnZDRqSWp4ZlNBUHFuaXFaeklDdEQtZDA3dFdhT0ZTYWlGcXhTMUJLNFRhUmM1b0tFbDVSRHUxdm44MDNSeEt5eG1PbWZOMTNBUkF0SlJNbHA2QWVzQ01Ta1UwQXllWDRpbTF1aHAwUjFyVWMxVi1rREtaVmFRWDhDRFFBUTYwV0VBYXFESm96NER4QmxiSVpPQ1d6SDVDcV8tVVctdXBDcjB5b1B1VmxkMA?oc=5",
+      "summary": "ICC states adopt resolution for trying to mitigate or delay US sanctions Reuters",
+      "published": "2026-12-07T17:38:53+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "score": 70,
       "related": []
     },
     {
@@ -4687,19 +4700,6 @@
       "kind": "official",
       "score": 55,
       "related": []
-    },
-    {
-      "image": null,
-      "id": "ed36a6f663ddfbb00cf6",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "published": "2026-11-30T00:00:00+00:00",
-      "source": "OpenAI",
-      "category": "ai",
-      "kind": "official",
-      "score": 55,
-      "related": []
     }
   ],
   "sources": [
@@ -4761,7 +4761,7 @@
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 22
+      "count": 21
     },
     {
       "name": "Yle – uutishaku",
@@ -4790,8 +4790,8 @@
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 35
+      "ok": false,
+      "error": "ValueError"
     },
     {
       "name": "Hugging Face",
@@ -4856,7 +4856,8 @@
   ],
   "errors": [
     "ESA",
-    "Kyiv Independent"
+    "Kyiv Independent",
+    "Google DeepMind"
   ],
   "ai_usage": {
     "day": "2026-12-09",
