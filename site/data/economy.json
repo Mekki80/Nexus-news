@@ -1,1 +1,156 @@
-{"series":{},"errors":[]}
+{
+  "last_attempt": "2026-12-09T03:03:05.615237+00:00",
+  "series": {
+    "gdp": {
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "values": [
+        {
+          "year": 2015,
+          "value": -1.97
+        },
+        {
+          "year": 2016,
+          "value": 0.19
+        },
+        {
+          "year": 2017,
+          "value": 1.83
+        },
+        {
+          "year": 2018,
+          "value": 2.81
+        },
+        {
+          "year": 2019,
+          "value": 2.2
+        },
+        {
+          "year": 2020,
+          "value": -2.65
+        },
+        {
+          "year": 2021,
+          "value": 5.87
+        },
+        {
+          "year": 2022,
+          "value": -1.44
+        },
+        {
+          "year": 2023,
+          "value": 4.07
+        },
+        {
+          "year": 2024,
+          "value": 4.92
+        },
+        {
+          "year": 2025,
+          "value": 1.0
+        }
+      ],
+      "updated": "2026-12-09T03:03:05.633986+00:00"
+    },
+    "inflation": {
+      "indicator": "FP.CPI.TOTL.ZG",
+      "values": [
+        {
+          "year": 2015,
+          "value": 15.53
+        },
+        {
+          "year": 2016,
+          "value": 7.04
+        },
+        {
+          "year": 2017,
+          "value": 3.68
+        },
+        {
+          "year": 2018,
+          "value": 2.88
+        },
+        {
+          "year": 2019,
+          "value": 4.47
+        },
+        {
+          "year": 2020,
+          "value": 3.38
+        },
+        {
+          "year": 2021,
+          "value": 6.69
+        },
+        {
+          "year": 2022,
+          "value": 13.74
+        },
+        {
+          "year": 2023,
+          "value": 5.87
+        },
+        {
+          "year": 2024,
+          "value": 8.43
+        },
+        {
+          "year": 2025,
+          "value": 8.72
+        }
+      ],
+      "updated": "2026-12-09T03:03:05.634849+00:00"
+    },
+    "unemployment": {
+      "indicator": "SL.UEM.TOTL.ZS",
+      "values": [
+        {
+          "year": 2015,
+          "value": 5.62
+        },
+        {
+          "year": 2016,
+          "value": 5.59
+        },
+        {
+          "year": 2017,
+          "value": 5.24
+        },
+        {
+          "year": 2018,
+          "value": 4.87
+        },
+        {
+          "year": 2019,
+          "value": 4.51
+        },
+        {
+          "year": 2020,
+          "value": 5.62
+        },
+        {
+          "year": 2021,
+          "value": 4.75
+        },
+        {
+          "year": 2022,
+          "value": 3.87
+        },
+        {
+          "year": 2023,
+          "value": 3.08
+        },
+        {
+          "year": 2024,
+          "value": 2.43
+        },
+        {
+          "year": 2025,
+          "value": 2.13
+        }
+      ],
+      "updated": "2026-12-09T03:03:05.635407+00:00"
+    }
+  },
+  "errors": []
+}
