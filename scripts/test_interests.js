@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');const I=require('../site/interests.js');
+const space={category:'space',title:'Starship completes test',score:50,published:'2026-12-09T00:00:00Z'};
+assert.equal(I.boost(space),5);
+assert.equal(I.boost({category:'ai',title:'Microduck robot'}),5);
+assert.equal(I.boost({category:'ukraine',title:'Starship'}),0);
+assert.equal(I.boost({europe:true,name:'Unnamed launch'},true),5);
+assert.equal(I.boost({category:'space',title:'Other launch',related:[space]}),5);
+assert.equal(I.boost(space,false,[]),0);
+assert.ok(I.rank(space,{},Date.parse('2026-12-09T01:00:00Z'))>I.rank({...space,title:'Other launch'}, {},Date.parse('2026-12-09T01:00:00Z')));
+assert.equal(I.clean([]).length,0);
+assert.equal(I.clean([{id:'x',name:'Test',terms:['test'],weight:100}])[0].weight,5);
+console.log('Interest matching and ranking tests passed');
