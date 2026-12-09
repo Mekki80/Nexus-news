@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');const L=require('../site/launches.js');
+const now=Date.parse('2026-12-09T12:00:00Z');
+const x={status:1,precision:'Second',net:'2026-12-09T13:00:05Z'};
+assert.equal(L.timing(x,now).value,'01:00:05');
+assert.equal(L.timing({...x,net:'2026-12-09T14:00:05Z'},now).value,'02:00:05');
+assert.equal(L.timing({...x,status:5},now).value,'Keskeytetty');
+assert.equal(L.timing({...x,precision:'Day',status:2},now).value,'noin 1 vrk');
+assert.equal(L.timing({...x,precision:'Unknown'},now).value,'Aika avoin');
+assert.equal(L.timing(x,now,true).kind,'warn');
+assert.equal(L.timing(x,Date.parse('2026-12-09T13:05:00Z')).value,'Odottaa tilannepäivitystä');
+assert.equal(L.timing({...x,status:3},now).value,'Onnistunut');
+assert.equal(L.timing({...x,window_start:'2026-12-09T13:00:00Z',window_end:'2026-12-09T14:00:00Z'},Date.parse('2026-12-09T13:05:00Z')).value,'Ikkuna avoinna');
+console.log('Launch countdown tests passed');

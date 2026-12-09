@@ -24,6 +24,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s scripts -p 'test_*.py'
       - run: node --check site/app.js
+      - run: node scripts/test_launches.js
+      - run: python scripts/launches.py
       - run: python scripts/collect.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -33,7 +35,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/data/news.json
+          git add site/data/news.json site/data/launches.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update news archive'
             git push
