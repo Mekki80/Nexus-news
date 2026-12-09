@@ -1,6 +1,11 @@
 name: NEXUS news and Pages
 on:
   workflow_dispatch:
+    inputs:
+      backup:
+        description: 'Automatic backup trigger (skip if a recent collection succeeded)'
+        type: boolean
+        default: false
   schedule:
     - cron: '17,47 * * * *'
   push:
@@ -16,33 +21,60 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    outputs:
+      publish: ${{ steps.gate.outputs.publish }}
     steps:
       - uses: actions/checkout@v4
+      - name: Check freshness for automatic runs
+        id: gate
+        env:
+          AUTOMATIC: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.backup) }}
+        run: python3 scripts/refresh_gate.py
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.publish == 'true'
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+        if: steps.gate.outputs.publish == 'true'
       - run: python -m unittest discover -s scripts -p 'test_*.py'
+        if: steps.gate.outputs.publish == 'true'
       - run: node --check site/app.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node scripts/test_release.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node scripts/test_space.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node --check site/space.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node scripts/test_interests.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node --check site/interests.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node --check site/launches.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node scripts/test_ai.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node --check site/ai.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node --check site/sw.js
+        if: steps.gate.outputs.publish == 'true'
       - run: node scripts/test_ukraine.js
+        if: steps.gate.outputs.publish == 'true'
       - run: python scripts/economy.py
+        if: steps.gate.outputs.publish == 'true'
       - run: node scripts/test_launches.js
+        if: steps.gate.outputs.publish == 'true'
       - run: python scripts/launches.py
+        if: steps.gate.outputs.publish == 'true'
       - run: python scripts/collect.py
+        if: steps.gate.outputs.publish == 'true'
         env:
+          NEXUS_TRIGGER: ${{ github.event_name }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_FREE_ONLY: ${{ vars.GEMINI_FREE_ONLY }}
       - name: Save news history
+        if: steps.gate.outputs.publish == 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -52,11 +84,14 @@ jobs:
             git push
           fi
       - uses: actions/configure-pages@v5
+        if: steps.gate.outputs.publish == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.publish == 'true'
         with:
           path: site
   deploy:
     needs: collect
+    if: needs.collect.outputs.publish == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

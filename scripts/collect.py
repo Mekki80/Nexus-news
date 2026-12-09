@@ -176,6 +176,6 @@ def main():
   status['checked']=now.isoformat()
   status['last_success']=now.isoformat() if status['ok'] else prior.get('last_success')
   status['failures']=0 if status['ok'] else prior.get('failures',0)+1
- out={'updated':now.isoformat() if any(s['ok'] for s in statuses) else old.get('updated'),'last_attempt':now.isoformat(),'items':items,'sources':statuses,'errors':[s['name'] for s in statuses if not s['ok']],'ai_usage':state,'digest':digest,'digest_attempt':digest_attempt}
+ out={'updated':now.isoformat() if any(s['ok'] for s in statuses) else old.get('updated'),'last_attempt':now.isoformat(),'trigger':os.environ.get('NEXUS_TRIGGER','unknown'),'items':items,'sources':statuses,'errors':[s['name'] for s in statuses if not s['ok']],'ai_usage':state,'digest':digest,'digest_attempt':digest_attempt}
  OUT.parent.mkdir(parents=True,exist_ok=True);OUT.write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__':main()
