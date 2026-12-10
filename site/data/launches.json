@@ -1,7 +1,10 @@
 {
   "updated": "2026-12-10T04:30:57.695810+00:00",
-  "last_attempt": "2026-12-10T04:30:57.695810+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-10T05:00:59.972350+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "Andoya: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
