@@ -1,7 +1,9 @@
 {
-  "updated": "2026-12-10T23:01:10.415884+00:00",
-  "last_attempt": "2026-12-10T23:01:10.415884+00:00",
-  "errors": [],
+  "updated": "2026-12-10T23:30:51.771183+00:00",
+  "last_attempt": "2026-12-10T23:30:51.771183+00:00",
+  "errors": [
+    "Santa Maria: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -1955,6 +1957,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/?format=json"
     },
     {
+      "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
+      "name": "Vulcan | USSF-95",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Quarter 2",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2026-02-24T17:17:08Z",
+      "provider": "United Launch Alliance",
+      "rocket": "Vulcan",
+      "pad": "Space Launch Complex 41",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2429,25 +2450,6 @@
   ],
   "snapshots": {
     "world": [
-      {
-        "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-        "name": "Long March 4B | Yaogan 56-22 to 27",
-        "net": "2026-12-09T23:27:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-09T23:19:00Z",
-        "window_end": "2026-12-09T23:41:00Z",
-        "updated": "2026-12-10T00:11:57Z",
-        "provider": "China Aerospace Science and Technology Corporation",
-        "rocket": "Long March 4B",
-        "pad": "Launch Area 94 (SLS-2 / 603)",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "europe": false,
-        "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
-      },
       {
         "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
         "name": "Long March 4B | Unknown Payload",
@@ -4328,6 +4330,25 @@
         "mission": "Artemis III is the second crew mission as part of the Artemis program. Artemis III will send a crew of 4 on a Low Earth Orbit mission, with the Orion rendezvous and dock with one or both commercial lunar landers in development by SpaceX and Blue Origin, performing in-space tests of the docked vehicles, integrated checkout of life support, communications, and propulsion systems, as well as tests of the new Extravehicular Activity (xEVA) suits.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/?format=json"
+      },
+      {
+        "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
+        "name": "Vulcan | USSF-95",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Quarter 2",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2026-02-24T17:17:08Z",
+        "provider": "United Launch Alliance",
+        "rocket": "Vulcan",
+        "pad": "Space Launch Complex 41",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
       }
     ],
     "history": [
