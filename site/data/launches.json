@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T21:30:52.460042+00:00",
-  "last_attempt": "2026-12-10T21:30:52.460042+00:00",
+  "updated": "2026-12-10T22:00:59.938306+00:00",
+  "last_attempt": "2026-12-10T22:00:59.938306+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -42,32 +42,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json"
     },
     {
-      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-      "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-11T13:15:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-11T13:15:00Z",
-      "window_end": "2026-12-11T14:35:00Z",
-      "updated": "2026-12-09T20:29:20Z",
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "pad": "Unknown Pad",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "europe": false,
-      "mission": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json",
-      "change": {
-        "previous_net": "2026-12-11T06:00:00Z",
-        "previous_precision": "Hour",
-        "previous_window_start": "2026-12-11T06:00:00Z",
-        "previous_window_end": "2026-12-11T14:30:00Z",
-        "detected": "2026-12-09T20:31:03.468398+00:00"
-      }
-    },
-    {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
       "net": "2026-12-11T14:00:00Z",
@@ -91,6 +65,32 @@
         "previous_window_start": "2026-12-10T14:00:00Z",
         "previous_window_end": "2026-12-10T15:20:00Z",
         "detected": "2026-12-10T14:30:56.589441+00:00"
+      }
+    },
+    {
+      "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+      "name": "Electron | BlackSky Gen-3 6",
+      "net": "2026-12-12T12:45:00Z",
+      "precision": "Hour",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-12T12:45:00Z",
+      "window_end": "2026-12-12T14:35:00Z",
+      "updated": "2026-12-10T21:44:11Z",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Unknown Pad",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "europe": false,
+      "mission": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json",
+      "change": {
+        "previous_net": "2026-12-11T13:15:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-11T13:15:00Z",
+        "previous_window_end": "2026-12-11T14:35:00Z",
+        "detected": "2026-12-10T22:00:59.938306+00:00"
       }
     },
     {
@@ -2480,25 +2480,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json"
       },
       {
-        "id": "548df42c-ae26-4cc9-921a-f0042941911a",
-        "name": "Electron | BlackSky Gen-3 6",
-        "net": "2026-12-11T13:15:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-11T13:15:00Z",
-        "window_end": "2026-12-11T14:35:00Z",
-        "updated": "2026-12-09T20:29:20Z",
-        "provider": "Rocket Lab",
-        "rocket": "Electron",
-        "pad": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "europe": false,
-        "mission": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
-      },
-      {
         "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
         "name": "Falcon 9 Block 5 | NROL-53",
         "net": "2026-12-11T14:00:00Z",
@@ -2516,6 +2497,25 @@
         "mission": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
+      },
+      {
+        "id": "548df42c-ae26-4cc9-921a-f0042941911a",
+        "name": "Electron | BlackSky Gen-3 6",
+        "net": "2026-12-12T12:45:00Z",
+        "precision": "Hour",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-12T12:45:00Z",
+        "window_end": "2026-12-12T14:35:00Z",
+        "updated": "2026-12-10T21:44:11Z",
+        "provider": "Rocket Lab",
+        "rocket": "Electron",
+        "pad": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "europe": false,
+        "mission": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
       },
       {
         "id": "204d06d4-dc38-4551-9f8b-129db30504c5",

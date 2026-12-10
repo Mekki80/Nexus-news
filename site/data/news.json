@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-10T21:31:04.730357+00:00",
-  "last_attempt": "2026-12-10T21:31:04.730357+00:00",
+  "updated": "2026-12-10T22:01:12.017323+00:00",
+  "last_attempt": "2026-12-10T22:01:12.017323+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "a6a079ef7ae98a2ac61c",
+      "title": "This year has shown how quickly oil market can shift into deficit — Novak",
+      "url": "https://tass.com/politics/2233321",
+      "summary": "Russian Deputy Prime Minister Alexander Novak emphasized that the existence of a coordination mechanism makes it possible to limit the duration of such imbalances and reduce the risks of them intensifying further",
+      "published": "2026-12-10T21:40:01+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "f556b4ec62ae5c113753",
@@ -529,6 +545,22 @@
       "score": 70,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "4aa34de25c69fafa8125",
+      "title": "Missile defence coalition to meet in Paris on Wednesday, Macron says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWtvQThfelVKMFVnTnlMTzg5cVRrTm1xLUU4ek1SMjhNaHltTFBrZ1Z6NEtBZ1VoQXFrMVNiVGprdHE3bVIyMlVKYXkxcHA1dEZWSGlQU3E5NldqaUpWNzJhN3A3ZHhIeXM4dXBUcGVwTWk5N1hxQXB6T19VMmZOQzBWQV9JMHU5dV9NN3l3T09SY3kyWWkwaUJsMVVVZnlFQlFNZkI0bkl2aUE?oc=5",
+      "summary": "Missile defence coalition to meet in Paris on Wednesday, Macron says Reuters",
+      "published": "2026-12-10T17:50:12+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3399,13 +3431,13 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdnR1cUZHaVRMQjJObHg0RnN0aUNOMWxVX3FCTVlCdngzMWN5VWZpalNna3NqcjR5UGRDWDVJdFFFSjI4RHpUV09xN0FMLUk0My1WaEhvc2hweG9RN2xLV29fYnppNElJY0lDNTJpX05zQ3dFVFl0TTJsVEdFc0h0UjNvSm52VnF3X2xN?oc=5",
       "summary": "Ex-Zelensky spokesperson Iuliia Mendel declared wanted The Kyiv Independent",
       "published": "2026-12-10T10:25:00+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -5051,22 +5083,6 @@
     },
     {
       "image": null,
-      "id": "9b5093a431ac3dcec9d3",
-      "title": "Rep. Anna Paulina Luna says she received threats from Ukrainian citizen",
-      "url": "https://tass.com/world/2232209",
-      "summary": "The lawmaker said that FBI representatives were in contact with the Ukrainian government regarding the incident",
-      "published": "2026-12-10T02:10:18+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "71592f425515ccba50bd",
       "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
       "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
@@ -5091,22 +5107,6 @@
       "source": "TechCrunch – AI",
       "category": "ai",
       "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "7e7eab0b3fbb8011f10d",
-      "title": "US takes note of Zelensky’s ungrateful remarks targeting Trump — Russian envoy",
-      "url": "https://tass.com/politics/2232207",
-      "summary": "Kirill Dmitriev commented on a statement by US Secretary of State Marco Rubio, who earlier lashed at Vladimir Zelensky’s remarks about the US president and the country in general",
-      "published": "2026-12-10T01:44:37+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -7819,8 +7819,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7830,8 +7830,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7841,8 +7841,8 @@
       "count": 14,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7852,8 +7852,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7863,8 +7863,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7874,8 +7874,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7885,8 +7885,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7896,8 +7896,8 @@
       "count": 26,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7907,8 +7907,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7918,8 +7918,8 @@
       "count": 17,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7929,8 +7929,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7940,8 +7940,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7951,8 +7951,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7962,8 +7962,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7973,8 +7973,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7984,8 +7984,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -7995,8 +7995,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8006,8 +8006,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8017,8 +8017,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8028,8 +8028,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8039,8 +8039,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8050,8 +8050,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8061,8 +8061,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8072,8 +8072,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8083,8 +8083,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8094,20 +8094,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
       "last_success": "2026-12-10T21:31:04.730357+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NVIDIA – uutishaku",
@@ -8116,8 +8115,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8127,8 +8126,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8138,8 +8137,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8149,8 +8148,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8160,8 +8159,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8171,8 +8170,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8182,8 +8181,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8193,8 +8192,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8204,20 +8203,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
       "last_success": "2026-12-10T21:31:04.730357+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -8226,8 +8224,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     },
     {
@@ -8237,12 +8235,15 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T21:31:04.730357+00:00",
-      "last_success": "2026-12-10T21:31:04.730357+00:00",
+      "checked": "2026-12-10T22:01:12.017323+00:00",
+      "last_success": "2026-12-10T22:01:12.017323+00:00",
       "failures": 0
     }
   ],
-  "errors": [],
+  "errors": [
+    "Microsoft AI – uutishaku",
+    "Arianespace – uutishaku"
+  ],
   "ai_usage": {
     "day": "2026-12-10",
     "calls": 6,
@@ -8510,8 +8511,8 @@
     ]
   },
   "digest_attempt": {
-    "day": "2026-12-10",
-    "calls": 1,
-    "status": "ok"
+    "day": "2026-12-11",
+    "calls": 0,
+    "status": "daily_limit"
   }
 }
