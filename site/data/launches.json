@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-10T00:01:17.820531+00:00",
-  "last_attempt": "2026-12-10T00:01:17.820531+00:00",
-  "errors": [
-    "SaxaVord: TimeoutError",
-    "Santa Maria: TimeoutError"
-  ],
+  "updated": "2026-12-10T00:30:49.049121+00:00",
+  "last_attempt": "2026-12-10T00:30:49.049121+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -1995,22 +1992,29 @@
   "previous": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-      "name": "Long March 4B | Unknown Payload",
-      "net": "2026-12-09T23:25:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
+      "name": "Long March 4B | Yaogan 56-22 to 27",
+      "net": "2026-12-09T23:27:00Z",
+      "precision": "Minute",
+      "status": 3,
+      "status_name": "Launch Successful",
       "window_start": "2026-12-09T23:19:00Z",
       "window_end": "2026-12-09T23:41:00Z",
-      "updated": "2026-12-04T13:18:30Z",
+      "updated": "2026-12-10T00:11:57Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 4B",
       "pad": "Launch Area 94 (SLS-2 / 603)",
       "location": "Jiuquan Satellite Launch Center, People's Republic of China",
       "europe": false,
-      "mission": "Details TBD.",
+      "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json",
+      "change": {
+        "previous_net": "2026-12-09T23:25:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-09T23:19:00Z",
+        "previous_window_end": "2026-12-09T23:41:00Z",
+        "detected": "2026-12-10T00:30:49.049121+00:00"
+      }
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -2378,20 +2382,20 @@
     "world": [
       {
         "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-        "name": "Long March 4B | Unknown Payload",
-        "net": "2026-12-09T23:25:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "name": "Long March 4B | Yaogan 56-22 to 27",
+        "net": "2026-12-09T23:27:00Z",
+        "precision": "Minute",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-09T23:19:00Z",
         "window_end": "2026-12-09T23:41:00Z",
-        "updated": "2026-12-04T13:18:30Z",
+        "updated": "2026-12-10T00:11:57Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 4B",
         "pad": "Launch Area 94 (SLS-2 / 603)",
         "location": "Jiuquan Satellite Launch Center, People's Republic of China",
         "europe": false,
-        "mission": "Details TBD.",
+        "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
       },
@@ -4280,20 +4284,20 @@
     "history": [
       {
         "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-        "name": "Long March 4B | Unknown Payload",
-        "net": "2026-12-09T23:25:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "name": "Long March 4B | Yaogan 56-22 to 27",
+        "net": "2026-12-09T23:27:00Z",
+        "precision": "Minute",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-09T23:19:00Z",
         "window_end": "2026-12-09T23:41:00Z",
-        "updated": "2026-12-04T13:18:30Z",
+        "updated": "2026-12-10T00:11:57Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 4B",
         "pad": "Launch Area 94 (SLS-2 / 603)",
         "location": "Jiuquan Satellite Launch Center, People's Republic of China",
         "europe": false,
-        "mission": "Details TBD.",
+        "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
       },
