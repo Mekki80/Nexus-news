@@ -1,7 +1,14 @@
 {
   "updated": "2026-12-10T13:01:10.169056+00:00",
-  "last_attempt": "2026-12-10T13:01:10.169056+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-10T13:30:56.301834+00:00",
+  "errors": [
+    "world: HTTPError 429",
+    "history: HTTPError 429",
+    "Andoya: HTTPError 429",
+    "SaxaVord: HTTPError 429",
+    "Esrange: HTTPError 429",
+    "Santa Maria: HTTPError 429"
+  ],
   "upcoming": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
