@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-10T22:00:59.938306+00:00",
-  "last_attempt": "2026-12-10T22:31:04.152018+00:00",
-  "errors": [
-    "world: TimeoutError",
-    "Andoya: TimeoutError",
-    "SaxaVord: TimeoutError",
-    "Esrange: HTTPError 502"
-  ],
+  "updated": "2026-12-10T23:01:10.415884+00:00",
+  "last_attempt": "2026-12-10T23:01:10.415884+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -198,13 +193,13 @@
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-      "net": "2026-12-16T02:35:00Z",
+      "net": "2026-12-17T02:21:00Z",
       "precision": "Minute",
       "status": 8,
       "status_name": "To Be Confirmed",
-      "window_start": "2026-12-16T02:35:00Z",
-      "window_end": "2026-12-16T06:35:00Z",
-      "updated": "2026-12-07T18:11:29Z",
+      "window_start": "2026-12-17T02:21:00Z",
+      "window_end": "2026-12-17T06:21:00Z",
+      "updated": "2026-12-10T22:32:10Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -212,7 +207,14 @@
       "europe": false,
       "mission": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide ",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
+      "change": {
+        "previous_net": "2026-12-16T02:35:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2026-12-16T02:35:00Z",
+        "previous_window_end": "2026-12-16T06:35:00Z",
+        "detected": "2026-12-10T23:01:10.415884+00:00"
+      }
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -2601,13 +2603,13 @@
       {
         "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
         "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-        "net": "2026-12-16T02:35:00Z",
+        "net": "2026-12-17T02:21:00Z",
         "precision": "Minute",
         "status": 8,
         "status_name": "To Be Confirmed",
-        "window_start": "2026-12-16T02:35:00Z",
-        "window_end": "2026-12-16T06:35:00Z",
-        "updated": "2026-12-07T18:11:29Z",
+        "window_start": "2026-12-17T02:21:00Z",
+        "window_end": "2026-12-17T06:21:00Z",
+        "updated": "2026-12-10T22:32:10Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
