@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-10T15:23:02.613063+00:00",
-  "last_attempt": "2026-12-10T16:01:06.432636+00:00",
-  "errors": [
-    "world: TimeoutError",
-    "history: TimeoutError",
-    "Andoya: TimeoutError",
-    "Esrange: HTTPError 502"
-  ],
+  "updated": "2026-12-10T16:31:03.499299+00:00",
+  "last_attempt": "2026-12-10T16:31:03.499299+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -223,7 +218,7 @@
       "status_name": "Go for Launch",
       "window_start": "2026-12-18T00:36:00Z",
       "window_end": "2026-12-18T00:36:00Z",
-      "updated": "2026-11-25T09:14:15Z",
+      "updated": "2026-12-10T16:15:35Z",
       "provider": "Arianespace",
       "rocket": "Ariane 62",
       "pad": "Ariane Launch Area 4",
@@ -2626,7 +2621,7 @@
         "status_name": "Go for Launch",
         "window_start": "2026-12-18T00:36:00Z",
         "window_end": "2026-12-18T00:36:00Z",
-        "updated": "2026-11-25T09:14:15Z",
+        "updated": "2026-12-10T16:15:35Z",
         "provider": "Arianespace",
         "rocket": "Ariane 62",
         "pad": "Ariane Launch Area 4",
