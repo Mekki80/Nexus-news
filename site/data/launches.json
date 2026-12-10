@@ -1,32 +1,8 @@
 {
-  "updated": "2026-12-10T14:01:10.548564+00:00",
-  "last_attempt": "2026-12-10T14:01:10.548564+00:00",
-  "errors": [
-    "history: TimeoutError",
-    "Andoya: TimeoutError",
-    "SaxaVord: TimeoutError",
-    "Esrange: TimeoutError"
-  ],
+  "updated": "2026-12-10T14:30:56.589441+00:00",
+  "last_attempt": "2026-12-10T14:30:56.589441+00:00",
+  "errors": [],
   "upcoming": [
-    {
-      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "name": "Falcon 9 Block 5 | NROL-53",
-      "net": "2026-12-10T14:00:00Z",
-      "precision": "Minute",
-      "status": 5,
-      "status_name": "On Hold",
-      "window_start": "2026-12-10T14:00:00Z",
-      "window_end": "2026-12-10T15:20:00Z",
-      "updated": "2026-12-10T14:00:35Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
-    },
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
       "name": "Long March 4B | Unknown Payload",
@@ -89,6 +65,32 @@
         "previous_window_start": "2026-12-11T06:00:00Z",
         "previous_window_end": "2026-12-11T14:30:00Z",
         "detected": "2026-12-09T20:31:03.468398+00:00"
+      }
+    },
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "net": "2026-12-11T14:00:00Z",
+      "precision": "Minute",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-11T14:00:00Z",
+      "window_end": "2026-12-11T15:20:00Z",
+      "updated": "2026-12-10T14:21:39Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "europe": false,
+      "mission": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json",
+      "change": {
+        "previous_net": "2026-12-10T14:00:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2026-12-10T14:00:00Z",
+        "previous_window_end": "2026-12-10T15:20:00Z",
+        "detected": "2026-12-10T14:30:56.589441+00:00"
       }
     },
     {
@@ -2088,13 +2090,13 @@
     {
       "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
       "name": "Soyuz 2.1b | 16 x Rassvet-3",
-      "net": "2026-12-03T03:30:00Z",
-      "precision": "Hour",
+      "net": "2026-12-03T03:22:00Z",
+      "precision": "Minute",
       "status": 3,
       "status_name": "Launch Successful",
-      "window_start": "2026-12-03T03:30:00Z",
-      "window_end": "2026-12-03T03:30:00Z",
-      "updated": "2026-12-08T00:54:07Z",
+      "window_start": "2026-12-03T03:22:00Z",
+      "window_end": "2026-12-03T03:22:00Z",
+      "updated": "2026-12-10T13:04:09Z",
       "provider": "Russian Federal Space Agency (ROSCOSMOS)",
       "rocket": "Soyuz 2.1b",
       "pad": "43/4 (43R)",
@@ -2102,7 +2104,14 @@
       "europe": true,
       "mission": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json",
+      "change": {
+        "previous_net": "2026-12-03T03:30:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-03T03:30:00Z",
+        "previous_window_end": "2026-12-03T03:30:00Z",
+        "detected": "2026-12-10T14:30:56.589441+00:00"
+      }
     },
     {
       "id": "e2523821-9760-4cb4-ad1f-7ce2e30419bd",
@@ -2412,25 +2421,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/?format=json"
       },
       {
-        "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-        "name": "Falcon 9 Block 5 | NROL-53",
-        "net": "2026-12-10T14:00:00Z",
-        "precision": "Minute",
-        "status": 5,
-        "status_name": "On Hold",
-        "window_start": "2026-12-10T14:00:00Z",
-        "window_end": "2026-12-10T15:20:00Z",
-        "updated": "2026-12-10T14:00:35Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
-      },
-      {
         "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
         "name": "Long March 4B | Unknown Payload",
         "net": "2026-12-11T03:10:00Z",
@@ -2486,6 +2476,25 @@
         "mission": "Note: Payload and customer identities are uncertain.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
+      },
+      {
+        "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+        "name": "Falcon 9 Block 5 | NROL-53",
+        "net": "2026-12-11T14:00:00Z",
+        "precision": "Minute",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-11T14:00:00Z",
+        "window_end": "2026-12-11T15:20:00Z",
+        "updated": "2026-12-10T14:21:39Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "europe": false,
+        "mission": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
       },
       {
         "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -4373,13 +4382,13 @@
       {
         "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
         "name": "Soyuz 2.1b | 16 x Rassvet-3",
-        "net": "2026-12-03T03:30:00Z",
-        "precision": "Hour",
+        "net": "2026-12-03T03:22:00Z",
+        "precision": "Minute",
         "status": 3,
         "status_name": "Launch Successful",
-        "window_start": "2026-12-03T03:30:00Z",
-        "window_end": "2026-12-03T03:30:00Z",
-        "updated": "2026-12-08T00:54:07Z",
+        "window_start": "2026-12-03T03:22:00Z",
+        "window_end": "2026-12-03T03:22:00Z",
+        "updated": "2026-12-10T13:04:09Z",
         "provider": "Russian Federal Space Agency (ROSCOSMOS)",
         "rocket": "Soyuz 2.1b",
         "pad": "43/4 (43R)",
