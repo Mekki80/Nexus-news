@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T00:54:49.746350+00:00",
-  "last_attempt": "2026-12-10T00:54:49.746350+00:00",
-  "trigger": "schedule",
+  "updated": "2026-12-10T01:30:57.562682+00:00",
+  "last_attempt": "2026-12-10T01:30:57.562682+00:00",
+  "trigger": "workflow_dispatch",
   "items": [
     {
       "image": null,
@@ -5960,13 +5960,13 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRGVlNHZtTWllR3pMNUJvSTF0UEFzMjR1SXMxR1ZqUWRPemUyLXpzd1dIdk54WTg0Q2ZJMVo0VDcxdzFWU1I5dHozenBoTzE0X0Foa2VUellpeGR4QTNUbFpoZDJXeV9HTXJxeTBWRlNRY1o2MGJ6R2RRa1ViZkplR3BxX2ZoUUJoVXpMQTlTZlFLZlJBNXpob1RZSzh1NHJmV0ROVmU4cHhRTVl3N0FEVUtYYWVTTUpyRDljcTM0QWtQRWZJTFE?oc=5",
       "summary": "Ukraine’s economy could shrink by 3% next year as Russia blocks Black Sea food exports, minister says The Kyiv Independent",
       "published": "2026-12-08T16:00:30+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -7482,8 +7482,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7493,8 +7493,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7504,8 +7504,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7515,8 +7515,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7526,8 +7526,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7537,8 +7537,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7548,8 +7548,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7559,8 +7559,8 @@
       "count": 29,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7570,19 +7570,19 @@
       "count": 7,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 29,
+      "count": 27,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7592,8 +7592,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7603,8 +7603,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7614,8 +7614,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7625,8 +7625,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7636,8 +7636,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7647,8 +7647,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7658,8 +7658,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7669,8 +7669,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7680,8 +7680,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7691,8 +7691,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7702,8 +7702,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7713,8 +7713,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7724,8 +7724,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7735,8 +7735,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7746,8 +7746,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7757,8 +7757,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7768,8 +7768,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7779,8 +7779,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7790,8 +7790,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7801,8 +7801,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7812,8 +7812,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7823,8 +7823,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7834,8 +7834,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7845,8 +7845,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7856,8 +7856,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7867,8 +7867,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7878,8 +7878,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7889,8 +7889,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     },
     {
@@ -7900,8 +7900,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T00:54:49.746350+00:00",
-      "last_success": "2026-12-10T00:54:49.746350+00:00",
+      "checked": "2026-12-10T01:30:57.562682+00:00",
+      "last_success": "2026-12-10T01:30:57.562682+00:00",
       "failures": 0
     }
   ],
