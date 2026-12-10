@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-10T03:01:43.060113+00:00",
-  "last_attempt": "2026-12-10T03:01:43.060113+00:00",
+  "updated": "2026-12-10T03:30:59.561586+00:00",
+  "last_attempt": "2026-12-10T03:30:59.561586+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "2c6c63c191c2bd59e240",
+      "title": "Venäjällä on uusi jättimäinen puolustusbudjetti – Putinin tämän päivän mediatilaisuutta mainostettiin jopa Manhattanilla - Yle",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9yTGxoNldfY3pjRGt6SG83YzFVb3ltX2VaRkNKZUV0Q2N6alp4YUtmOGVEeEFVaVdBX21YMGJNUmEydw?oc=5",
+      "summary": "Venäjällä on uusi jättimäinen puolustusbudjetti – Putinin tämän päivän mediatilaisuutta mainostettiin jopa Manhattanilla Yle",
+      "published": "2026-12-10T03:00:36+00:00",
+      "source": "Yle – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": "fi",
+      "feed_mode": "search",
+      "related": []
+    },
     {
       "image": null,
       "id": "bf35bf46c7aa82bb20eb",
@@ -719,6 +735,22 @@
     },
     {
       "image": null,
+      "id": "14326a747d257d63a18b",
+      "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmwtU3JvX2ZpMWpfZkFzemgxZFZGQmhsYTBDcjFsb0RjUXJfRElTaHdiZnN6SDNkYkJHcnlBQjB1OTFQZHMyX2pBUGdBaUgycnlsVnhTMjRQN282Uy15X3NCVDZta3NlRE5nYXFMMjF2YjNmRnZUMjBPYWVZaU5lRDAydXVDMThrRnhMbk5PNDNZczFnTFBSU0E5MnAzQUV4d1FKSmozNENCQnFsZmZ6ZzZ4QmVCT3B0UzdkWWZ2eTU?oc=5",
+      "summary": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule NASA (.gov)",
+      "published": "2026-12-09T20:34:54+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "695de9035c11b779c289",
       "title": "US seeks to bring positions of Russia, Ukraine closer together — top diplomat",
       "url": "https://tass.com/world/2232169",
@@ -843,7 +875,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "77dd9346aaf61a063b92",
+          "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGtyal9sd25RVjRNbmp5Ni1jUE43Q0Rsa2RNWHpUUTBTaHYyLVF3MmJkQnAtRjN0ZDMyN1BSNzBpTkhqQWFXTXZKUWpFdlJsX0E5N2tYanRNSFJmZEtGRDN4ekRuSWF3Y3lNZUdKODdEVEw2SE1scGxOMzJMck5hMGdIOExsNElSVWpobU9WbWpKWUdNM25xN0tzWEdRdw?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T19:46:11+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair NASA Science (.gov)"
+        }
+      ],
+      "event_id": "2284368f8298f059b043"
+    },
+    {
+      "image": null,
+      "id": "77dd9346aaf61a063b92",
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGtyal9sd25RVjRNbmp5Ni1jUE43Q0Rsa2RNWHpUUTBTaHYyLVF3MmJkQnAtRjN0ZDMyN1BSNzBpTkhqQWFXTXZKUWpFdlJsX0E5N2tYanRNSFJmZEtGRDN4ekRuSWF3Y3lNZUdKODdEVEw2SE1scGxOMzJMck5hMGdIOExsNElSVWpobU9WbWpKWUdNM25xN0tzWEdRdw?oc=5",
+      "summary": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair NASA Science (.gov)",
+      "published": "2026-12-09T19:46:11+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "2284368f8298f059b043",
+          "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T19:46:11+00:00",
+          "fi_summary": null,
+          "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]"
+        }
+      ],
+      "event_id": "2284368f8298f059b043"
     },
     {
       "image": null,
@@ -908,6 +982,35 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
+    },
+    {
+      "image": null,
+      "id": "e793ae918a7aea0ac1d0",
+      "title": "A Colorful View from the International Space Station - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTkp5WDlralpSYlIwVXctTjBOdEtYSDhaV0hxemlSTHU3R1RFc1BIOG8xaTkzSDA0NjB5TG9LX3VEOFg2dEExRnJmbnhvdHJfU3F4VjBOSllIMkdGdDVMSzEtWGcwNHlxVl9nOUdSd2g0S3hBcF9DUFBTa29OSHJ3XzFFaUItVFpuQU1SblJNakxZQQ?oc=5",
+      "summary": "A Colorful View from the International Space Station NASA (.gov)",
+      "published": "2026-12-09T19:17:26+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "efde95b85116903f0cb4",
+          "title": "A Colorful View from the International Space Station",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T18:50:48+00:00",
+          "fi_summary": null,
+          "summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed […]"
+        }
+      ],
+      "event_id": "e793ae918a7aea0ac1d0"
     },
     {
       "image": null,
@@ -1036,6 +1139,35 @@
     },
     {
       "image": null,
+      "id": "511b6e2303a3f2810af3",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWd3VHUwX3JqbE1KcThLTnk4RV9xaTJiTFFoVXg1ZHp1TEwzNHpJUDhFckh6OWhUeklMQkV2QlppamhYVDQtbFRVUGRjcVJnbVFsQ2ZEdkh1TG9qakVzSHlWZ3ZmR2wwWkNoQlZjakdrWjNITGNTdF9BelNqWV9HbWNBbVdnRVI3cUliMGozZFpWVHR1LVd1dFV3?oc=5",
+      "summary": "NASA Missions Benefit US Economy with Jobs, New Technologies NASA (.gov)",
+      "published": "2026-12-09T18:50:58+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "bf4922262590fe4fa3ee",
+          "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T18:14:54+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]"
+        }
+      ],
+      "event_id": "511b6e2303a3f2810af3"
+    },
+    {
+      "image": null,
       "id": "efde95b85116903f0cb4",
       "title": "A Colorful View from the International Space Station",
       "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
@@ -1048,7 +1180,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "e793ae918a7aea0ac1d0",
+          "title": "A Colorful View from the International Space Station - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTkp5WDlralpSYlIwVXctTjBOdEtYSDhaV0hxemlSTHU3R1RFc1BIOG8xaTkzSDA0NjB5TG9LX3VEOFg2dEExRnJmbnhvdHJfU3F4VjBOSllIMkdGdDVMSzEtWGcwNHlxVl9nOUdSd2g0S3hBcF9DUFBTa29OSHJ3XzFFaUItVFpuQU1SblJNakxZQQ?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T19:17:26+00:00",
+          "fi_summary": null,
+          "summary": "A Colorful View from the International Space Station NASA (.gov)"
+        }
+      ],
+      "event_id": "e793ae918a7aea0ac1d0"
     },
     {
       "image": null,
@@ -1128,7 +1273,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "511b6e2303a3f2810af3",
+          "title": "NASA Missions Benefit US Economy with Jobs, New Technologies - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWd3VHUwX3JqbE1KcThLTnk4RV9xaTJiTFFoVXg1ZHp1TEwzNHpJUDhFckh6OWhUeklMQkV2QlppamhYVDQtbFRVUGRjcVJnbVFsQ2ZEdkh1TG9qakVzSHlWZ3ZmR2wwWkNoQlZjakdrWjNITGNTdF9BelNqWV9HbWNBbVdnRVI3cUliMGozZFpWVHR1LVd1dFV3?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T18:50:58+00:00",
+          "fi_summary": null,
+          "summary": "NASA Missions Benefit US Economy with Jobs, New Technologies NASA (.gov)"
+        }
+      ],
+      "event_id": "511b6e2303a3f2810af3"
     },
     {
       "image": null,
@@ -1240,6 +1398,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "dbb4e64577cfd7810d7c",
+      "title": "Boosting student satellite missions at ESA - ESA",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBON1FfQTVfNTRQQXZwcDRwX3MxZ0tuenBhejBTXzZFNVhGSXpkV3NEVi1CZWtDNm9fNjQyUkliVzhOXzBJWU9sYVdobjZ4ckVidU1FWjVfZlVQZEpFaHpfQnQ3WGY1c0Z3aTcwT214RExMSWxld3FQNw?oc=5",
+      "summary": "Boosting student satellite missions at ESA ESA",
+      "published": "2026-12-09T17:57:30+00:00",
+      "source": "ESA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -1381,7 +1555,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
-      "related": []
+      "related": [
+        {
+          "id": "7ceb960f609acf3c0bf3",
+          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRsTjNjdmV1bnNvWG1McGtRT3lxd2d4YmoyNlBfeXVCRUo1UkU5TDR1U2gwcHBPS1VoQS00V1V0anVfUENaTWExR3VQTDFjVWltNWhfbEFueWF6NXg2a29FS1VMako2R2k3RlV4a1BMNXQta0JYSHhPMF90ZjV2QlN4Z1VmdGZUbld5dzZqalNlRk1OWk13TTVHQWhFMjhlb2hyYmFlcm9uTDlHenFjRUlodw?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T17:33:54+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon NASA (.gov)"
+        }
+      ],
+      "event_id": "7ceb960f609acf3c0bf3"
     },
     {
       "image": null,
@@ -1398,6 +1585,35 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
+    },
+    {
+      "image": null,
+      "id": "7ceb960f609acf3c0bf3",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWRsTjNjdmV1bnNvWG1McGtRT3lxd2d4YmoyNlBfeXVCRUo1UkU5TDR1U2gwcHBPS1VoQS00V1V0anVfUENaTWExR3VQTDFjVWltNWhfbEFueWF6NXg2a29FS1VMako2R2k3RlV4a1BMNXQta0JYSHhPMF90ZjV2QlN4Z1VmdGZUbld5dzZqalNlRk1OWk13TTVHQWhFMjhlb2hyYmFlcm9uTDlHenFjRUlodw?oc=5",
+      "summary": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon NASA (.gov)",
+      "published": "2026-12-09T17:33:54+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "8d4f6a823fb999c5c175",
+          "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon - NASA Jet Propulsion Laboratory (JPL) (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzZGVzFOZldLcUEzUThOLVhZa3hIOHdvYVEtQ2lmQW5kU0NkaUpPWHlvOWExRk5iZHZnelRidDZGR2wtZXBDbDdmWW9IZHMyZ25vU3ExUnhHeVR1NzIwMjJZLUxqZ21CSjFuXzNsUmtEX1ZkMHhuSzQxSmppSE0yLUxEMmVGUEhnWWhfWTFPN0tOV0JwN2FUbkpOaUtoaUU?oc=5",
+          "source": "JPL – uutishaku",
+          "kind": "official",
+          "published": "2026-12-09T17:36:02+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon NASA Jet Propulsion Laboratory (JPL) (.gov)"
+        }
+      ],
+      "event_id": "7ceb960f609acf3c0bf3"
     },
     {
       "image": null,
@@ -1456,6 +1672,17 @@
           "published": "2026-12-09T17:30:08+00:00",
           "fi_summary": null,
           "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]"
+        },
+        {
+          "id": "5981235fa305fbd26ba2",
+          "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUxGYVZJNjdCQ0xVRVhaNVVXUVlKckc5RkFES1k5RWZldElUVFdXUHF2SzlQYUNRSlhucWp3UGMzR1JNR1VjN1JFLU10OXpqMlVsNzA2bzF3cDM2OC1qczlyN19rTWkyNjVLMFlwWnNyOHM3SjFLSXRYaGRDQTFNYi1fb0xhbmhVU0Q4Q3dWUUEwanVKZ0ZHbzYwdVMxaXU5a3h6UlVzSmVPcHFwZkVTd0ZRMDQ4bTg?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T17:30:08+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope NASA Science (.gov)"
         }
       ],
       "event_id": "45de754384a3fd61318a"
@@ -1480,6 +1707,57 @@
           "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
           "fi_title": null,
           "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T17:30:08+00:00",
+          "fi_summary": null,
+          "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]"
+        },
+        {
+          "id": "5981235fa305fbd26ba2",
+          "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUxGYVZJNjdCQ0xVRVhaNVVXUVlKckc5RkFES1k5RWZldElUVFdXUHF2SzlQYUNRSlhucWp3UGMzR1JNR1VjN1JFLU10OXpqMlVsNzA2bzF3cDM2OC1qczlyN19rTWkyNjVLMFlwWnNyOHM3SjFLSXRYaGRDQTFNYi1fb0xhbmhVU0Q4Q3dWUUEwanVKZ0ZHbzYwdVMxaXU5a3h6UlVzSmVPcHFwZkVTd0ZRMDQ4bTg?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T17:30:08+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope NASA Science (.gov)"
+        }
+      ],
+      "event_id": "45de754384a3fd61318a"
+    },
+    {
+      "image": null,
+      "id": "5981235fa305fbd26ba2",
+      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLUxGYVZJNjdCQ0xVRVhaNVVXUVlKckc5RkFES1k5RWZldElUVFdXUHF2SzlQYUNRSlhucWp3UGMzR1JNR1VjN1JFLU10OXpqMlVsNzA2bzF3cDM2OC1qczlyN19rTWkyNjVLMFlwWnNyOHM3SjFLSXRYaGRDQTFNYi1fb0xhbmhVU0Q4Q3dWUUEwanVKZ0ZHbzYwdVMxaXU5a3h6UlVzSmVPcHFwZkVTd0ZRMDQ4bTg?oc=5",
+      "summary": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope NASA Science (.gov)",
+      "published": "2026-12-09T17:30:08+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "45de754384a3fd61318a",
+          "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T17:30:08+00:00",
+          "fi_summary": null,
+          "summary": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]"
+        },
+        {
+          "id": "ba02639ac9a979e0875d",
+          "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
           "source": "NASA",
           "kind": "official",
           "published": "2026-12-09T17:30:08+00:00",
@@ -2015,7 +2293,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "e1573b926ab0d8cdb3f3",
+          "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVZpeS01NXZMeENKc0FIdEJuZjZSa0YtOVpjX1V1LXdleGY1MTlrX0QyTTJkSGVtbXZNM1h4ZVpaNTFVNm1jbW5kdFJQMUdBcWxXbG1rbGlsbVdNWXg2OHpBM2xtaVdqcUlmeG52N3VGTTE3ekZNNEpUM0Y0MHQ3b01NeEU1Z2d4Qzh3NE9nSU1UaVlHUVJZWG9Eb2cyVTB4R0FRWEtRaFNZS3FFRFNB?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T15:37:07+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight NASA Science (.gov)"
+        }
+      ],
+      "event_id": "47f184e1bb16e4ece53c"
+    },
+    {
+      "image": null,
+      "id": "e1573b926ab0d8cdb3f3",
+      "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVZpeS01NXZMeENKc0FIdEJuZjZSa0YtOVpjX1V1LXdleGY1MTlrX0QyTTJkSGVtbXZNM1h4ZVpaNTFVNm1jbW5kdFJQMUdBcWxXbG1rbGlsbVdNWXg2OHpBM2xtaVdqcUlmeG52N3VGTTE3ekZNNEpUM0Y0MHQ3b01NeEU1Z2d4Qzh3NE9nSU1UaVlHUVJZWG9Eb2cyVTB4R0FRWEtRaFNZS3FFRFNB?oc=5",
+      "summary": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight NASA Science (.gov)",
+      "published": "2026-12-09T15:37:07+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "47f184e1bb16e4ece53c",
+          "title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-09T15:37:07+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica."
+        }
+      ],
+      "event_id": "47f184e1bb16e4ece53c"
     },
     {
       "image": null,
@@ -5976,13 +6296,13 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmxOeWpjb09kWkIxLWNRcW80QW9BZkpoYmxzdHY5ZlV4ak1wUlFidWxEVHF6RnJiTDB1Y3Eta3g5Wi1ucXNKWm05ZUxZcHVoWVpWWjBNcnJQLUF3TUZGQXFMYU41a0FrWWtadXR3RVRQbmVWZTJfeEppYlZ5b2ZHTDhrSEpGYTJaZ1h4MDJvdW13Rm16R3BDbi13QXlQZDZDMGlHOA?oc=5",
       "summary": "Ukraine peace talks have become an all-inclusive tour with no destination The Kyiv Independent",
       "published": "2026-12-08T16:44:29+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -6338,22 +6658,6 @@
       "related": []
     },
     {
-      "image": null,
-      "id": "f7c21338a517c2a67e74",
-      "title": "Lue tästä Ukrainan presidentti Volodymyr Zelenskyin puhe eduskunnalle - Yle",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBET194S0JXTWpYRHdaNkRtaHhEYnZGcTVObE1tUEs3N1NVd1pFSUxlSmRkb3k5R0s2S3RLTzVIZjBmZw?oc=5",
-      "summary": "Lue tästä Ukrainan presidentti Volodymyr Zelenskyin puhe eduskunnalle Yle",
-      "published": "2026-12-08T13:56:12+00:00",
-      "source": "Yle – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": "fi",
-      "feed_mode": "search",
-      "related": []
-    },
-    {
       "image": "https://spectrum.ieee.org/media-library/illustration-of-a-large-data-center-facility.jpg?id=68823283&width=980",
       "id": "1f6c931bd61d46b4505d",
       "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
@@ -6399,7 +6703,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
-      "related": []
+      "related": [
+        {
+          "id": "b3b3fb97a88d141ffe5e",
+          "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents - Facebook",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVV9EcHlReDVYaXcxMkNTZ2pCNnBNUC1UZktxU1hMTGpKc2V6dndtRWpMb1JEb25YeENWSXZ3eVRRMEFWUGtMUlFjSXF6d1Ewelpvbk83QWdaWjRjVDBNd2ZqTklwTkMwbzFVVWtwUVB2VzhVSVQyVjBFZkN2R1E2eEFkMTdBWnRvQlRTWWViS05WQXFKRkVteFBkN1Z2NFlsTTA2VndpazZEVXpHMXFJOElkWQ?oc=5",
+          "source": "Meta AI – uutishaku",
+          "kind": "official",
+          "published": "2026-12-08T12:00:20+00:00",
+          "fi_summary": null,
+          "summary": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents Facebook"
+        }
+      ],
+      "event_id": "6580a28d567604dd5f36"
+    },
+    {
+      "image": null,
+      "id": "b3b3fb97a88d141ffe5e",
+      "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVV9EcHlReDVYaXcxMkNTZ2pCNnBNUC1UZktxU1hMTGpKc2V6dndtRWpMb1JEb25YeENWSXZ3eVRRMEFWUGtMUlFjSXF6d1Ewelpvbk83QWdaWjRjVDBNd2ZqTklwTkMwbzFVVWtwUVB2VzhVSVQyVjBFZkN2R1E2eEFkMTdBWnRvQlRTWWViS05WQXFKRkVteFBkN1Z2NFlsTTA2VndpazZEVXpHMXFJOElkWQ?oc=5",
+      "summary": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents Facebook",
+      "published": "2026-12-08T12:00:20+00:00",
+      "source": "Meta AI – uutishaku",
+      "category": "ai",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": [
+        {
+          "id": "6580a28d567604dd5f36",
+          "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents - Facebook",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVV9EcHlReDVYaXcxMkNTZ2pCNnBNUC1UZktxU1hMTGpKc2V6dndtRWpMb1JEb25YeENWSXZ3eVRRMEFWUGtMUlFjSXF6d1Ewelpvbk83QWdaWjRjVDBNd2ZqTklwTkMwbzFVVWtwUVB2VzhVSVQyVjBFZkN2R1E2eEFkMTdBWnRvQlRTWWViS05WQXFKRkVteFBkN1Z2NFlsTTA2VndpazZEVXpHMXFJOElkWdIBuAFBVV95cUxQNmhWZ0Fib3dobkZMdzlfbFpaRE03NVFaUGdNY3M4ZUlQeUhQSVNOS0x1NTI5c0xQakx3cTJBZFpLSEtTN1lybllDeWp5TWVDdzF4Vm4xNGU3YUJGRWt1WGE0TW5rR3VSQmpiVDZIamFqNmM3cmVIMHdyX19XRk1Rc3QxaEpCMUtUcnMxbzRCdGMxMlJnLVE2Zkx4VmVNOUc0eTk5LTFqbTVVeU91Z0xORW85M0lEU2Yz?oc=5",
+          "source": "Meta AI – uutishaku",
+          "kind": "official",
+          "published": "2026-12-08T12:00:20+00:00",
+          "fi_summary": null,
+          "summary": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents Facebook"
+        }
+      ],
+      "event_id": "6580a28d567604dd5f36"
     },
     {
       "image": null,
@@ -7315,102 +7661,6 @@
     },
     {
       "image": null,
-      "id": "b74f3d58b92e183e53bd",
-      "title": "Fornax A - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14YmliT1pySF9kRFRFNVp5c2ltVkt3VExJcktYMXZQQWxiYkd3YTRjMXFtYTctY1VtcHhBR3BYZmlROUk5TE1wZkczcnR0Wkw1US1FeTZIRTNlUQ?oc=5",
-      "summary": "Fornax A NASA Science (.gov)",
-      "published": "2026-12-07T20:32:37+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "968018d3c4dd9267bbd1",
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU8tS3p5dy1LODgxMkFaV0VYang1MTREVWNMeGVjVjlmOWVTTHo0MEFFaDlMVDFZeVR0TVpaNGxkNkE4eHo1SldPRG85TGdUTExxNGQzaUhEcVJ0YVB0emZMUnM3eFlJUWt1TmZmSmZxMlItVFh1aUdYWjhGRjJWNWtlV1R4cEU5SkFERGUtRTZIVk1VMzIwaG0zZHNPcG9MZUZrY1poWjdScUMyQ2FJT2xuSmdTdFV5OVNSWEVR?oc=5",
-      "summary": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae NASA Science (.gov)",
-      "published": "2026-12-07T20:31:28+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "3ae49187d42b1c723898",
-      "title": "Roman Cancels Out Beta Carinae’s Light - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2pjdVZUclVTaHpsXzY4OFlyTHl5YXhCWFZtR2gwZXpXYndkM0dDRzNxSHp2amlTQ2h4Sm5lNzhUSTk0aXBES1pEcE91bm45bE9sakVZQ1ZyYnJWeWdDamF5TXB3UXBuT0xscl83cVNRZi1xak80NjhHSjVvUW5fbw?oc=5",
-      "summary": "Roman Cancels Out Beta Carinae’s Light NASA Science (.gov)",
-      "published": "2026-12-07T20:31:21+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "1ae424ce16d6a7f04474",
-      "title": "Large Magellanic Cloud - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUFJoaHJxTkNfRGpNY3M2cmZ6WFN1UlFpd2VhNkFNN0lwQmZpeGpZX25MWG4wV05KMnhnSUxoVlpfX2JjSHdwUFI4cktKZ3EzOEFiUUFBR0R0UFFPc1Z6aVJ3WElsZXhVWUszcA?oc=5",
-      "summary": "Large Magellanic Cloud NASA Science (.gov)",
-      "published": "2026-12-07T20:30:48+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "a987c5c157551ec0cb63",
-      "title": "Expanding Our View of Star-forming Regions - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRnZvLUM3YlRySzlIeGptenl0azdnUExMem90dEtUcENfWmFQY0t1ckxpakRZVm1fUnRmV3NfLWNfeDFJX3Q5eHM5aHQtQ0JNTlVBTHNTVnNvYXN4bWRyWUx2X0pBNGJOS0wzZi04WnBqNlRFOTN3dk96RWlBTzFoMWZFRzBtRXc?oc=5",
-      "summary": "Expanding Our View of Star-forming Regions NASA Science (.gov)",
-      "published": "2026-12-07T20:30:22+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "c652635107bd02cdb5b0",
-      "title": "Carina Nebula Complex - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNRGlMcFdpbENxUFJEaGZiWGZlNVJnSjdhcWZvRTRBU2ZndERtd1BCNHpDTmFOVW8yWXVBbnVjdGJMUXJJaERSQzhERE9Sa2JfSTdPSXVLa0w5Y25GdzRDRE9QRG5FLXNvdW44?oc=5",
-      "summary": "Carina Nebula Complex NASA Science (.gov)",
-      "published": "2026-12-07T20:30:15+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "99aa42efd920fcb460fd",
       "title": "Suno wants to redefine what counts as AI-generated music with new label",
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
@@ -7424,54 +7674,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "7554f762b76551620829",
-      "title": "Inside Motional’s road to driverless robotaxis with Uber",
-      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
-      "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers. The post Inside Motional’s road to driverless robotaxis with Uber appeared first on The Robot Report .",
-      "published": "2026-12-07T18:53:47+00:00",
-      "source": "The Robot Report",
-      "category": "ai",
-      "kind": "media",
-      "topic_hint": "robots",
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "94899c01f41d656c71a7",
-      "title": "OneWeb Launch 21 Mission - SpaceX",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
-      "summary": "OneWeb Launch 21 Mission SpaceX",
-      "published": "2026-12-07T15:50:00+00:00",
-      "source": "SpaceX – uutishaku",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "246348309e1d9dd8794c",
-      "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-      "url": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-      "summary": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-      "published": "2026-12-07T15:08:07+00:00",
-      "source": "Spaceflight Now",
-      "category": "space",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7479,22 +7681,23 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "SpaceNews",
@@ -7503,8 +7706,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7514,8 +7717,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7525,8 +7728,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7536,8 +7739,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7547,8 +7750,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7558,8 +7761,8 @@
       "count": 29,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7569,19 +7772,19 @@
       "count": 7,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 27,
+      "count": 25,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7591,8 +7794,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7602,8 +7805,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7613,8 +7816,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7624,19 +7827,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7645,8 +7849,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7656,8 +7860,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7666,9 +7870,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
       "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7677,29 +7881,31 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "NATO – uutishaku",
@@ -7708,8 +7914,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7719,19 +7925,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -7740,20 +7947,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
       "last_success": "2026-12-10T03:01:43.060113+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Microsoft AI – uutishaku",
@@ -7762,19 +7968,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
@@ -7783,8 +7990,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7794,8 +8001,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7805,8 +8012,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7816,8 +8023,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7827,8 +8034,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7838,19 +8045,20 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "JPL – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
@@ -7859,8 +8067,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
@@ -7870,19 +8078,20 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T02:30:59.508314+00:00",
-      "failures": 1
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
+      "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -7891,27 +8100,20 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T03:01:43.060113+00:00",
-      "last_success": "2026-12-10T03:01:43.060113+00:00",
+      "checked": "2026-12-10T03:30:59.561586+00:00",
+      "last_success": "2026-12-10T03:30:59.561586+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "ESA",
-    "Google DeepMind",
     "Anthropic – uutishaku",
-    "BOFIT – uutishaku",
-    "Suomen viranomaiset – uutishaku",
-    "Yhdysvaltain hallinto – uutishaku",
-    "NVIDIA – uutishaku",
-    "JPL – uutishaku",
-    "Euroopan avaruusteollisuus – uutishaku"
+    "Mistral AI – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-10",
-    "calls": 1,
-    "last_call": "2026-12-10T00:01:46.994182+00:00",
-    "status": "scheduled_pause"
+    "calls": 2,
+    "last_call": "2026-12-10T03:30:59.561586+00:00",
+    "status": "TimeoutError"
   },
   "digest": {
     "day": "2026-12-10",
