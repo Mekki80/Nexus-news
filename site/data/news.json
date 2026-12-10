@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-10T02:01:29.512285+00:00",
-  "last_attempt": "2026-12-10T02:01:29.512285+00:00",
+  "updated": "2026-12-10T02:30:59.508314+00:00",
+  "last_attempt": "2026-12-10T02:30:59.508314+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "9b5093a431ac3dcec9d3",
+      "title": "Rep. Anna Paulina Luna says she received threats from Ukrainian citizen",
+      "url": "https://tass.com/world/2232209",
+      "summary": "The lawmaker said that FBI representatives were in contact with the Ukrainian government regarding the incident",
+      "published": "2026-12-10T02:10:18+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "71592f425515ccba50bd",
+      "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+      "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
+      "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+      "published": "2026-12-10T02:03:43+00:00",
+      "source": "Spaceflight Now",
+      "category": "space",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "aca9324069f97c062ae0",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "published": "2026-12-10T02:00:00+00:00",
+      "source": "TechCrunch – AI",
+      "category": "ai",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "7e7eab0b3fbb8011f10d",
@@ -5912,13 +5960,13 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmxOeWpjb09kWkIxLWNRcW80QW9BZkpoYmxzdHY5ZlV4ak1wUlFidWxEVHF6RnJiTDB1Y3Eta3g5Wi1ucXNKWm05ZUxZcHVoWVpWWjBNcnJQLUF3TUZGQXFMYU41a0FrWWtadXR3RVRQbmVWZTJfeEppYlZ5b2ZHTDhrSEpGYTJaZ1h4MDJvdW13Rm16R3BDbi13QXlQZDZDMGlHOA?oc=5",
       "summary": "Ukraine peace talks have become an all-inclusive tour with no destination The Kyiv Independent",
       "published": "2026-12-08T16:44:29+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -6303,22 +6351,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "61587bdde3746261afc7",
-      "title": "Ukraine secures funding for shelters, air defense during Zelensky's visit to Finland - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS2M0dUZWRGdIeUxIRENLaWJKbmM1NjhIVEpKWndneGh4T09YYjFzZnI5NFh4a2E5amt5d2ViUmlCZE9qOXhweHhDVVI3WlB0ZU1QVWZBVEJvckhXZEx6X01sdE82clBETzhhUVR0VFNSZDZCWlQ1WXFlQ1N0OFJTMVdiR0R2NG9VRmNxOVVUeFZMX016VkRuVG5ZSmZ6M3BGRktzb0JSQTk5WVRBUERhbg?oc=5",
-      "summary": "Ukraine secures funding for shelters, air defense during Zelensky's visit to Finland The Kyiv Independent",
-      "published": "2026-12-08T13:22:55+00:00",
-      "source": "Kyiv Independent",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -7411,22 +7443,6 @@
     },
     {
       "image": null,
-      "id": "8357303e61c7e7711d5b",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
-      "published": "2026-12-07T18:28:21+00:00",
-      "source": "MIT Technology Review – AI",
-      "category": "ai",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "94899c01f41d656c71a7",
       "title": "OneWeb Launch 21 Mission - SpaceX",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOU9oRGI0dTFhVkZyMjAxM0JMU2tjUU9fd01NUHFKTW4xSnpGWWpMaEE4b1pkd1ppblBJUUZ5MFpqOXg4eDBWcUppdzFCd1BtcS1FV2hieEJjZw?oc=5",
@@ -7456,22 +7472,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "dd3d62d727c41e197f30",
-      "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
-      "url": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
-      "summary": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the International Space Station (ISS). In a 7 December social media post, Vautrin announced that she had presented Adenot with the decoration during a […] The post ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defe",
-      "published": "2026-12-07T14:52:28+00:00",
-      "source": "European Spaceflight",
-      "category": "space",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7482,19 +7482,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T01:30:57.562682+00:00",
-      "failures": 1
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
+      "failures": 0
     },
     {
       "name": "SpaceNews",
@@ -7503,8 +7504,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7514,8 +7515,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7525,8 +7526,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7536,19 +7537,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T01:30:57.562682+00:00",
-      "failures": 1
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
+      "failures": 0
     },
     {
       "name": "Meduza (EN)",
@@ -7557,8 +7559,8 @@
       "count": 29,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7568,8 +7570,8 @@
       "count": 7,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7579,8 +7581,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7590,19 +7592,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T01:30:57.562682+00:00",
-      "failures": 1
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
+      "failures": 0
     },
     {
       "name": "ISW – uutishaku",
@@ -7611,8 +7614,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7622,8 +7625,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7633,8 +7636,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7644,8 +7647,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7655,8 +7658,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7666,8 +7669,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7677,8 +7680,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7688,19 +7691,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T01:30:57.562682+00:00",
-      "failures": 1
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
+      "failures": 0
     },
     {
       "name": "NATO – uutishaku",
@@ -7709,8 +7713,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7720,8 +7724,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7731,8 +7735,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7742,29 +7746,31 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T01:30:57.562682+00:00",
-      "failures": 1
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
+      "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T01:30:57.562682+00:00",
-      "failures": 1
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
+      "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
@@ -7773,8 +7779,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7784,8 +7790,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7795,8 +7801,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7806,8 +7812,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7817,8 +7823,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7828,8 +7834,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7839,8 +7845,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7850,8 +7856,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7861,19 +7867,20 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T01:30:57.562682+00:00",
-      "failures": 1
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
+      "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -7882,8 +7889,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     },
     {
@@ -7893,20 +7900,12 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-10T02:01:29.512285+00:00",
-      "last_success": "2026-12-10T02:01:29.512285+00:00",
+      "checked": "2026-12-10T02:30:59.508314+00:00",
+      "last_success": "2026-12-10T02:30:59.508314+00:00",
       "failures": 0
     }
   ],
-  "errors": [
-    "ESA",
-    "Kyiv Independent",
-    "Reuters – uutishaku",
-    "Suomen viranomaiset – uutishaku",
-    "Mistral AI – uutishaku",
-    "Microsoft AI – uutishaku",
-    "Arianespace – uutishaku"
-  ],
+  "errors": [],
   "ai_usage": {
     "day": "2026-12-10",
     "calls": 1,
