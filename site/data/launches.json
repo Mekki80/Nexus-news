@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T14:30:54.183790+00:00",
-  "last_attempt": "2026-12-11T14:30:54.183790+00:00",
+  "updated": "2026-12-11T15:01:02.520515+00:00",
+  "last_attempt": "2026-12-11T15:01:02.520515+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -1062,6 +1062,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/?format=json"
     },
     {
+      "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+      "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+      "net": "2027-03-31T00:00:00Z",
+      "precision": "Quarter 1",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "updated": "2025-12-10T18:29:21Z",
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "pad": "Ariane Launch Area 4",
+      "location": "Guiana Space Centre, French Guiana",
+      "europe": false,
+      "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
+    },
+    {
       "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
       "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
       "net": "2027-03-31T00:00:00Z",
@@ -1155,25 +1174,6 @@
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/?format=json"
-    },
-    {
-      "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
-      "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
-      "net": "2027-03-31T00:00:00Z",
-      "precision": "Quarter 1",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-03-31T00:00:00Z",
-      "window_end": "2027-03-31T00:00:00Z",
-      "updated": "2025-12-10T18:29:21Z",
-      "provider": "Arianespace",
-      "rocket": "Ariane 62",
-      "pad": "Ariane Launch Area 4",
-      "location": "Guiana Space Centre, French Guiana",
-      "europe": false,
-      "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
     },
     {
       "id": "f0460950-3cb6-4889-8cbe-707f063d0565",
@@ -3451,6 +3451,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/?format=json"
       },
       {
+        "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
+        "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
+        "net": "2027-03-31T00:00:00Z",
+        "precision": "Quarter 1",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-03-31T00:00:00Z",
+        "window_end": "2027-03-31T00:00:00Z",
+        "updated": "2025-12-10T18:29:21Z",
+        "provider": "Arianespace",
+        "rocket": "Ariane 62",
+        "pad": "Ariane Launch Area 4",
+        "location": "Guiana Space Centre, French Guiana",
+        "europe": false,
+        "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
+      },
+      {
         "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
         "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
         "net": "2027-03-31T00:00:00Z",
@@ -3544,25 +3563,6 @@
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/?format=json"
-      },
-      {
-        "id": "c73425e7-d668-4b80-b123-39cff09b31d7",
-        "name": "Ariane 62 | Galileo L16 (FOC FM29 & FM30)",
-        "net": "2027-03-31T00:00:00Z",
-        "precision": "Quarter 1",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-03-31T00:00:00Z",
-        "window_end": "2027-03-31T00:00:00Z",
-        "updated": "2025-12-10T18:29:21Z",
-        "provider": "Arianespace",
-        "rocket": "Ariane 62",
-        "pad": "Ariane Launch Area 4",
-        "location": "Guiana Space Centre, French Guiana",
-        "europe": false,
-        "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
       },
       {
         "id": "f0460950-3cb6-4889-8cbe-707f063d0565",
