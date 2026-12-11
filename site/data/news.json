@@ -1,8 +1,248 @@
 {
-  "updated": "2026-12-11T15:31:19.265876+00:00",
-  "last_attempt": "2026-12-11T15:31:19.265876+00:00",
+  "updated": "2026-12-11T16:01:28.903751+00:00",
+  "last_attempt": "2026-12-11T16:01:28.903751+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "6a08ab3e35c5cc49eb9b",
+      "title": "Friendly nations express condolences to Russia after Ukraine’s attack on Taganrog",
+      "url": "https://tass.com/politics/2233789",
+      "summary": "According to the latest data, 14 people were killed and 101 sustained various injuries",
+      "published": "2026-12-11T15:59:40+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "e35f5455754c472157fa",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "published": "2026-12-11T15:59:27+00:00",
+      "source": "TechCrunch – AI",
+      "category": "ai",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "01b903a4f21b30755f88",
+      "title": "Belarus notes decrease in number of NATO exercises in neighboring countries",
+      "url": "https://tass.com/world/2233787",
+      "summary": "Viktor Khrenin revealed that major NATO drills previously held in the Baltic states and Poland had concluded and participating units had returned to their permanent bases",
+      "published": "2026-12-11T15:59:13+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "0542d5665f8e066707a5",
+      "title": "EU representatives approved 22nd package of anti-Russian sanctions — Reuters",
+      "url": "https://tass.com/world/2233781",
+      "summary": "The EU foreign ministers are to approve this package now",
+      "published": "2026-12-11T15:50:56+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "f7de63628047648d7106",
+      "title": "Hypersonic Missions",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hypersonic-missions/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Hypersonic Missions The design of any aircraft or spacecraft begins with a definition of the mission of the aircraft. Aircraft mission dictates the size of the vehicle, the materials to be used, the environment in which the aircraft must operate, and the type of propulsion system. For hypersonic aircraft, three principle missions have been […]",
+      "published": "2026-12-11T15:49:19+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "220dd61b422a1941bae0",
+      "title": "Engine Parameter Interactive",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/engine-parameter-interactive/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Engine Parameter Interactive General Instructions This program is designed to be interactive. There are several different types of widgets that you use to work with the program. Screen The program screen is divided into four main parts: Engine Design Process You can choose from four different types of engines: a simple […]",
+      "published": "2026-12-11T15:48:29+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "9de9e3bdd4c7020cbc2f",
+      "title": "Ramjet Propulsion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-propulsion/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet Propulsion Working Fluid Is the Surrounding Air Shown above is a picture of an X-15 rocket-powered airplane with a ramjet slung underneath its body. In this propulsion system, a rocket is used to bring the ramjet up to speed before it produces thrust. Because the ramjet uses external air for […]",
+      "published": "2026-12-11T15:48:13+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "c55829973f023204e89c",
+      "title": "Scramjet Propulsion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/scramjet-propulsion/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Scramjet Propulsion Working Fluid Is the Surrounding Air Shown above is an artist drawing of the X-43A scramjet-powered aircraft. This aircraft is un-manned and launched from a B-52 on the nose of a Pegasus rocket. The rocket powers the X-43 to near Mach 7 where the X-43 separates from the rocket […]",
+      "published": "2026-12-11T15:47:55+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "56fc34102c2d0751b13e",
+      "title": "Ramjet/Scramjet Thrust",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-scramjet/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet/Scramjet Thrust Ramjets and Scramjets A ramjet engine provides a simple, light propulsion system for high-speed flight. Likewise, the supersonic combustion ramjet, or scramjet, provides high thrust and low weight for hypersonic flight speeds. Unlike a turbojet engine, ramjets and scramjets have no moving parts, only an inlet, a combustor that consists of a fuel injector and a flame holder, and […]",
+      "published": "2026-12-11T15:47:39+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "ba4e01a2d5855440a69f",
+      "title": "Rocket Propulsion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-propulsion/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rocket Propulsion Working Fluid is Hot Rocket Exhaust On this page, we show a picture of an X-15 rocket-powered airplane at the upper left and a picture of a rocket engine test at the lower right. For the picture at the right, we only see the outside of the rocket nozzle, […]",
+      "published": "2026-12-11T15:47:22+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "67ed1bf191f3e2c49489",
+      "title": "Gas Turbine Propulsion",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbine-propulsion/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Gas Turbine Propulsion Working Fluid is the Surrounding Air Turbine engines come in a wide variety of shapes and sizes because of the many different aircraft missions. All gas turbine engines have some parts in common, however. On the slide, we see pictures of four different aircraft equipped with gas turbine […]",
+      "published": "2026-12-11T15:46:57+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "94524ad8cd7e642ef420",
+      "title": "Turbojet Thrust",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbojet-thrust/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbojet Thrust Turbojet Most modern passenger and military aircraft are powered by gas turbine engines, which are also called jet engines. The first and simplest type of gas turbine is the turbojet. How does a turbojet work? On this page, we show a schematic drawing of a turbojet engine. The parts of the engine are described […]",
+      "published": "2026-12-11T15:46:40+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "62e185bc678f94f01921",
+      "title": "Ramjet Parts",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ramjet-parts/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ramjet Parts Ramjet Engine For high supersonic or hypersonic flight, the ideal propulsion system is a ramjet. A ramjet uses the forward speed of the aircraft to compress the incoming air and, therefore, has fewer moving parts than a turbine engine. On Figure 1, we show a computer drawing of a […]",
+      "published": "2026-12-11T15:46:18+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "4901f3cf9e3c3848de15",
+      "title": "Brayton Cycle",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/brayton-cycle/",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Brayton Cycle Propulsion To move an airplane through the air, we have to use some kind of propulsion system to generate thrust. The most widely used form of propulsion system for modern aircraft is the gas turbine engine. Turbine engines come in a variety of forms, including turbojets, turbofans, and turboprops, […]",
+      "published": "2026-12-11T15:46:01+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": "https://meduza.io/image/attachments/images/013/085/381/small/VDUNzCFiP7-hsEX1Vdx1ig",
+      "id": "4b5f3ece9b6c1daf7909",
+      "title": "Russia’s comedians are being canceled over old jokes about sexual violence. Now they’re accused of ‘sabotaging Putin’s demographic policy.’ Here’s what happened.",
+      "url": "https://meduza.io/en/feature/2026/12/11/russia-s-comedians-are-being-canceled-over-old-jokes-about-sexual-violence-now-they-re-accused-of-sabotaging-putin-s-demographic-policy-here-s-what-happened",
+      "summary": "Social media users have been discussing jokes made by Russian bloggers and comedians since early December. Several people have become the focus of the discussion: Eldar Dzharakhov, Amiran Sardarov, Guram Amaryan, Danila Poperechny, Anton Shastun, and others. The trigger was stories they told on comedy shows over the years about women, violence, and pedophilia.",
+      "published": "2026-12-11T15:33:45+00:00",
+      "source": "Meduza (EN)",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "34ca4c33148173890efb",
@@ -325,6 +565,22 @@
     },
     {
       "image": null,
+      "id": "54bc3b33e2c2a14c8c25",
+      "title": "Can Ukraine win over Israel's new government? - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xZjRVM1E3TlQtUWxCMGJWaXJWbmg4SU04TDM4ZnJsNmIzNUtSb0R0aFpKUWlteXFQT0ZsTUNtX19XdkdidURYa2NkdGFKVUoyT09Ra2tVRTdFcTQ2LTFpVXg4eFY5U1FtTG4zTjhta2VSMmNUYmFsLWtsUHA?oc=5",
+      "summary": "Can Ukraine win over Israel's new government? The Kyiv Independent",
+      "published": "2026-12-11T14:39:22+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "4283d655d0c8f0c2b22d",
       "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
@@ -516,7 +772,7 @@
       "related": []
     },
     {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/f070aa50-f56a-11f1-9834-4106e3e29939.png",
       "id": "72478cf7fc76db5015f5",
       "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
@@ -785,6 +1041,22 @@
         }
       ],
       "event_id": "223a78fdad7f965942ba"
+    },
+    {
+      "image": null,
+      "id": "6815b38e6a21db88819a",
+      "title": "Ukraine strikes Russian plant supplying Iskander, Kinzhal missile components, General Staff says - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdV9XWXlYVU93ajlCLVBRd0FfYUlYTDZOb1RDa2MwMDRTWXFKV3NQZENHVEtQVm5XZGxYQ0NQZWY1eEZhX1Nnc25wTGZFWkFoZjJ3TVNCNm96V0RUNnJ0dncyeGxHSjBPd0E5TWlkWmlreHFacGRPckxkWWF1NU5WaGNEdHFZSS1tRzVqekZNTU9UZDBrakZQbUExb1hnRUE1VkZvSW9DSllDOXFja1JwRGg4V0pzR0U3WEJ0UmtPNzc?oc=5",
+      "summary": "Ukraine strikes Russian plant supplying Iskander, Kinzhal missile components, General Staff says The Kyiv Independent",
+      "published": "2026-12-11T13:54:15+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
     },
     {
       "image": null,
@@ -1087,9 +1359,25 @@
       "ai_caution": "Valtiollisen median raportoima vahvistamaton väite."
     },
     {
+      "image": null,
+      "id": "bedb6d0862fa977e9d96",
+      "title": "Brigadier general, two other Ukrainian officers killed in Kyiv car blast - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5",
+      "summary": "Brigadier general, two other Ukrainian officers killed in Kyiv car blast Reuters",
+      "published": "2026-12-11T13:19:43+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
       "image": "https://meduza.io/image/attachments/images/013/085/624/small/WnVPYXOoRgtKkp2hxMbCgQ",
       "id": "d56af31aa1756ac7eac6",
-      "title": "Russia’s Rostov region declares a day of mourning for 14 people killed in Taganrog. It was one of Ukraine’s deadliest attacks of the war — yet almost nothing is known about the aftermath.",
+      "title": "Russia’s Rostov region declares a day of mourning for 16 people killed in Taganrog. It was one of Ukraine’s deadliest attacks of the war — yet almost nothing is known about the aftermath.",
       "url": "https://meduza.io/en/feature/2026/12/11/russia-s-rostov-region-declares-a-day-of-mourning-for-14-people-killed-in-taganrog-it-was-one-of-ukraine-s-deadliest-attacks-of-the-war-yet-almost-nothing-is-known-about-the-aftermath",
       "summary": "The Rostov region is observing a day of mourning today for the victims of a combined Ukrainian missile and drone strike that hit Taganrog on December 9.",
       "published": "2026-12-11T13:12:24+00:00",
@@ -1097,12 +1385,10 @@
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
-      "score": 80,
+      "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Venäjän Rostovin alueelle surupäivä Taganrogissa kuolleiden 14 ihmisen vuoksi",
-      "fi_summary": "Rostovin alueella vietetään surupäivää 14 kuolonuhrin takia, jotka saivat surmansa Ukrainan ohjus- ja lennokki-iskussa Taganrogiin 9. joulukuuta."
+      "related": []
     },
     {
       "image": null,
@@ -2065,6 +2351,22 @@
     },
     {
       "image": null,
+      "id": "1fd5f864b1d539b47a02",
+      "title": "Russian general's Ukraine war claims raise eyebrows at home and abroad - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
+      "summary": "Russian general's Ukraine war claims raise eyebrows at home and abroad Reuters",
+      "published": "2026-12-11T09:55:01+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "0b2e18e7f121b34b61c9",
       "title": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content) - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmRwZnlhaDdQSjdkcG1BbExBcG1pVXlrdVFOQVIwa3Uxc251ZExzdU9mU1I1bXRkb29hdFhKVmlIZVBaUXZmT0J0bFZCTVhaUmpJSFd6UF9XMUtRMC11SHlUQzhfQ3pfdGREZzFYWjV4MHVRSGdGbDhSM3Ata0p5bjRn?oc=5",
@@ -2812,22 +3114,6 @@
       "summary": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port The Kyiv Independent",
       "published": "2026-12-11T05:21:35+00:00",
       "source": "Kyiv Independent – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "188ecf83fdb703a741c3",
-      "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
-      "summary": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show Reuters",
-      "published": "2026-12-11T05:07:01+00:00",
-      "source": "Reuters – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
@@ -5685,22 +5971,6 @@
     },
     {
       "image": null,
-      "id": "1fd5f864b1d539b47a02",
-      "title": "Russian general's Ukraine war claims raise eyebrows at home and abroad - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
-      "summary": "Russian general's Ukraine war claims raise eyebrows at home and abroad Reuters",
-      "published": "2026-12-10T14:59:00+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "01eb3d304f435d29f918",
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
@@ -6101,50 +6371,18 @@
     },
     {
       "image": null,
-      "id": "f5dced53a4535ccb122f",
-      "title": "Russia’s sea-based strategic nuclear forces at full readiness — Navy chief",
-      "url": "https://tass.com/politics/2233081",
-      "summary": "The forces' combat readiness and capability are at the highest level, Fleet Admiral Alexander Moiseyev stressed",
-      "published": "2026-12-10T14:04:39+00:00",
-      "source": "TASS",
+      "id": "cd18cb5ec73111d6e963",
+      "title": "Russian President Putin's hours-long end-of-year Q&A dominated by Ukraine war - as it happened - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWZLWGhPalNNMXV0UWNuUGw1VThhQzJ3eGxiNFF3aHdOb0dKUjJ1bmE1amMtY0JzUy15aVJPSVNsYW9zU05lX1JmLXlVMk5xYTdIUkZuQUQwcEJ3NGxuTjZSaVRKa1FOMVQxQ1dSUXAzT3BuOVNxdktWVDNsOFh1N0RYcjBmN1ZLNERwNHJEdkt6WUgxMVN2SjRMMjd1LVJjMWo1Q01BUG8?oc=5",
+      "summary": "Russian President Putin's hours-long end-of-year Q&A dominated by Ukraine war - as it happened Reuters",
+      "published": "2026-12-10T14:06:18+00:00",
+      "source": "Reuters – uutishaku",
       "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "7a3085356551e55e08be",
-      "title": "Putin discusses nuclear capabilities, Western colonialism in Macron-Burnham talk at Q&A",
-      "url": "https://tass.com/politics/2233077",
-      "summary": "Russia is capable of destroying a potential aggressor - reliably and across multiple fronts - using its intercontinental-range and strategic weaponry, the head of state stressed",
-      "published": "2026-12-10T14:02:38+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
+      "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "67adb4675f1d0b5177cc",
-      "title": "Tourist flow between Russia, CIS states to reach at least 10 mln people in 2026 — ministry",
-      "url": "https://tass.com/economy/2233073",
-      "summary": "In the first nine months alone, the flow has already reached 8 million",
-      "published": "2026-12-10T14:01:46+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -6175,70 +6413,6 @@
       "kind": "official",
       "topic_hint": null,
       "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "cc80115718e26b4359d0",
-      "title": "Preventing spread of nuclear weapons priority for international cooperation — Putin",
-      "url": "https://tass.com/politics/2233067",
-      "summary": "According to the Russian president, this is one of the most important areas in which the leaders work together",
-      "published": "2026-12-10T13:58:26+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/image/attachments/images/013/080/472/small/CMU4_JsRZ7J-z4Xup2ejxQ",
-      "id": "5a1ab195e6e3b2d1ade1",
-      "title": "Nuclear weapons, the war in Ukraine, Stalin, and ‘zoomers.’ Four hours of Putin’s Direct Line call-in show in four short paragraphs.",
-      "url": "https://meduza.io/en/feature/2026/12/10/nuclear-weapons-the-war-in-ukraine-stalin-and-zoomers-four-hours-of-putin-s-direct-line-call-in-show-in-four-short-paragraphs",
-      "summary": "The pace of our advance along the front is increasing. Let Macron and Burnham personally refute the authenticity of the transcript. Only amateurs would say France’s nuclear umbrella will replace America’s for Europe. We have the most modern nuclear weapons there are. What about the timeline for ending the war in Ukraine? We’ll liberate the Donbas first, then decide. I don’t want to spend time on this. I can’t give a timeline for when the Crimean ",
-      "published": "2026-12-10T13:56:41+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "3268566337d8ebbb043d",
-      "title": "NATO Defence Innovation Accelerator announces 2027 cohort to help deliver Allied capability needs - North Atlantic Treaty Organization | NATO",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUEgyNUhhdlpVRFpPX2dRQkVFM0FDRmVsSExESnNDMlJ3SzBIZkx2TFdrWWJtTUVtUjNrRGtCMUpFWTdyLXdoNGhWc2Q0YjY0cEd5RkFCSk5IdW5kckVZVlY3RW9IVjJZelJSS0N4cHVqV2pZRHNGakp6ZVJlUU0yeldlMXBCM0tpU2E2VVRROUh0eXNUOEk1SjVOQ1J1Y0lDc0Jkc0dPMlktY1dhM1VERU9qRHRiVHNEV195RTBBaGhVQTRrbURsaGtMajN2UXJZdTZXR2RwVl82SkljTUVmekZqWHVuVmZhb3hRdjZhRjQ5SURN?oc=5",
-      "summary": "NATO Defence Innovation Accelerator announces 2027 cohort to help deliver Allied capability needs North Atlantic Treaty Organization | NATO",
-      "published": "2026-12-10T13:55:59+00:00",
-      "source": "NATO – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "1197c2a0680a0768f89e",
-      "title": "Russia doesn’t seek to escalate conflict in Ukraine — Putin",
-      "url": "https://tass.com/politics/2233065",
-      "summary": "The Black Sea escalation was initiated by the Kiev regime, the Russian president noted",
-      "published": "2026-12-10T13:55:01+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 70,
       "language": null,
       "feed_mode": "direct",
       "related": []
@@ -6733,38 +6907,6 @@
     },
     {
       "image": null,
-      "id": "368451d1f8b430f0eb97",
-      "title": "Storms are Brewing in Orion: Discovery of Multiple Candidate Occultations around Super Jupiter STORM 58",
-      "url": "https://arxiv.org/abs/2612.13876",
-      "summary": "arXiv:2612.13876v1 Announce Type: cross Abstract: More than 6,000 exoplanets have been confirmed, yet no exomoon has achieved unambiguous confirmation. Planetary-mass objects that remain luminous from formation offer a promising route toward such a discovery, because their intrinsic emission allows transiting satellites to be detected directly. STORM 58 is one such world: a young, $\\sim8.5\\,M_{\\rm J}$ self-luminous planetary-mass member of the Or",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "71592f425515ccba50bd",
-      "title": "SpaceX launches classified payload for the National Reconnaissance Office",
-      "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
-      "summary": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
-      "published": "2026-12-10T02:03:43+00:00",
-      "source": "Spaceflight Now",
-      "category": "space",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "aca9324069f97c062ae0",
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
@@ -6861,22 +7003,6 @@
     },
     {
       "image": null,
-      "id": "5c1a4cbdcdaf40e5b76c",
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
-      "published": "2026-12-09T23:16:19+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "5bbdcb7ea144f6eb6409",
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
@@ -6906,80 +7032,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "da7f0185ec5cfb52b320",
-      "title": "LF-04 Mission - SpaceX",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42RVRjTE80OEd2d2hRVmlqUHFQdzEwdXpiZVc1SU1acTJ4WS1iLUZUNXNOVF9TTDF2SEk5dXZjU1RRVkttS3RIVmxFOVJDQQ?oc=5",
-      "summary": "LF-04 Mission SpaceX",
-      "published": "2026-12-09T22:15:46+00:00",
-      "source": "SpaceX – uutishaku",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "bc4bd1066cdcd23f76a8",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGZZa1NNWXV6ZjBuZXJCcHFyV1E0bndXeHhRWUpsTlh6Nzc3RDViOHJ6bjZZbndhYnpUVG9pSW01R014ZjI1eFhWaVNDZjBKdVlQTkFneml1Ymg4OXZ3M0taX296VE5XOFo4ZmNHbVZlWXhUalQ4ckVSSXhmOHZBaU5MUDhiMEhxdGVDbkJoVnYxbW1pbDVrblk0S2h0ZmhudVE?oc=5",
-      "summary": "NASA Awards Moon Base Transportation Engineering Support Contract NASA (.gov)",
-      "published": "2026-12-09T22:03:07+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "0f8bbf9f837822f2169e",
-          "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-          "fi_title": null,
-          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-09T21:58:09+00:00",
-          "fi_summary": null,
-          "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]"
-        }
-      ],
-      "event_id": "0f8bbf9f837822f2169e"
-    },
-    {
-      "image": null,
-      "id": "0f8bbf9f837822f2169e",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
-      "published": "2026-12-09T21:58:09+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "bc4bd1066cdcd23f76a8",
-          "title": "NASA Awards Moon Base Transportation Engineering Support Contract - NASA (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGZZa1NNWXV6ZjBuZXJCcHFyV1E0bndXeHhRWUpsTlh6Nzc3RDViOHJ6bjZZbndhYnpUVG9pSW01R014ZjI1eFhWaVNDZjBKdVlQTkFneml1Ymg4OXZ3M0taX296VE5XOFo4ZmNHbVZlWXhUalQ4ckVSSXhmOHZBaU5MUDhiMEhxdGVDbkJoVnYxbW1pbDVrblk0S2h0ZmhudVE?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-09T22:03:07+00:00",
-          "fi_summary": null,
-          "summary": "NASA Awards Moon Base Transportation Engineering Support Contract NASA (.gov)"
-        }
-      ],
-      "event_id": "0f8bbf9f837822f2169e"
     },
     {
       "image": null,
@@ -7069,96 +7121,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "a3f49b5fe99b1a1474b3",
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-      "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-      "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
-      "published": "2026-12-09T20:41:16+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "3e80045304c865efb70b",
-          "title": "NASA Upgrades Weather Models for Weeks, Months Ahead - NASA Science (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS1ZxX3l6N081SlBCZmtsLUREZjVIU1dvbDFnbFZ3Ym1YSTQ1MnFlUmFGMkhfQ0luTVJzSjF6VEZ2bGtrSTlLby16SUFOb3JheTZpanMzUVAxd1BzSS1FYncyX3RJWU9hOC1XSHlKd3k1ZXVrbFZsZVpRS1RKeF92SUZRSzJDeWREVHF3?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-09T20:41:16+00:00",
-          "fi_summary": null,
-          "summary": "NASA Upgrades Weather Models for Weeks, Months Ahead NASA Science (.gov)"
-        }
-      ],
-      "event_id": "3e80045304c865efb70b"
-    },
-    {
-      "image": null,
-      "id": "3e80045304c865efb70b",
-      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS1ZxX3l6N081SlBCZmtsLUREZjVIU1dvbDFnbFZ3Ym1YSTQ1MnFlUmFGMkhfQ0luTVJzSjF6VEZ2bGtrSTlLby16SUFOb3JheTZpanMzUVAxd1BzSS1FYncyX3RJWU9hOC1XSHlKd3k1ZXVrbFZsZVpRS1RKeF92SUZRSzJDeWREVHF3?oc=5",
-      "summary": "NASA Upgrades Weather Models for Weeks, Months Ahead NASA Science (.gov)",
-      "published": "2026-12-09T20:41:16+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "a3f49b5fe99b1a1474b3",
-          "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
-          "fi_title": null,
-          "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-09T20:41:16+00:00",
-          "fi_summary": null,
-          "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge."
-        }
-      ],
-      "event_id": "3e80045304c865efb70b"
-    },
-    {
-      "image": null,
-      "id": "8a9171b04cf483300881",
-      "title": "Roman's First Images - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBETTdPcGh1N24zakcyZGZmbVBDV2kzMExsZzVWcUNONFRIaE9ZNzJ3cVk1bmtFQ0FGQ0FzUl9NLTNyak16X3pHdnNLdW9mMjduVlozbUl5cnhHLVJEbUtLa2ZvSFlhWVBfUmc2U2Vsd1praGU2ZS1J?oc=5",
-      "summary": "Roman's First Images NASA Science (.gov)",
-      "published": "2026-12-09T20:38:48+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "14326a747d257d63a18b",
-      "title": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSmwtU3JvX2ZpMWpfZkFzemgxZFZGQmhsYTBDcjFsb0RjUXJfRElTaHdiZnN6SDNkYkJHcnlBQjB1OTFQZHMyX2pBUGdBaUgycnlsVnhTMjRQN282Uy15X3NCVDZta3NlRE5nYXFMMjF2YjNmRnZUMjBPYWVZaU5lRDAydXVDMThrRnhMbk5PNDNZczFnTFBSU0E5MnAzQUV4d1FKSmozNENCQnFsZmZ6ZzZ4QmVCT3B0UzdkWWZ2eTU?oc=5",
-      "summary": "Space Health, Cancer Treatments, Lunar Construction Top Research Schedule NASA (.gov)",
-      "published": "2026-12-09T20:34:54+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -7560,22 +7522,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "3cd325284465c7a0a4bc",
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "url": "https://arxiv.org/abs/2612.11856",
-      "summary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under fixed-length output truncation, and silent capability regression. We present PESCO-RSI, ",
-      "published": "2026-12-09T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7586,8 +7532,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7597,8 +7543,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7608,8 +7554,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7619,8 +7565,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7630,8 +7576,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7641,8 +7587,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7652,8 +7598,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7663,8 +7609,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7674,8 +7620,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7685,8 +7631,8 @@
       "count": 23,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7695,9 +7641,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
       "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Reuters – uutishaku",
@@ -7706,8 +7652,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7716,9 +7662,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
       "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "OpenAI",
@@ -7727,8 +7673,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7738,8 +7684,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7749,8 +7695,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7760,8 +7706,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7771,8 +7717,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7782,8 +7728,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7793,30 +7739,30 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
       "last_success": "2026-12-11T15:31:19.265876+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NATO – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
+      "failures": 0
     },
     {
       "name": "EU – uutishaku",
@@ -7825,20 +7771,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
       "last_success": "2026-12-11T15:31:19.265876+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -7847,19 +7792,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
+      "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
@@ -7868,8 +7814,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7878,19 +7824,20 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
       "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
+      "failures": 0
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -7899,8 +7846,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7910,8 +7857,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7921,8 +7868,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7932,8 +7879,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7943,8 +7890,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7954,8 +7901,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7965,8 +7912,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     },
     {
@@ -7975,19 +7922,20 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
       "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:01:11.038810+00:00",
-      "failures": 1
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
+      "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -7996,20 +7944,18 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T15:31:19.265876+00:00",
-      "last_success": "2026-12-11T15:31:19.265876+00:00",
+      "checked": "2026-12-11T16:01:28.903751+00:00",
+      "last_success": "2026-12-11T16:01:28.903751+00:00",
       "failures": 0
     }
   ],
   "errors": [
     "Yle – uutishaku",
     "ISW – uutishaku",
-    "NATO – uutishaku",
-    "Mistral AI – uutishaku",
+    "Suomen viranomaiset – uutishaku",
+    "Yhdysvaltain hallinto – uutishaku",
     "NVIDIA – uutishaku",
-    "Meta AI – uutishaku",
-    "Arianespace – uutishaku",
-    "Euroopan avaruusteollisuus – uutishaku"
+    "Arianespace – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-11",
