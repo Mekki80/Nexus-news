@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-11T02:31:20.096230+00:00",
-  "last_attempt": "2026-12-11T02:31:20.096230+00:00",
+  "updated": "2026-12-11T03:01:11.792642+00:00",
+  "last_attempt": "2026-12-11T03:01:11.792642+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "4dcd229d4ce4c172e4a7",
+      "title": "Meloni describes Ukraine’s attempts to draw Libya into armed conflict as red line",
+      "url": "https://tass.com/world/2233361",
+      "summary": "Ukrainian drones attacked the Libyan port of Benghazi on November 22",
+      "published": "2026-12-11T02:34:01+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "c441c972eea26aae0575",
@@ -190,6 +206,22 @@
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "f3d50e3c615abd4db984",
+      "title": "Flight VA272 - Metop-SGB1 - Arianespace",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KbWJ2U1MzU2tiSE1sVTM5a3VNLU02NVFZbnA4bElEZ25KV3dnWGNqNHlHSXk5UmtjZHhWQVk2dGYySTBtNy1HeUVlUnF2Z0VxbVVzVnpaLXd5d2c1eTVjeDZXYzZGNFNadVA5OQ?oc=5",
+      "summary": "Flight VA272 - Metop-SGB1 Arianespace",
+      "published": "2026-12-10T23:19:03+00:00",
+      "source": "Arianespace – uutishaku",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": "europe",
       "score": 55,
       "language": null,
       "feed_mode": "search",
@@ -4655,22 +4687,6 @@
     },
     {
       "image": null,
-      "id": "9c154c9c614c78ec7a28",
-      "title": "General Staff: Russia has lost 1,678,639 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmZuTnc3WGgxd3lMNWVGWFI2RFMzaUVGX2tLLWFOMFlRV0ZsNTcwaG8xWTVMcktlZmgyM1RidmZQWTlNWEszcFM4aDVFRktfT0xXREhYdEZtb0dwaHlaUnZsSkFqOXJHZi14OENIZzJyTWZLRm13X0oyeVgybThncmZnNDg3Z191bWpZUWNrLUFYUC15dDlwdGhhNFVkcFFoSG5MQTRUbw?oc=5",
-      "summary": "General Staff: Russia has lost 1,678,639 troops in Ukraine since Feb. 24, 2022 The Kyiv Independent",
-      "published": "2026-12-10T07:30:17+00:00",
-      "source": "Kyiv Independent",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "c7123b75c26a0fabf31e",
       "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
       "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
@@ -7777,22 +7793,6 @@
       "language": null,
       "feed_mode": "fallback",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "3f728afed3f3361c5983",
-      "title": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWtmdUJrekdiQVVXay13SkdYVGZ0YTRPaEpLWDZDVGFZOTgtX1ZmVUlMSG9aQWI2ZmREQkhsdGpmdDBlcm5rZFIyQlBRb2VlT2dJV1EwTVd5eWp0WlFDYXQ3d3NVanhlSlJtdVVZQUFkQ1FNQU4taWNyMUNRVUd5a09UcnA0VV9Sbk4ycGZKd1NaVVVpY2lkTHB1Q3Qyb2pYZ0dmUmt6Mko1U3Q3d0ZqUHpmMjJ1Q2xieUpXdGFB?oc=5",
-      "summary": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science NASA Science (.gov)",
-      "published": "2026-12-08T17:05:20+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
     }
   ],
   "sources": [
@@ -7803,8 +7803,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7814,8 +7814,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7825,8 +7825,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7836,8 +7836,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7847,8 +7847,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7858,8 +7858,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7869,8 +7869,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7880,8 +7880,8 @@
       "count": 26,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7891,31 +7891,30 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 18,
+      "count": 19,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
       "last_success": "2026-12-11T02:31:20.096230+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Reuters – uutishaku",
@@ -7924,8 +7923,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7935,8 +7934,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7946,19 +7945,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T01:31:03.732442+00:00",
-      "failures": 2
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7967,8 +7967,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7978,8 +7978,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -7989,8 +7989,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8000,20 +8000,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
       "last_success": "2026-12-11T02:31:20.096230+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
@@ -8022,8 +8021,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8033,8 +8032,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8044,8 +8043,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8055,8 +8054,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8066,8 +8065,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8077,8 +8076,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8088,8 +8087,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8099,8 +8098,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8110,8 +8109,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8121,8 +8120,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8132,8 +8131,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8143,8 +8142,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8154,8 +8153,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8165,31 +8164,29 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
       "name": "JPL – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
       "last_success": "2026-12-11T02:31:20.096230+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
       "last_success": "2026-12-11T02:31:20.096230+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
@@ -8198,8 +8195,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8209,8 +8206,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     },
     {
@@ -8220,13 +8217,16 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T02:31:20.096230+00:00",
-      "last_success": "2026-12-11T02:31:20.096230+00:00",
+      "checked": "2026-12-11T03:01:11.792642+00:00",
+      "last_success": "2026-12-11T03:01:11.792642+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Google DeepMind"
+    "Yle – uutishaku",
+    "BOFIT – uutishaku",
+    "JPL – uutishaku",
+    "Blue Origin – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-11",
