@@ -1,27 +1,8 @@
 {
-  "updated": "2026-12-11T05:30:51.613660+00:00",
-  "last_attempt": "2026-12-11T05:30:51.613660+00:00",
+  "updated": "2026-12-11T06:01:00.670996+00:00",
+  "last_attempt": "2026-12-11T06:01:00.670996+00:00",
   "errors": [],
   "upcoming": [
-    {
-      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
-      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-      "net": "2026-12-11T06:00:00Z",
-      "precision": "Day",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-11T06:00:00Z",
-      "window_end": "2026-12-11T21:00:00Z",
-      "updated": "2026-12-10T13:09:14Z",
-      "provider": "Russian Space Forces",
-      "rocket": "Angara 1.2",
-      "pad": "35/1",
-      "location": "Plesetsk Cosmodrome, Russian Federation",
-      "europe": true,
-      "mission": "Classified satellite(s) for the Russian military.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json"
-    },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
@@ -2033,6 +2014,25 @@
   ],
   "previous": [
     {
+      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+      "net": "2026-12-11T06:00:00Z",
+      "precision": "Day",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-11T06:00:00Z",
+      "window_end": "2026-12-11T21:00:00Z",
+      "updated": "2026-12-10T13:09:14Z",
+      "provider": "Russian Space Forces",
+      "rocket": "Angara 1.2",
+      "pad": "35/1",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
+      "europe": true,
+      "mission": "Classified satellite(s) for the Russian military.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json"
+    },
+    {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
       "name": "Long March 4B | Gaofen 7-02",
       "net": "2026-12-11T03:11:00Z",
@@ -2413,25 +2413,6 @@
       "mission": "Fifteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/951a341f-236b-42fe-a667-4ab2fcf36eac/?format=json"
-    },
-    {
-      "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
-      "name": "Falcon 9 Block 5 | USSF-317",
-      "net": "2026-11-21T04:20:35Z",
-      "precision": "Second",
-      "status": 3,
-      "status_name": "Launch Successful",
-      "window_start": "2026-11-21T02:32:00Z",
-      "window_end": "2026-11-21T06:32:00Z",
-      "updated": "2026-12-02T20:07:43Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/76617033-4dc0-4448-b50c-e5b0d5a18539/?format=json"
     }
   ],
   "snapshots": {
@@ -4339,6 +4320,25 @@
     ],
     "history": [
       {
+        "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+        "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+        "net": "2026-12-11T06:00:00Z",
+        "precision": "Day",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-11T06:00:00Z",
+        "window_end": "2026-12-11T21:00:00Z",
+        "updated": "2026-12-10T13:09:14Z",
+        "provider": "Russian Space Forces",
+        "rocket": "Angara 1.2",
+        "pad": "35/1",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "europe": true,
+        "mission": "Classified satellite(s) for the Russian military.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json"
+      },
+      {
         "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
         "name": "Long March 4B | Gaofen 7-02",
         "net": "2026-12-11T03:11:00Z",
@@ -4698,25 +4698,6 @@
         "mission": "Fifteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/951a341f-236b-42fe-a667-4ab2fcf36eac/?format=json"
-      },
-      {
-        "id": "76617033-4dc0-4448-b50c-e5b0d5a18539",
-        "name": "Falcon 9 Block 5 | USSF-317",
-        "net": "2026-11-21T04:20:35Z",
-        "precision": "Second",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-11-21T02:32:00Z",
-        "window_end": "2026-11-21T06:32:00Z",
-        "updated": "2026-12-02T20:07:43Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/76617033-4dc0-4448-b50c-e5b0d5a18539/?format=json"
       }
     ],
     "Andoya": [],
