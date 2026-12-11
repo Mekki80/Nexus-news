@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-11T18:00:57.942862+00:00",
-  "last_attempt": "2026-12-11T18:00:57.942862+00:00",
-  "errors": [
-    "Santa Maria: TimeoutError"
-  ],
+  "updated": "2026-12-11T18:31:06.996809+00:00",
+  "last_attempt": "2026-12-11T18:31:06.996809+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -772,6 +770,32 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
     },
     {
+      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+      "net": "2027-01-31T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "updated": "2026-12-11T18:31:06Z",
+      "provider": "SpaceX",
+      "rocket": "Starship V3",
+      "pad": "Launch Complex 39A Starship Pad",
+      "location": "Kennedy Space Center, FL, USA",
+      "europe": false,
+      "mission": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/?format=json",
+      "change": {
+        "previous_net": "2027-03-31T00:00:00Z",
+        "previous_precision": "Quarter 1",
+        "previous_window_start": "2027-03-31T00:00:00Z",
+        "previous_window_end": "2027-03-31T00:00:00Z",
+        "detected": "2026-12-11T18:31:06.996809+00:00"
+      }
+    },
+    {
       "id": "5276b922-e440-466b-9b19-5851a2d67e75",
       "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
       "net": "2027-01-31T00:00:00Z",
@@ -1062,25 +1086,6 @@
       "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
-    },
-    {
-      "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-      "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
-      "net": "2027-03-31T00:00:00Z",
-      "precision": "Quarter 1",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-03-31T00:00:00Z",
-      "window_end": "2027-03-31T00:00:00Z",
-      "updated": "2026-12-06T23:17:33Z",
-      "provider": "SpaceX",
-      "rocket": "Starship V3",
-      "pad": "Launch Complex 39A Starship Pad",
-      "location": "Kennedy Space Center, FL, USA",
-      "europe": false,
-      "mission": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/?format=json"
     },
     {
       "id": "0c69c87a-a253-4cdd-b83f-f434ff0f666b",
@@ -3175,6 +3180,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
       },
       {
+        "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
+        "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
+        "net": "2027-01-31T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-01-31T00:00:00Z",
+        "window_end": "2027-01-31T00:00:00Z",
+        "updated": "2026-12-11T18:31:06Z",
+        "provider": "SpaceX",
+        "rocket": "Starship V3",
+        "pad": "Launch Complex 39A Starship Pad",
+        "location": "Kennedy Space Center, FL, USA",
+        "europe": false,
+        "mission": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/?format=json"
+      },
+      {
         "id": "5276b922-e440-466b-9b19-5851a2d67e75",
         "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
         "net": "2027-01-31T00:00:00Z",
@@ -3458,25 +3482,6 @@
         "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
-      },
-      {
-        "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
-        "name": "Starship | Starlink Group 30-1 (Starship Flight 17)",
-        "net": "2027-03-31T00:00:00Z",
-        "precision": "Quarter 1",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-03-31T00:00:00Z",
-        "window_end": "2027-03-31T00:00:00Z",
-        "updated": "2026-12-06T23:17:33Z",
-        "provider": "SpaceX",
-        "rocket": "Starship V3",
-        "pad": "Launch Complex 39A Starship Pad",
-        "location": "Kennedy Space Center, FL, USA",
-        "europe": false,
-        "mission": "17th test flight of the two-stage Starship launch vehicle and 6th flight of Starship V3. 4th Starship flight to deploy Starlink satellites (Starlink Group 30-1) into Low Earth Orbit. Currently planned to be the first ever Starship launch from Cape Canaveral, Florida.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/?format=json"
       },
       {
         "id": "0c69c87a-a253-4cdd-b83f-f434ff0f666b",
