@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-11T16:30:49.762536+00:00",
-  "last_attempt": "2026-12-11T16:30:49.762536+00:00",
-  "errors": [
-    "history: TimeoutError"
-  ],
+  "updated": "2026-12-11T17:01:06.200966+00:00",
+  "last_attempt": "2026-12-11T17:01:06.200966+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -4321,11 +4319,11 @@
         "name": "Falcon 9 Block 5 | NROL-53",
         "net": "2026-12-11T14:00:00Z",
         "precision": "Second",
-        "status": 6,
-        "status_name": "Launch in Flight",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-11T14:00:00Z",
         "window_end": "2026-12-11T15:20:00Z",
-        "updated": "2026-12-11T14:20:23Z",
+        "updated": "2026-12-11T15:41:41Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -4338,13 +4336,13 @@
       {
         "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
         "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-        "net": "2026-12-11T06:00:00Z",
-        "precision": "Day",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "net": "2026-12-11T13:30:00Z",
+        "precision": "Hour",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-11T06:00:00Z",
         "window_end": "2026-12-11T21:00:00Z",
-        "updated": "2026-12-10T13:09:14Z",
+        "updated": "2026-12-11T15:59:53Z",
         "provider": "Russian Space Forces",
         "rocket": "Angara 1.2",
         "pad": "35/1",
