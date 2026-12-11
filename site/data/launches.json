@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-11T03:30:51.176992+00:00",
-  "last_attempt": "2026-12-11T04:01:01.334404+00:00",
-  "errors": [
-    "world: TimeoutError"
-  ],
+  "updated": "2026-12-11T04:30:50.396394+00:00",
+  "last_attempt": "2026-12-11T04:30:50.396394+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
@@ -2440,20 +2438,20 @@
     "world": [
       {
         "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-        "name": "Long March 4B | Unknown Payload",
-        "net": "2026-12-11T03:10:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "name": "Long March 4B | Gaofen 7-02",
+        "net": "2026-12-11T03:11:00Z",
+        "precision": "Minute",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-11T03:03:00Z",
         "window_end": "2026-12-11T03:31:00Z",
-        "updated": "2026-12-07T07:52:44Z",
+        "updated": "2026-12-11T03:41:38Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 4B",
         "pad": "Launch Complex 9",
         "location": "Taiyuan Satellite Launch Center, People's Republic of China",
         "europe": false,
-        "mission": "Details TBD.",
+        "mission": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json"
       },
