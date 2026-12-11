@@ -1,8 +1,162 @@
 {
-  "updated": "2026-12-11T04:30:53.260113+00:00",
-  "last_attempt": "2026-12-11T04:30:53.260113+00:00",
+  "updated": "2026-12-11T05:01:25.220739+00:00",
+  "last_attempt": "2026-12-11T05:01:25.220739+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "bc74c0d5b402b6e79bbf",
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtu",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 25,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "NeuralSoundin ja Moisesin kontrolloitu vertailu musiikin kaksiraitaisessa erottelussa",
+      "fi_summary": "Tutkimus vertailee NeuralSound- ja Moises-työkalujen suorituskykyä laulun ja soitinten erottelussa toisistaan."
+    },
+    {
+      "image": null,
+      "id": "58d52784972212c82011",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under ",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 30,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Ihmisymmärrys koneen nopeudella: tutkimuksen ymmärtämisen päätösmalli",
+      "fi_summary": "Tutkimus tarkastelee tutkijoiden kykyä ymmärtää kasvavaa tutkimusaineistoa sekä tekijöitä, jotka rajoittavat tieteellisten artikkeleiden omaksumista koneaikakaudella."
+    },
+    {
+      "image": null,
+      "id": "c50225617a27a9be0eee",
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-qualit",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 30,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "SDGYM: Generatiivisten relaatiomallien suorituskykytestaus synteettisen datan luomiseen",
+      "fi_summary": "SDGym vertailee generatiivisia relaatiomalleja synteettisen datan laadun ja ajoajan suhteen sekä tarkastelee laskentaresurssien lisäyksen vaikutusta laatuun."
+    },
+    {
+      "image": null,
+      "id": "6ec20511bc63ea6693da",
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla make",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 30,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Myla: Suorituskyvyn maksimointi rajallisella laitteistolla MoE-mallien päättelyssä",
+      "fi_summary": "Tutkijat esittelevät Myla-ajoympäristön, joka parantaa vanhempien näytönohjainten suorituskykyä moderneissa MoE-koneoppimismalleissa."
+    },
+    {
+      "image": null,
+      "id": "56f6b9b2d1838654ec96",
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final a",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 35,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "git-signoff: Ihmisen vastuun palauttaminen tekoälyagenttien koodaustyöhön",
+      "fi_summary": "Tutkimus esittelee git-signoff-työkalun, jolla pyritään palauttamaan ihmisen vastuu koodiarviointiin tekoälyagenttien koodatessa aiempaa enemmän."
+    },
+    {
+      "image": null,
+      "id": "93749ea5f98c582ddc37",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A ",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "57f21fa4cdc91e03ef2b",
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "summary": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the win",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "a2a1c1c31cbaaf875b25",
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "url": "https://arxiv.org/abs/2612.13959",
+      "summary": "arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and utility semantics of decision networks. To solve DTLPs, the leading technique is based on knowledge compilation. However, existing solutions scale poo",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "645844856e0712d50ddb",
+      "title": "NROL-53 Mission - SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nekxIRG82ZXJFYVExUmxyQjZVQXJiSnM0R19pbTR5ekZySmc3YlJvd0RWYmNYNnZ5LXRaZlBZdzhjY3ZpcVVsYmd2bGFPMTg?oc=5",
+      "summary": "NROL-53 Mission SpaceX",
+      "published": "2026-12-11T04:50:15+00:00",
+      "source": "SpaceX – uutishaku",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
     {
       "image": null,
       "id": "458d7ab8f0df734d1e0c",
@@ -24,18 +178,16 @@
       "id": "bbaeef7818df5306a0a5",
       "title": "OPEC+ deal has proven over 20 countries capable of reaching agreement — Novak",
       "url": "https://tass.com/economy/2233369",
-      "summary": "Russian Deputy Prime Minister Alexander Novak this is especially important during periods of crisis when independent actions by individual producers may only exacerbate instability",
+      "summary": "Russian Deputy Prime Minister Alexander Novak stressed that this is especially important during periods of crisis when independent actions by individual producers may only exacerbate instability",
       "published": "2026-12-11T03:15:41+00:00",
       "source": "TASS",
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 50,
+      "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Novak: OPEC+ -sopimus osoittaa yli 20 maan kykenevän sopuun",
-      "fi_summary": "Venäjän varapääministeri Aleksandr Novak väittää sopimuksen osoittavan yhteistyökykyä, mikä on hänen mukaansa erityisen tärkeää kriisiaikoina."
+      "related": []
     },
     {
       "image": null,
@@ -231,6 +383,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "6f51191ad6b1ceb03917",
+      "title": "Zaporizhzhia Nuclear Power Plant loses external power again, four days after repairs completed - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2NCM2pJdG5xcmktV3J3VTNRUVRDWDJVRnVQNXMyQjB5ZlFLSjc0MGJ4VWUxVmliLUdyMFZFaHhxbDBRcmJzTjVhdWdxOHVHSjR0MU9IRmtfWTRsenZ5ck9HRG5obVdBYjRFVHl6bG1weWp4NXBCOGZCSTFxZVhOaHdvbDFXa3I1NG94T1lpWXA1dDd0Y3o3MWwxRk1GYWFMNlppbWFObHFpdGRObHRuVC1qX3JxbEViQjlIVDRKUQ?oc=5",
+      "summary": "Zaporizhzhia Nuclear Power Plant loses external power again, four days after repairs completed The Kyiv Independent",
+      "published": "2026-12-11T00:04:48+00:00",
+      "source": "Kyiv Independent",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -4664,22 +4832,6 @@
       "related": []
     },
     {
-      "image": "https://meduza.io/imgly/share/1796891152/en/news/2026/12/10/let-them-go-on-living-but-they-must-not-educate-children-putin-aide-calls-for-teachers-deemed-unpatriotic-to-be-fired-and-barred-from-the-profession-without-mercy",
-      "id": "38b319f87d01a2010cb2",
-      "title": "‘Let them go on living, but they must not educate children’: Putin aide calls for teachers deemed unpatriotic to be fired and barred from the profession ‘without mercy’",
-      "url": "https://meduza.io/en/news/2026/12/10/let-them-go-on-living-but-they-must-not-educate-children-putin-aide-calls-for-teachers-deemed-unpatriotic-to-be-fired-and-barred-from-the-profession-without-mercy",
-      "summary": "Russia needs to increase the “degree of strictness” of patriotic education, presidential aide Yuri Trutnev said during a conversation with cadets from the Voin center and the Yunarmia movement, the Russian business daily Vedomosti reported.",
-      "published": "2026-12-10T08:25:52+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
       "image": null,
       "id": "4009cd96dd7293702503",
       "title": "Reconstructing molecular structures with AI",
@@ -4805,144 +4957,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "bc74c0d5b402b6e79bbf",
-      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-      "url": "https://arxiv.org/abs/2612.13797",
-      "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtu",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 25,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "NeuralSoundin ja Moisesin kontrolloitu vertailu musiikin kaksiraitaisessa erottelussa",
-      "fi_summary": "Tutkimus vertailee NeuralSound- ja Moises-työkalujen suorituskykyä laulun ja soitinten erottelussa toisistaan."
-    },
-    {
-      "image": null,
-      "id": "58d52784972212c82011",
-      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-      "url": "https://arxiv.org/abs/2612.13798",
-      "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under ",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 30,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Ihmisymmärrys koneen nopeudella: tutkimuksen ymmärtämisen päätösmalli",
-      "fi_summary": "Tutkimus tarkastelee tutkijoiden kykyä ymmärtää kasvavaa tutkimusaineistoa sekä tekijöitä, jotka rajoittavat tieteellisten artikkeleiden omaksumista koneaikakaudella."
-    },
-    {
-      "image": null,
-      "id": "c50225617a27a9be0eee",
-      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
-      "url": "https://arxiv.org/abs/2612.13814",
-      "summary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-qualit",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 30,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "SDGYM: Generatiivisten relaatiomallien suorituskykytestaus synteettisen datan luomiseen",
-      "fi_summary": "SDGym vertailee generatiivisia relaatiomalleja synteettisen datan laadun ja ajoajan suhteen sekä tarkastelee laskentaresurssien lisäyksen vaikutusta laatuun."
-    },
-    {
-      "image": null,
-      "id": "6ec20511bc63ea6693da",
-      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
-      "url": "https://arxiv.org/abs/2612.13878",
-      "summary": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla make",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 30,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Myla: Suorituskyvyn maksimointi rajallisella laitteistolla MoE-mallien päättelyssä",
-      "fi_summary": "Tutkijat esittelevät Myla-ajoympäristön, joka parantaa vanhempien näytönohjainten suorituskykyä moderneissa MoE-koneoppimismalleissa."
-    },
-    {
-      "image": null,
-      "id": "56f6b9b2d1838654ec96",
-      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-      "url": "https://arxiv.org/abs/2612.13894",
-      "summary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final a",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 35,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "git-signoff: Ihmisen vastuun palauttaminen tekoälyagenttien koodaustyöhön",
-      "fi_summary": "Tutkimus esittelee git-signoff-työkalun, jolla pyritään palauttamaan ihmisen vastuu koodiarviointiin tekoälyagenttien koodatessa aiempaa enemmän."
-    },
-    {
-      "image": null,
-      "id": "93749ea5f98c582ddc37",
-      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-      "url": "https://arxiv.org/abs/2612.13901",
-      "summary": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A ",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "57f21fa4cdc91e03ef2b",
-      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-      "url": "https://arxiv.org/abs/2612.13924",
-      "summary": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the win",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "a2a1c1c31cbaaf875b25",
-      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
-      "url": "https://arxiv.org/abs/2612.13959",
-      "summary": "arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and utility semantics of decision networks. To solve DTLPs, the leading technique is based on knowledge compilation. However, existing solutions scale poo",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
       "related": []
     },
     {
@@ -7787,22 +7801,6 @@
       "kind": "official",
       "score": 55,
       "related": []
-    },
-    {
-      "image": null,
-      "id": "4fee920e0b56a2d549f7",
-      "title": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbWlGNWNaSnRscGlTek9kNEZUc25aUGtqM2RnNkZnLU1VcVFlLThISWdoYUJ2RWh5ZjRuUTlhYmh3RHBwaGp6XzY5YS1HTUQwUHRWRFN2b0Zwa2k5dF9MWnczeVdCWTNGaE1VY1lsdTk5MGEtUlVMRmJCNGdVRXNSVEVPR21OSTBXOW1WMHVMbVVzaUdpUTgyOGhYRFpIaHY5VHNEbGVsV2hIcnRDd1B6MVZaeVg?oc=5",
-      "summary": "Dark Skies, Dazzling Streaks: Your Guide to the 2026 Geminids NASA (.gov)",
-      "published": "2026-12-08T17:19:15+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
     }
   ],
   "sources": [
@@ -7813,20 +7811,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
       "last_success": "2026-12-11T04:30:53.260113+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "SpaceNews",
@@ -7835,8 +7832,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7846,8 +7843,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7857,8 +7854,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7868,8 +7865,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7879,8 +7876,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7890,8 +7887,8 @@
       "count": 26,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7901,19 +7898,19 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 20,
+      "count": 19,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7923,8 +7920,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7934,8 +7931,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7945,8 +7942,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7956,19 +7953,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T03:31:08.535241+00:00",
-      "failures": 2
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7977,8 +7975,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7988,8 +7986,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -7999,8 +7997,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8010,8 +8008,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8021,20 +8019,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
       "last_success": "2026-12-11T04:30:53.260113+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NATO – uutishaku",
@@ -8043,20 +8040,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
       "last_success": "2026-12-11T04:30:53.260113+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -8065,8 +8061,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8076,8 +8072,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8087,8 +8083,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8098,8 +8094,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8109,8 +8105,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8120,8 +8116,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8131,8 +8127,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8142,8 +8138,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8153,20 +8149,19 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "arXiv – robotiikka",
       "category": "ai",
-      "ok": true,
-      "count": 8,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
       "last_success": "2026-12-11T04:30:53.260113+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "SpaceX – uutishaku",
@@ -8175,20 +8170,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "JPL – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
       "last_success": "2026-12-11T04:30:53.260113+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Blue Origin – uutishaku",
@@ -8197,8 +8191,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8208,8 +8202,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
@@ -8219,24 +8213,28 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
-      "last_success": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
+      "last_success": "2026-12-11T05:01:25.220739+00:00",
       "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
       "category": "space",
-      "ok": true,
-      "count": 8,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-11T04:30:53.260113+00:00",
+      "checked": "2026-12-11T05:01:25.220739+00:00",
       "last_success": "2026-12-11T04:30:53.260113+00:00",
-      "failures": 0
+      "failures": 1
     }
   ],
   "errors": [
-    "Google DeepMind"
+    "ESA",
+    "Suomen viranomaiset – uutishaku",
+    "EU – uutishaku",
+    "arXiv – robotiikka",
+    "JPL – uutishaku",
+    "arXiv – astrofysiikka"
   ],
   "ai_usage": {
     "day": "2026-12-11",
