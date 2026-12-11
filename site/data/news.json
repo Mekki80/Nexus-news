@@ -1,8 +1,42 @@
 {
-  "updated": "2026-12-11T20:01:19.415107+00:00",
-  "last_attempt": "2026-12-11T20:01:19.415107+00:00",
+  "updated": "2026-12-11T20:30:57.411052+00:00",
+  "last_attempt": "2026-12-11T20:30:57.411052+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "ba60a4f2822991027bc7",
+      "title": "USSF-321 Mission - SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5",
+      "summary": "USSF-321 Mission SpaceX",
+      "published": "2026-12-11T20:17:25+00:00",
+      "source": "SpaceX – uutishaku",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 40,
+      "language": null,
+      "feed_mode": "search",
+      "related": [],
+      "fi_title": "USSF-321 -tehtävä – SpaceX",
+      "fi_summary": "SpaceX:n USSF-321-lentotehtävä."
+    },
+    {
+      "image": null,
+      "id": "e3b1db7b2b67b62b0f01",
+      "title": "Trump calls Zelensky after his phone conversation with Putin",
+      "url": "https://tass.com/world/2233949",
+      "summary": "Vladimir Zelensky's communications advisor Dmitry Litvin did not provide any details about the conversation",
+      "published": "2026-12-11T20:07:00+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": "https://meduza.io/imgly/share/1797018893/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now",
       "id": "5f16573ed0d69218d02f",
@@ -36,6 +70,38 @@
       "related": []
     },
     {
+      "image": null,
+      "id": "d6b3ff8bae4517e9bcd6",
+      "title": "Trump ja Putin sopivat tulitauosta Ukrainaan – tutkija: ”Tässä yritetään antaa jotain Valkoiselle talolle” - Yle",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA1eGY5LUNFTllQTmJ2ek91TllZd1dHa1FYRHlPc2RiZE9zeHdKbFRSZnIwS1BPaGx6MGJJRThXU0F2Zw?oc=5",
+      "summary": "Trump ja Putin sopivat tulitauosta Ukrainaan – tutkija: ”Tässä yritetään antaa jotain Valkoiselle talolle” Yle",
+      "published": "2026-12-11T19:38:28+00:00",
+      "source": "Yle – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": "fi",
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "0b7fd7b1217368fc3440",
+      "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
+      "summary": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes Reuters",
+      "published": "2026-12-11T19:33:23+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
       "image": "https://meduza.io/imgly/share/1797017028/en/news/2026/12/11/kherson-s-governor-urges-families-with-children-to-leave-after-russian-attacks-damage-the-city-s-main-source-of-heat",
       "id": "2a8e98ef28eafdb71c77",
       "title": "Kherson’s governor urges families with children to leave after Russian attacks damage the city’s main source of heat",
@@ -65,6 +131,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "84f48fe80a973de97c59",
+      "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
+      "summary": "Russia's Putin agrees to a holiday ceasefire in Ukraine Reuters",
+      "published": "2026-12-11T19:13:21+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -309,6 +391,22 @@
     },
     {
       "image": null,
+      "id": "b7c01ced4c7f74ac8263",
+      "title": "Putin agrees to 'Holiday Ceasefire' over New Year, Orthodox Christmas, Trump says, despite Russia's repeated truce violations - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGtGU2dBZUtMUUZrYXg4Vk1PeVdybndQREFITkQ3RGFxZEJVR3FLNUh0eTZZRW1YeXFSa016MWNHeUN3V0NxQkpiR0ttZk5KTmhKX2dRX0hVeXczc0R4XzF6UFpObHlJNjh2T1pYNk5sUjBobkxOa0c5cDNCeXZFUE0xcnlfUzM3RzRXRGE4MTFkMEpicEdubmxibnJYVWRvdW1EVmQ1Yk9hOHpudlRiNW5WV1I2NldnN3NnOTR6U1VsQS0tZHJoVkxsYTEtcW94WURFSTByODFRN1AwMkk3Vzl3RHhOdGM?oc=5",
+      "summary": "Putin agrees to 'Holiday Ceasefire' over New Year, Orthodox Christmas, Trump says, despite Russia's repeated truce violations The Kyiv Independent",
+      "published": "2026-12-11T17:49:44+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "f543493500f915655c5f",
       "title": "Trump, Putin agree on ceasefire in Ukraine from December 31 to January 2",
       "url": "https://tass.com/politics/2233881",
@@ -386,69 +484,19 @@
     },
     {
       "image": null,
-      "id": "0b7fd7b1217368fc3440",
-      "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
-      "summary": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes Reuters",
-      "published": "2026-12-11T17:28:55+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "84f48fe80a973de97c59",
-      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
-      "summary": "Trump says Russia's Putin has agreed to a holiday ceasefire Reuters",
-      "published": "2026-12-11T17:23:20+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "48208d9ffa03a25bc21f",
       "title": "Ukraine reports first successful use of drone swarm technology in combat - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWVlbFl5TlhjZW40ZXRlOWVtM1UtNW45NzNmNVFUd0hMTTJVZXN6b3ZLOE1iMnhQc0tVSFg3bE4zVU5zMG5Hbk9RaWJfZGFFeTE3SkZNdGgzNmlvSU5mVjRkZGtrMjV6MjhtRkJsV1Q2QVN2WmNwdnhZbDhkakJ0eHZDZmtDVHVYMWJhN3J1MVljOG9iSEV3QlhlV0hHcVVtYVRj?oc=5",
       "summary": "Ukraine reports first successful use of drone swarm technology in combat The Kyiv Independent",
       "published": "2026-12-11T17:19:56+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "ba60a4f2822991027bc7",
-      "title": "USSF-321 Mission - SpaceX",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5",
-      "summary": "USSF-321 Mission SpaceX",
-      "published": "2026-12-11T17:16:29+00:00",
-      "source": "SpaceX – uutishaku",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 40,
-      "language": null,
       "feed_mode": "search",
-      "related": [],
-      "fi_title": "USSF-321 -tehtävä – SpaceX",
-      "fi_summary": "SpaceX:n USSF-321-lentotehtävä."
+      "related": []
     },
     {
       "image": null,
@@ -754,17 +802,17 @@
     {
       "image": null,
       "id": "b2af295910bf2fd9cb9c",
-      "title": "Russia’s Rubicon claims first interception of Ukrainian long-range strike drone - The Kyiv Independent",
+      "title": "Russia's Rubicon claims first interception of Ukrainian long-range strike drone - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmhMSmJka3RnVnhYNDdLZDFXaDY1Z0dVNGY1ZjJhcUZtS2JxMEJjd19QdTRQMFlHSjc5QVJZcFFGZERFZ2oyZ01xeGJBc09ab0d4QlhoZDFJX3psUWFEUTR3RXNkbHlrbmJHZ1htUFYzX3JYMXgyUmUzQXJTTTV3X1pRd0R1TGJUdzhGTk14dG1McHNNYkdRdnNoYnBIR0FKOHRLNTBZa256bzQ?oc=5",
-      "summary": "Russia’s Rubicon claims first interception of Ukrainian long-range strike drone The Kyiv Independent",
+      "summary": "Russia's Rubicon claims first interception of Ukrainian long-range strike drone The Kyiv Independent",
       "published": "2026-12-11T16:56:17+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1350,13 +1398,13 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeHpnZk1MUTk5cERkQmJtRmlDc2xac1QzX01hYjR5ajROTmlQNFp0T0U0ZGVVa0F5Q0tFNk50cmNLUEVweHNuTXRhN3pyT1NUYnNTeDZKN0hjM2RLXzUxNmZHQjZmUHVZakZrcnJkcFpGM3VrTW1PazctU05GTlJXRVVSZWUzcGR5S3R6YkVCckNXU1Z4c3RyM2JrVmN2TlZLdUd6VEc0anZfNnVZbWNBUlZ2SGxsZWxaZDhrTE9ScHppTWZxbnh5OTBaLUIxelozSXVnODVTTQ?oc=5",
       "summary": "Russia plans to launch at least 200 jet-powered drones daily against Ukraine in 2027, intelligence official says The Kyiv Independent",
       "published": "2026-12-11T15:55:44+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1414,13 +1462,13 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRkIwOXpUeDlJbmVkRTd2NWdiM2dVNnZKVTUwN2ZvYS1TVDlLLW9fYVdrNUlGMkh4a3BERTdLb3VUR2hJTVVycVpGc3hiNzNOeG9GTDhTVllPbTlZcXpsQUlxU2M5Q2dPRVRtbHc1X3FiQjFBMlVaeUJkWnVvV00ySmVkckh5QXYzdVZFVFlSaTRCQ3duSi0xbzZkNUtLdG1jMHRHbmNfN1FZYldjS0ZCa0N6bUxBaW93bTNfcQ?oc=5",
       "summary": "EU membership path for Ukraine, Moldova, Montenegro delayed by flurry of bilateral complaints The Kyiv Independent",
       "published": "2026-12-11T15:48:39+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1926,13 +1974,13 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xZjRVM1E3TlQtUWxCMGJWaXJWbmg4SU04TDM4ZnJsNmIzNUtSb0R0aFpKUWlteXFQT0ZsTUNtX19XdkdidURYa2NkdGFKVUoyT09Ra2tVRTdFcTQ2LTFpVXg4eFY5U1FtTG4zTjhta2VSMmNUYmFsLWtsUHA?oc=5",
       "summary": "With Netanyahu out, Israel eyes more 'daring' Ukraine policy The Kyiv Independent",
       "published": "2026-12-11T14:39:22+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -2368,13 +2416,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdV9XWXlYVU93ajlCLVBRd0FfYUlYTDZOb1RDa2MwMDRTWXFKV3NQZENHVEtQVm5XZGxYQ0NQZWY1eEZhX1Nnc25wTGZFWkFoZjJ3TVNCNm96V0RUNnJ0dncyeGxHSjBPd0E5TWlkWmlreHFacGRPckxkWWF1NU5WaGNEdHFZSS1tRzVqekZNTU9UZDBrakZQbUExb1hnRUE1VkZvSW9DSllDOXFja1JwRGg4V0pzR0U3WEJ0UmtPNzc?oc=5",
       "summary": "Ukraine strikes Russian plant supplying Iskander, Kinzhal missile components, General Staff says The Kyiv Independent",
       "published": "2026-12-11T13:54:15+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -2751,13 +2799,13 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnVuZkFQbzdaWlFSZFFkMl9BenluYlRjcW5mdnd6bnF6R1BwcEZ5OFNHYUw5dndCQXZndl80QXJkOXBLMkFBYTJqMTgzWmZ3cFlLbVpPYnpEWUV6QmxqU3lqYjJ5M1psV2ZWclF1cXpYTzRVYmpWcC1RUmJpdk5NV1VvSVl1SU5PemFZSFBETkI4T3BrbWIwNmFzRQ?oc=5",
       "summary": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16 The Kyiv Independent",
       "published": "2026-12-11T13:04:10+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3199,13 +3247,13 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcFdlaXVZTFZVYjl6R3l5Z215VzNvMUhLUnVUWUFBdE1NeEcwTGRnQ01WTTJhNVNMVFR0bURCb3NDRDFYRDgwdXplNjY2b0lQWTMxRnNKMXJLaDhWclI5WWt2cGlPTkF6Y0poWVRzWUUydlNsUF8zdTBuNmZGX1NQNVlBM3gyYWphZV9tZVFFVTY1STA2emU2OUdTeEJMdFE3cFhYZ2R6QnJ2dTF2VXdSWVNKdFN1VG5Cc2g1X3VWaTEycDZUUnBSQ1NJNUR5QQ?oc=5",
       "summary": "Russian attacks kill 8, injure 67 across Ukraine over past day, as Dnipropetrovsk Oblast among hardest hit The Kyiv Independent",
       "published": "2026-12-11T12:09:11+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3625,13 +3673,13 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVW9ZdndZUXIxX2taUVVpdl9Jek83Qjg5NUJkX0E1eGZuaVlYMXpxSkhCb1N1SE5ZcWlMSnJDZVlCYWVHOWNCYVA5R3JqNzFfNWNvNWhrUUJ3OW1RcUUzSDhsNWtKZnY1RHFGRkNuYWFjTV9LWnA5dlNvRGlsWDZZMXB0YXJCYTVKMXhzTVVPMEJ0OFdpVjRDU2hPZG5ibXQwY1F0UzdlTQ?oc=5",
       "summary": "Russian ballistic missiles rock Kyiv, damage critical water infrastructure The Kyiv Independent",
       "published": "2026-12-11T10:00:11+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3652,18 +3700,34 @@
     },
     {
       "image": null,
-      "id": "0b2e18e7f121b34b61c9",
-      "title": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content) - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmRwZnlhaDdQSjdkcG1BbExBcG1pVXlrdVFOQVIwa3Uxc251ZExzdU9mU1I1bXRkb29hdFhKVmlIZVBaUXZmT0J0bFZCTVhaUmpJSFd6UF9XMUtRMC11SHlUQzhfQ3pfdGREZzFYWjV4MHVRSGdGbDhSM3Ata0p5bjRn?oc=5",
-      "summary": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content) The Kyiv Independent",
-      "published": "2026-12-11T09:54:04+00:00",
-      "source": "Kyiv Independent",
+      "id": "1fd5f864b1d539b47a02",
+      "title": "Russian general's Ukraine war claims raise eyebrows at home and abroad - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
+      "summary": "Russian general's Ukraine war claims raise eyebrows at home and abroad Reuters",
+      "published": "2026-12-11T09:55:01+00:00",
+      "source": "Reuters – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "0b2e18e7f121b34b61c9",
+      "title": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content) - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmRwZnlhaDdQSjdkcG1BbExBcG1pVXlrdVFOQVIwa3Uxc251ZExzdU9mU1I1bXRkb29hdFhKVmlIZVBaUXZmT0J0bFZCTVhaUmpJSFd6UF9XMUtRMC11SHlUQzhfQ3pfdGREZzFYWjV4MHVRSGdGbDhSM3Ata0p5bjRn?oc=5",
+      "summary": "General, officers killed in Kyiv car bombing attack, source says (Graphic Content) The Kyiv Independent",
+      "published": "2026-12-11T09:54:04+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3787,13 +3851,13 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVVSdXBONUwxTWdMLU52UDZ4b2RMand5TjRxTUs5MFRxV3dRVE1CWldQaVJCNG5LeDhKbXA5N3BhNS1KbWNqWHJMSm5kQ1h5V2FBWmhvME8tc1pfUUlMNVhaZjlUWUJpRTR0dnFORGZUMHp5NnhDckpQZERMWGdaSGQ4ekJFVlZOX25hV3JBb0Q4d2twb3RFN1NtdjEzT3Q4U0pYLW5qRmJ1UjNOb1E?oc=5",
       "summary": "Russia launches daytime attack on Ukraine, injures 14-year-old boy in Cherkasy The Kyiv Independent",
       "published": "2026-12-11T09:22:12+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -4136,13 +4200,13 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNemhiOUpMNVhORzlfTm4xSGsySWtVakRTNktxQ1ZmSmVoNWlvN1VHVnRjN3d1VnBaWVBQOTB6SEd0YkF4d1RJc1ZvWGFfckxadWtjbFpxblIzOC11RTItcVhNcExXdk0tSkZ4cE01dmlBZmRMcUNtX2xsNkZuNWh2SW5GUGthZUI0T2xNNG8zV2NsYmpxMFE0Zw?oc=5",
       "summary": "Le Pen's rival reaffirms support for Ukraine The Kyiv Independent",
       "published": "2026-12-11T07:52:40+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -4295,22 +4359,6 @@
     },
     {
       "image": null,
-      "id": "a0296cdef597ffb32f75",
-      "title": "Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-      "summary": "Putin sticks to Ukraine war demands as Russians ask when it will end Reuters",
-      "published": "2026-12-11T07:10:09+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "8e5cecdd1c2839956613",
       "title": "Russia fossil fuel exports hit new wartime low despite EU surge in LNG demand - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0M1dmEwVXp4ZVNsSkNuR0F1Z0VZWE10QjN4WUp6YTFfUHcwZ1YxTjBNOFJoYW9PeG96OXFVZWRmbUhtUmZBTURoZXNaVWhiRHlTWlhCN1EtZV9fT1M5M3c1dmVZNXZ1eDc1aXZMLTZpbzRQOGtKb0tvMks0dG83MW9qQUZuWFV1WjJ4eXZWaFpFbExXbF9Wc0lCdmdiT2p0N00tdUwxTlJ3dw?oc=5",
@@ -4445,13 +4493,29 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWpsN3h2a2xvZEhXLUFQanVRZlpLU0FiZVhWZjVrTURFNkw2V3NXWEx1bE1TYmd6NDJCSnVWazVZckR0TlR4cjdWQm5vMXF1elhqRW9SOUdYZEpEZnNrc0RWQUNZS1dOZG12NXphZnhrdXc0T0NwYkJrOUxfSW1XT3pKcThVYnU3empwcGhYbmVfMElvQ2pNTm52ZmlSTElybkRLYXpLOEJiMkJDNmg5UmlKTDAxMWtuc2VZ?oc=5",
       "summary": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port The Kyiv Independent",
       "published": "2026-12-11T05:21:35+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "188ecf83fdb703a741c3",
+      "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
+      "summary": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show Reuters",
+      "published": "2026-12-11T05:07:01+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -5746,13 +5810,13 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjNULUh3ZWlONl9OMDlqQ193TDMzczRZU0lFdzdpN0tOOEp5MzZTQ0VZaVhEVVJfNWhIN1BiLXd2SS1vZTJjNDRMb082VWU2emUtcXJPRlQ5YWZVekl0dzFPeTMxMTdlcENKUWV4Z0hLMEhfR3UyMVJBWkRRNGpOTkk4bldFSXJoT2VRNnJNZzNSUFFvdFFJTTM0UWxyZy1FMUhkeV9xUlVWM3YtaFJz?oc=5",
       "summary": "Ukraine National Bank governor resigns, citing strained relationship with Zelensky The Kyiv Independent",
       "published": "2026-12-10T21:23:27+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -6084,13 +6148,13 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUHVNeDVPYlozRkY5TTRlRVZqNkI3MFVxYmNNZ0tOSVRncHFrRUxrRmpPWHBpNElUWlZxdWx1anJZLTVYanE2TVpocGtualdFNXlMOGNUZU5oalFKNy1hS1pCbUozbWhoQ1FVY05zMXh2SUlSYnRyX2gtb2F2V0ZQVXdoTEMwOXdBbEZuVzRSaGJWNV82d3I3Mm00cFk2M1dHLXBHTDVYanpIaFV4anp2aFkzNEZpeWhqLVF4aHFxVUpYLUo1a2hDWXBnVDlOYmRONVJFZjdtRnRZOE1EaWt0S3VBTllmMzVhTEE?oc=5",
       "summary": "Ukraine, EU enlargement and Russian assets: Lithuania sets out presidency priorities The Kyiv Independent",
       "published": "2026-12-10T19:29:23+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -6100,13 +6164,13 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSlRzZGVLeFNSQkhUVWZIYjQ1NmZlc1dhcGZKT0Fkb182Rnlqb0xYUzEtd09laEgzdk03TFFVM0RZRFZ4Tk0ycVZ1VV9oN1l2SDREaVJ5dG9COE80dXhTNjJuU3U5alRHb0VLNDhaREpvM001d2xKc2JfM2ZoeHAwR2JNME5UaDFrMkFQbE5ERjd3Q1hzOVJ6c2hWam9TVjZuSmdqM0drNUZzZlBZMmMwRE9FQ2lrUVRXZl9qT0ZYNzRpS0x4SlpLSnJPaGlSNmtadVJRVDY2UGpaMGw4Z1E?oc=5",
       "summary": "Ukraine war latest: 'We'll see what can be done by tourist season' — Putin leaves timing of Crimean Bridge repairs unclear The Kyiv Independent",
       "published": "2026-12-10T19:24:40+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -6276,13 +6340,13 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlpFNnNKX2ZoRGpNRjdjQi1KWG5HSlRrakd0U1pDdHNDR080NFYtMWx4bzVsQmJoQkJKYTZKNnFRX2kyd1Z4SUp5QlNCYzZzMVF6a1BHTDdzNTJHd1dQT2dNWURzQlBib0Qwa1A2MW1TQkNSR2pON3Uza3FERjBQMzJjaUVvZGpCdmpGQnZXbU9ELTJKY0dRalV6dTVCMHVkRlQw?oc=5",
       "summary": "EU agrees on inclusion of Ukraine and Moldova in military mobility plans The Kyiv Independent",
       "published": "2026-12-10T18:35:14+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -6494,38 +6558,6 @@
       "related": []
     },
     {
-      "image": "https://meduza.io/image/attachments/images/013/081/245/small/tifsn9S5kuNba8QRiZ_Y4w",
-      "id": "06c26b31664cf2581594",
-      "title": "Reuters identifies six employees killed in last week’s accidental blast at Russia’s top nuclear weapons lab. Two scientists had been working on experimental systems for the Defense Ministry.",
-      "url": "https://meduza.io/en/feature/2026/12/10/reuters-identifies-six-employees-killed-in-last-week-s-accidental-blast-at-russia-s-top-nuclear-weapons-lab-two-scientists-had-been-working-on-experimental-systems-for-the-defense-ministry",
-      "summary": "Six employees were killed in a December 3 explosion at the Russian Federal Nuclear Center (RFNC-VNIIEF, part of the state nuclear corporation Rosatom) in Sarov, in the Nizhny Novgorod region. Reuters reported that two of the victims were scientists who had been working on experimental systems for Russia’s Defense Ministry since 2022.",
-      "published": "2026-12-10T17:20:50+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1796922489/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
-      "id": "57ea3eb4f9d8bc2633e7",
-      "title": "Death toll from Ukrainian strike on the southern Russian city of Taganrog rises to 14, with nine people still missing, Rostov Governor Yuri Slyusar says",
-      "url": "https://meduza.io/en/news/2026/12/10/death-toll-from-ukrainian-strike-on-the-southern-russian-city-of-taganrog-rises-to-14-with-nine-people-still-missing-rostov-governor-yuri-slyusar-says",
-      "summary": "Ukraine’s military struck Taganrog on December 10, killing 14 people, according to updated figures from Yuri Slyusar, the governor of Russia’s Rostov region.",
-      "published": "2026-12-10T17:08:09+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
       "image": null,
       "id": "6aa30f785d4a7dc83591",
       "title": "Accurate, robust transcription for real-world audio",
@@ -6539,38 +6571,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "6f1a6e440f89746137ec",
-      "title": "Death toll from Ukrainian attack on Taganrog rises to 14",
-      "url": "https://tass.com/politics/2233205",
-      "summary": "Nine people remain missing following the attack, and rescue workers continue searching for them",
-      "published": "2026-12-10T16:59:51+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "a913ba6ee957d33cefd4",
-      "title": "US 'very interested' in more Oleshky-style missions to occupied Ukraine, ombudsman says - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWkh2YU00RzI3VS1HOUh3VkE0S3BPZklrMlpIR0NhWC1maVNzRUM5Wl9KUXItb1dWUFlhcHpMVl9fZnhZVW1pdy01SGNhTHRlYjczQ29VSmNiTzNxNTdscHVqOVVUNmFXcWYzYm1OQlZpa1Zzd3ViOEJsWkJzTEszYm5kN0psaFBxbVpCUlk0RU9zZnNmX0VCNW1MdkVfcjhmeWcwY25mMFY3Y2V4c2dUejRrYw?oc=5",
-      "summary": "US 'very interested' in more Oleshky-style missions to occupied Ukraine, ombudsman says The Kyiv Independent",
-      "published": "2026-12-10T16:59:46+00:00",
-      "source": "Kyiv Independent",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -7492,8 +7492,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7503,8 +7503,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7514,8 +7514,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7525,8 +7525,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7536,8 +7536,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7547,8 +7547,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7558,8 +7558,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7569,8 +7569,8 @@
       "count": 26,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7580,40 +7580,42 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:31:15.148840+00:00",
-      "failures": 1
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:31:15.148840+00:00",
-      "failures": 1
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "ISW – uutishaku",
@@ -7622,8 +7624,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7633,19 +7635,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:31:15.148840+00:00",
-      "failures": 1
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7654,8 +7657,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7665,8 +7668,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7676,8 +7679,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7687,8 +7690,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7698,19 +7701,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:01:47.935764+00:00",
-      "failures": 2
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "NATO – uutishaku",
@@ -7719,8 +7723,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7730,8 +7734,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7741,29 +7745,31 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:31:15.148840+00:00",
-      "failures": 1
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:01:47.935764+00:00",
-      "failures": 2
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
@@ -7772,19 +7778,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:01:47.935764+00:00",
-      "failures": 2
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
@@ -7793,8 +7800,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7804,8 +7811,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7815,8 +7822,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7826,8 +7833,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7837,8 +7844,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7848,29 +7855,31 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
       "name": "JPL – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:31:15.148840+00:00",
-      "failures": 1
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T19:31:15.148840+00:00",
-      "failures": 1
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
+      "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
@@ -7879,8 +7888,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7890,8 +7899,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     },
     {
@@ -7901,22 +7910,12 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T20:01:19.415107+00:00",
-      "last_success": "2026-12-11T20:01:19.415107+00:00",
+      "checked": "2026-12-11T20:30:57.411052+00:00",
+      "last_success": "2026-12-11T20:30:57.411052+00:00",
       "failures": 0
     }
   ],
-  "errors": [
-    "Yle – uutishaku",
-    "Reuters – uutishaku",
-    "Google DeepMind",
-    "Suomen viranomaiset – uutishaku",
-    "Kyiv Independent – uutishaku",
-    "Mistral AI – uutishaku",
-    "NVIDIA – uutishaku",
-    "JPL – uutishaku",
-    "Blue Origin – uutishaku"
-  ],
+  "errors": [],
   "ai_usage": {
     "day": "2026-12-11",
     "calls": 6,

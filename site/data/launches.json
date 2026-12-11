@@ -1,21 +1,18 @@
 {
-  "updated": "2026-12-11T20:00:56.196772+00:00",
-  "last_attempt": "2026-12-11T20:00:56.196772+00:00",
-  "errors": [
-    "history: TimeoutError",
-    "SaxaVord: TimeoutError"
-  ],
+  "updated": "2026-12-11T20:30:48.745219+00:00",
+  "last_attempt": "2026-12-11T20:30:48.745219+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-12T12:45:00Z",
+      "net": "2026-12-13T12:15:00Z",
       "precision": "Hour",
       "status": 1,
       "status_name": "Go for Launch",
-      "window_start": "2026-12-12T12:45:00Z",
-      "window_end": "2026-12-12T14:35:00Z",
-      "updated": "2026-12-10T21:44:11Z",
+      "window_start": "2026-12-13T12:15:00Z",
+      "window_end": "2026-12-13T14:35:00Z",
+      "updated": "2026-12-11T20:05:33Z",
       "provider": "Rocket Lab",
       "rocket": "Electron",
       "pad": "Unknown Pad",
@@ -25,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json",
       "change": {
-        "previous_net": "2026-12-11T13:15:00Z",
+        "previous_net": "2026-12-12T12:45:00Z",
         "previous_precision": "Hour",
-        "previous_window_start": "2026-12-11T13:15:00Z",
-        "previous_window_end": "2026-12-11T14:35:00Z",
-        "detected": "2026-12-10T22:00:59.938306+00:00"
+        "previous_window_start": "2026-12-12T12:45:00Z",
+        "previous_window_end": "2026-12-12T14:35:00Z",
+        "detected": "2026-12-11T20:30:48.745219+00:00"
       }
     },
     {
@@ -2482,13 +2479,13 @@
       {
         "id": "548df42c-ae26-4cc9-921a-f0042941911a",
         "name": "Electron | BlackSky Gen-3 6",
-        "net": "2026-12-12T12:45:00Z",
+        "net": "2026-12-13T12:15:00Z",
         "precision": "Hour",
         "status": 1,
         "status_name": "Go for Launch",
-        "window_start": "2026-12-12T12:45:00Z",
-        "window_end": "2026-12-12T14:35:00Z",
-        "updated": "2026-12-10T21:44:11Z",
+        "window_start": "2026-12-13T12:15:00Z",
+        "window_end": "2026-12-13T14:35:00Z",
+        "updated": "2026-12-11T20:05:33Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Unknown Pad",
