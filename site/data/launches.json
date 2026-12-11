@@ -1,7 +1,11 @@
 {
   "updated": "2026-12-11T11:30:51.295863+00:00",
-  "last_attempt": "2026-12-11T11:30:51.295863+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-11T12:01:06.841803+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "Andoya: TimeoutError",
+    "SaxaVord: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
