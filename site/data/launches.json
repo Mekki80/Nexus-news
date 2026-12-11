@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-11T07:01:16.135824+00:00",
-  "last_attempt": "2026-12-11T07:01:16.135824+00:00",
-  "errors": [
-    "Esrange: TimeoutError"
-  ],
+  "updated": "2026-12-11T07:30:52.583608+00:00",
+  "last_attempt": "2026-12-11T07:30:52.583608+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -513,25 +511,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/?format=json"
     },
     {
-      "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
-      "name": "SSLV | AayulSAT-1A & others",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Year",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-10-22T16:35:07Z",
-      "provider": "Indian Space Research Organization",
-      "rocket": "SSLV",
-      "pad": "Satish Dhawan Space Centre First Launch Pad",
-      "location": "Satish Dhawan Space Centre, India",
-      "europe": false,
-      "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
-    },
-    {
       "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
       "name": "Hyperbola-3 | Demo Flight",
       "net": "2026-12-31T00:00:00Z",
@@ -910,6 +889,32 @@
       "mission": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json"
+    },
+    {
+      "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
+      "name": "SSLV | AayulSAT-1A & others",
+      "net": "2027-01-31T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "updated": "2026-12-11T07:04:00Z",
+      "provider": "Indian Space Research Organization",
+      "rocket": "SSLV",
+      "pad": "Satish Dhawan Space Centre First Launch Pad",
+      "location": "Satish Dhawan Space Centre, India",
+      "europe": false,
+      "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Year",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-11T07:30:52.583608+00:00"
+      }
     },
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -2895,25 +2900,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/?format=json"
       },
       {
-        "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
-        "name": "SSLV | AayulSAT-1A & others",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Year",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-10-22T16:35:07Z",
-        "provider": "Indian Space Research Organization",
-        "rocket": "SSLV",
-        "pad": "Satish Dhawan Space Centre First Launch Pad",
-        "location": "Satish Dhawan Space Centre, India",
-        "europe": false,
-        "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
-      },
-      {
         "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
         "name": "Hyperbola-3 | Demo Flight",
         "net": "2026-12-31T00:00:00Z",
@@ -3292,6 +3278,25 @@
         "mission": "Demonstration flight of the Astrobotic Griffin lander and its engines, initially contracted for the NASA VIPER (Volatiles Investigating Polar Exploration Rover) mission. The vacated payload spot will now host the FLIP (FLEX Lunar Innovation Platform) lunar rover from Astrolab.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/?format=json"
+      },
+      {
+        "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
+        "name": "SSLV | AayulSAT-1A & others",
+        "net": "2027-01-31T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-01-31T00:00:00Z",
+        "window_end": "2027-01-31T00:00:00Z",
+        "updated": "2026-12-11T07:04:00Z",
+        "provider": "Indian Space Research Organization",
+        "rocket": "SSLV",
+        "pad": "Satish Dhawan Space Centre First Launch Pad",
+        "location": "Satish Dhawan Space Centre, India",
+        "europe": false,
+        "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
       },
       {
         "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
