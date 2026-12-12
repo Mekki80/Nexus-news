@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T09:30:55.233553+00:00",
-  "last_attempt": "2026-12-12T09:30:55.233553+00:00",
+  "updated": "2026-12-12T10:00:58.761860+00:00",
+  "last_attempt": "2026-12-12T10:00:58.761860+00:00",
   "trigger": "workflow_dispatch",
   "items": [
     {
@@ -14,10 +14,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäjän asevoimat väittää iskeneensä sotatarvikkeita kuljettaneeseen veturiin",
+      "fi_summary": "Venäjän valtiollisen median mukaan sen lennokkiyksiköt iskivät Ukrainan linjojen taakse veturiin, jolla väitetään kuljetetun sotatarvikkeita.",
+      "ai_caution": "Venäjän valtiollisen median sotaväite ilman riippumatonta vahvistusta."
     },
     {
       "image": null,
@@ -30,10 +33,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäjän asevoimat väittää iskeneensä energiakohteisiin Ukrainan linjojen takana",
+      "fi_summary": "Venäjän valtionmedian mukaan Geran-lennokit osuivat Ukrainan linjojen takana muun muassa 330 kV sähköasemaan, CHHP-6:n tuotantorakennukseen ja polttoainevarastoon.",
+      "ai_caution": "Venäjän valtiollisen median vahvistamaton sotilasväite."
     },
     {
       "image": null,
@@ -46,10 +52,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäjän joukot väittävät iskeneensä Ukrtelecomin datakeskukseen Geran-lennokeilla",
+      "fi_summary": "Venäjän valtiollisen median mukaan lennokki-isku kohdistui Ukrtelecomin datakeskukseen, jonka väitetään palvelevan Ukrainan armeijaa.",
+      "ai_caution": "Venäjän valtiollisen median raportoima väite ilman riippumatonta vahvistusta."
     },
     {
       "image": null,
@@ -62,7 +71,7 @@
       "category": "ukraine",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 35,
       "language": null,
       "feed_mode": "search",
       "related": [
@@ -78,6 +87,8 @@
           "summary": "Media advisory - Environment Council of 11 December 2026 Council, European Union"
         }
       ],
+      "fi_title": "Ympäristöneuvosto, 11. joulukuuta 2026 – Euroopan unionin neuvosto",
+      "fi_summary": "Euroopan unionin neuvoston ympäristöneuvoston kokous 11. joulukuuta 2026.",
       "event_id": "beb204a28109638c0b02"
     },
     {
@@ -107,10 +118,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäjä väittää iskeneensä yöllä Ukrainan armeijan käyttämiin kohteisiin",
+      "fi_summary": "Venäjän asevoimat väittää jatkaneensa lennokki-iskuja Ukrainan armeijan käyttämiin kuljetus- ja energiakohteisiin sekä aluksiin yön aikana.",
+      "ai_caution": "Venäjän valtiollisen median sotaväite."
     },
     {
       "image": null,
@@ -123,10 +137,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäjä väittää iskeneensä kahteen kaasunjakeluasemaan Sumyn alueella",
+      "fi_summary": "Venäjän valtionmedian mukaan iskut kohdistuivat Sumyn alueen kaasunjakeluasemiin, joiden väitetään huoltavan Ukrainan puolustusteollisuutta ja armeijaa.",
+      "ai_caution": "Venäjän valtiollisen median sotaväite."
     },
     {
       "image": null,
@@ -222,7 +239,49 @@
       "score": 55,
       "language": "fi",
       "feed_mode": "search",
-      "related": []
+      "related": [
+        {
+          "id": "ad85d7b94f75477e4838",
+          "title": "Ulkoministeri Valtonen: Ei Venäjää jääkiekon MM-kisoihin - Yle",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qeURIWXFzVGtmXzlpWE1hMWNoZnhiR040M2RnNEt5aFBwc1N4Y2NpZVpxX1NNZXJXNFdWQXk2Qm9UbTg1eGhlSXJmQkpqQ1BWUmZ2WlV3?oc=5",
+          "source": "Yle – uutishaku",
+          "kind": "media",
+          "published": "2026-12-12T08:32:17+00:00",
+          "fi_summary": null,
+          "summary": "Ulkoministeri Valtonen: Ei Venäjää jääkiekon MM-kisoihin Yle"
+        }
+      ],
+      "event_id": "5eace377ae8d203c8fbd"
+    },
+    {
+      "image": null,
+      "id": "ad85d7b94f75477e4838",
+      "title": "Ulkoministeri Valtonen: Ei Venäjää jääkiekon MM-kisoihin - Yle",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qeURIWXFzVGtmXzlpWE1hMWNoZnhiR040M2RnNEt5aFBwc1N4Y2NpZVpxX1NNZXJXNFdWQXk2Qm9UbTg1eGhlSXJmQkpqQ1BWUmZ2WlV3?oc=5",
+      "summary": "Ulkoministeri Valtonen: Ei Venäjää jääkiekon MM-kisoihin Yle",
+      "published": "2026-12-12T08:32:17+00:00",
+      "source": "Yle – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": "fi",
+      "feed_mode": "search",
+      "related": [
+        {
+          "id": "5eace377ae8d203c8fbd",
+          "title": "Ulkoministeri Valtonen: Ei Venäjää jääkiekon MM-kisoihin - Yle",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1FbklOM2Z2MUl3V2ctUnFlVldZaVljZHgtaHZuLXdlQ0E4RXJwTFpvbFlrLUptLVplRy1rQmRjT3ZFUQ?oc=5",
+          "source": "Yle – uutishaku",
+          "kind": "media",
+          "published": "2026-12-12T08:32:17+00:00",
+          "fi_summary": null,
+          "summary": "Ulkoministeri Valtonen: Ei Venäjää jääkiekon MM-kisoihin Yle"
+        }
+      ],
+      "event_id": "5eace377ae8d203c8fbd"
     },
     {
       "image": null,
@@ -301,10 +360,12 @@
       "category": "space",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "ESA vahvistaa: Themis-raketin ensimmäinen koelento ei toteudu vuonna 2026",
+      "fi_summary": "ESA vahvisti, ettei sen uudelleenkäytettävän Themis-rakettidemonstraattorin ensilento toteudu vuonna 2026."
     },
     {
       "image": null,
@@ -333,10 +394,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 25,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "APOD: 12. joulukuuta 2026 – Phaethonin jälkikasvu",
+      "fi_summary": "NASAn päivän tähtitiedekuvassa esitellään universumia käsittelevä kuva ja lyhyt selitys."
     },
     {
       "image": null,
@@ -736,10 +799,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "fallback",
-      "related": []
+      "related": [],
+      "fi_title": "PDS 70 e – NASA Science",
+      "fi_summary": "NASAn tiedesivuston sivu tai artikkeli kohteesta PDS 70 e."
     },
     {
       "image": null,
@@ -1211,6 +1276,22 @@
     },
     {
       "image": null,
+      "id": "bf46621d1f8d7c3c8f5a",
+      "title": "Yle Uutiset - Yle Areena",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WWkJsS0xvRG1vNXJBdTRkdmV6SVFxclh2QmJTU0FGNGVKeDkzVmpBNEcyT2V0dnphXzc2dlBxcGZFVU9BTWNF?oc=5",
+      "summary": "Yle Uutiset Yle Areena",
+      "published": "2026-12-11T19:45:00+00:00",
+      "source": "Yle – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": "fi",
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "954b29fe9018bce977b3",
       "title": "President Trump Scores Major Wins for the American People in a Week of Bold Action - The White House (.gov)",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVZzZGlfYzFFa1pRbnZsVFdBb2RwVXVZVTUwaGlDa3h5OU5MVkdnSi0tX2Qxb0hhZnY2X3B4dVBGY3EwVlBOYmRhU1VMUGM5UFRtWHppeENIdHBhcWxSazk1a2NoT0pmQmQ0SFB6UTBvMkhtOEFGcWtCZDZQU1NhYzE4OEZqYlBVNTJPQzJ0c1cxOVNKemcxSjdUbWhsSXBqYnNhZTRpdEp3emtCSGI1TGtKT083OVFuZGZIZ0p3R3lyZTJHUGc?oc=5",
@@ -1302,10 +1383,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 15,
       "language": null,
       "feed_mode": "fallback",
-      "related": []
+      "related": [],
+      "fi_title": "Historiallinen tuulitunneligalleria – NASA",
+      "fi_summary": "NASAn sivustolla esitellään historiallisten tuulitunnelien kuvagalleriaa."
     },
     {
       "image": null,
@@ -1384,10 +1467,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 45,
       "language": null,
       "feed_mode": "fallback",
-      "related": []
+      "related": [],
+      "fi_title": "Avaruusaseman lihas- ja kantasolututkimukset tähtäävät ihmisten terveyden parantamiseen",
+      "fi_summary": "Kansainvälisellä avaruusasemalla tehtävien lihas- ja kantasolututkimusten tavoitteena on edistää ihmisten terveyttä."
     },
     {
       "image": null,
@@ -1790,10 +1875,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 15,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Kappaleen perusliike",
+      "fi_summary": "Ilmailuoppaan katsaus käsittelee kappaleiden perusliikettä kolmiulotteisessa tilassa siirtymisen ja pyörimisen kautta."
     },
     {
       "image": null,
@@ -2584,10 +2671,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "SpaceX-taustainen startup keräsi 320 miljoonaa dollaria datakeskusten jäähdyttämiseen",
+      "fi_summary": "Karman-startup keräsi 320 miljoonaa dollaria. Yhtiön mukaan sen 10 megawatin lämpöpumppuyksikkö voi korvata viisi jäähdytintä 10 % pienemmällä teholla."
     },
     {
       "image": null,
@@ -2616,10 +2705,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Seksi, huumeet ja turvallisuusselvitykset: Tekoälyn kansallistamisen ongelmat",
+      "fi_summary": "Yhdysvaltain viranomaiset pohtivat tekoälyn ”pehmeää kansallistamista”, mutta tutkijoiden huumeidenkäyttö ja elämäntyylit voivat vaikeuttaa turvallisuusselvityksiä."
     },
     {
       "image": null,
@@ -2664,10 +2755,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Jensen Huangilla oli jälleen vaikea päivä Yhdysvaltain kongressissa",
+      "fi_summary": "Yhdysvaltain kongressiedustaja Pat Fallon arvosteli Jensen Huangia toimittajille ja pohti, onko kyse rikollisesta toiminnasta vai uskomattomasta huolimattomuudesta."
     },
     {
       "image": null,
@@ -3016,10 +3109,12 @@
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Sähköverkon ruuhkien helpottaminen",
+      "fi_summary": "CANOS-PST ja CANOS-Switch auttavat kantaverkkoyhtiöitä purkamaan sähköverkon ylikuormitusta millisekunneissa."
     },
     {
       "image": null,
@@ -5201,12 +5296,12 @@
         {
           "id": "beb204a28109638c0b02",
           "title": "Environment Council, 11 December 2026 - Council, European Union",
-          "fi_title": null,
+          "fi_title": "Ympäristöneuvosto, 11. joulukuuta 2026 – Euroopan unionin neuvosto",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oY2s3M3pZam81clJKd1BKZFpuMTg1SHpVSV94TW9KdDFrVktsRmRBWExNeGZlUzkwTVFuaHhadmU5V2lYMUhCenl5RFJ3QXJpWkZaNW9DUWU3eUZuVXJnTUZSaWlxNTJOYVJv?oc=5",
           "source": "EU – uutishaku",
           "kind": "official",
           "published": "2026-12-12T09:12:18+00:00",
-          "fi_summary": null,
+          "fi_summary": "Euroopan unionin neuvoston ympäristöneuvoston kokous 11. joulukuuta 2026.",
           "summary": "Environment Council, 11 December 2026 Council, European Union"
         }
       ],
@@ -5998,10 +6093,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": "robots",
-      "score": 55,
+      "score": 35,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Jakauman ulkopuolisten tilanteiden ennustaminen ja reittisuunnittelu autonomisessa ajamisessa",
+      "fi_summary": "Tutkimus esittelee menetelmän autonomisen ajamisen tilanne-ennustamiseen ja reittisuunnitteluun jakauman ulkopuolisissa liikennetilanteissa."
     },
     {
       "image": null,
@@ -6014,10 +6111,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": "robots",
-      "score": 55,
+      "score": 35,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Kresling-origamilokomoottori ja adaptiivinen ohjaus rakeisessa maastossa liikkumiseen",
+      "fi_summary": "Tutkimuksessa esitellään Kresling-origamirakenteeseen perustuva ja adaptiivisesti ohjattu robotti liikkumiseen vaativassa rakeisessa maaperässä."
     },
     {
       "image": null,
@@ -6469,40 +6568,6 @@
     },
     {
       "image": null,
-      "id": "63b3189d158a22156019",
-      "title": "President Trump and the First Lady Host the Congressional Ball - The White House (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLVNQcE5Ibkx6cUd1MkJRTGVXcnlsMEpjQkM4N3NRSHAwX3FtWVU4Yk4zODc5QmV6QUFUdklPeGItUEFiZFItM25CdTJhbmFFSG54T0dqRU50TFpDajVNSWpCOVN5d0tPZEd1a25FQV9BZXVmTG9CVHdqeTJ4a3lLcnJvcHNUUTdBT1ZtaEh6Y1RvazNFcDNTYkh5aE5BZw?oc=5",
-      "summary": "President Trump and the First Lady Host the Congressional Ball The White House (.gov)",
-      "published": "2026-12-11T01:51:52+00:00",
-      "source": "Yhdysvaltain hallinto – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "3dbc093325092095e0fe",
-      "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
-      "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/",
-      "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
-      "published": "2026-12-11T01:46:57+00:00",
-      "source": "NASASpaceflight",
-      "category": "space",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 60,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Relativity suunnittelee toista laukaisualustaa Terran R:lle Cape Canaveraliin",
-      "fi_summary": "Relativity Space on saanut Yhdysvaltain avaruusvoimilta oikeuden alueelle laajentaessaan yhteistyötään Amazon Leo -sopimuksen myötä."
-    },
-    {
-      "image": null,
       "id": "011107cbb7b9664c006e",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
@@ -6729,6 +6794,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "f0b4939ab12aa116cd8e",
+      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXRhMTg4bVBXc3A0dUk1ZEEyYUpkR0NXQ3AtemFUVFJ2NXgzd2xsTUQyQk1GOTBRRlNCaEpVUWQ5azNUbVBiWUZQSV9OTjM4Tzl1OXF2TUpWUzg5T0VVUEtVb04zWG1fOWZLRUJBbms5dkgwdDFDdUJ1LUpUNW9OMGVLS05yS03SAYwBQVVfeXFMUEYzM2xRcWduMjZRNXFxWUhwal9vSVVGZXdMdVdWZWRxY0RCV1JJR1BxWUhnZzdhMnVwZ2dBMEFhcFQ5M2w3dUNLZVlCT3p4Y1BldzJLbFlZXzQ0OFNEOVlnczRHa2Y3OS1CZHdRWTNiV1FIdDkzdzJGVTdRZXZiTnYyTEhXNTdPdS1BUHc?oc=5",
+      "summary": "Less busywork, more room to grow: Muse for Small Business launches in Australia Facebook",
+      "published": "2026-12-10T16:00:49+00:00",
+      "source": "Meta AI – uutishaku",
+      "category": "ai",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -7544,22 +7625,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "34ea868c5a2e5c0f871e",
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-      "published": "2026-12-09T14:22:13+00:00",
-      "source": "MIT Technology Review – AI",
-      "category": "ai",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7567,11 +7632,11 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "count": 10,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7581,8 +7646,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7592,19 +7657,20 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": false,
-      "error": "TimeoutError",
+      "ok": true,
+      "count": 10,
+      "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:01:33.606273+00:00",
-      "failures": 1
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
+      "failures": 0
     },
     {
       "name": "European Spaceflight",
@@ -7613,8 +7679,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7624,8 +7690,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7635,8 +7701,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7646,8 +7712,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7657,8 +7723,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7668,8 +7734,8 @@
       "count": 23,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7679,8 +7745,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7690,8 +7756,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7701,8 +7767,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7712,20 +7778,19 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
       "last_success": "2026-12-12T09:30:55.233553+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Hugging Face",
@@ -7734,8 +7799,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7745,8 +7810,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7756,8 +7821,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7767,8 +7832,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7778,8 +7843,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7789,8 +7854,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7800,31 +7865,29 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
       "last_success": "2026-12-12T09:30:55.233553+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
       "last_success": "2026-12-12T09:30:55.233553+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -7833,8 +7896,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7844,8 +7907,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7855,8 +7918,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7866,8 +7929,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7877,8 +7940,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7888,8 +7951,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7899,8 +7962,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7910,8 +7973,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7920,9 +7983,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 10
+      "failures": 11
     },
     {
       "name": "SpaceX – uutishaku",
@@ -7931,8 +7994,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7942,8 +8005,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7953,8 +8016,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7964,8 +8027,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7975,8 +8038,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
-      "last_success": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
+      "last_success": "2026-12-12T10:00:58.761860+00:00",
       "failures": 0
     },
     {
@@ -7985,21 +8048,23 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-12T09:30:55.233553+00:00",
+      "checked": "2026-12-12T10:00:58.761860+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 10
+      "failures": 11
     }
   ],
   "errors": [
-    "NASASpaceflight",
+    "Google DeepMind",
+    "EU – uutishaku",
+    "Yhdysvaltain hallinto – uutishaku",
     "arXiv – robotiikka",
     "arXiv – astrofysiikka"
   ],
   "ai_usage": {
     "day": "2026-12-12",
-    "calls": 3,
-    "last_call": "2026-12-12T06:31:21.777702+00:00",
-    "status": "scheduled_pause",
+    "calls": 4,
+    "last_call": "2026-12-12T10:00:58.761860+00:00",
+    "status": "ok",
     "last_translated": 18
   },
   "digest": {
