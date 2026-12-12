@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-11T23:31:13.881485+00:00",
-  "last_attempt": "2026-12-11T23:31:13.881485+00:00",
+  "updated": "2026-12-12T00:01:50.816433+00:00",
+  "last_attempt": "2026-12-12T00:01:50.816433+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "971a922db08dea36131c",
+      "title": "Zelensky says Ukraine ready for equal prisoner exchange with Russia",
+      "url": "https://tass.com/world/2233979",
+      "summary": "Kiev stands ready to exchange 1,700 prisoners of war with Russia for an equal number of Russian servicemen, Vladimir Zelensky said",
+      "published": "2026-12-11T23:28:01+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "ba60a4f2822991027bc7",
+      "title": "USSF-321 Mission - SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5",
+      "summary": "USSF-321 Mission SpaceX",
+      "published": "2026-12-11T23:18:41+00:00",
+      "source": "SpaceX – uutishaku",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
     {
       "image": null,
       "id": "5571e248f96b8bb476b3",
@@ -1775,7 +1807,7 @@
       "id": "e35f5455754c472157fa",
       "title": "Jensen Huang had another bad day in Congress",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "published": "2026-12-11T15:59:27+00:00",
       "source": "TechCrunch – AI",
       "category": "ai",
@@ -6535,38 +6567,6 @@
     },
     {
       "image": null,
-      "id": "f750964b921423c81398",
-      "title": "Total IMF funding received by Ukraine in 2026 may reach nearly $4 bln",
-      "url": "https://tass.com/world/2233259",
-      "summary": "Subject to Board approval of the latest review, Ukraine will have access to $1.6 bln, IMF Spokesperson Julie Kozack said",
-      "published": "2026-12-10T20:06:00+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "af383fd52a43fde31e01",
-      "title": "Almost four hours, 88 questions, broadcasts in US, EU, Ukraine: Putin’s Q&A",
-      "url": "https://tass.com/politics/2233257",
-      "summary": "This year more than 2.5 million questions were received for the Q&A",
-      "published": "2026-12-10T20:04:00+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "413991a54afca56ae059",
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -7516,8 +7516,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7527,8 +7527,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7538,31 +7538,29 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "ok": false,
+      "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "European Spaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "ok": false,
+      "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Spaceflight Now",
@@ -7571,20 +7569,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meduza (EN)",
@@ -7593,8 +7590,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7604,19 +7601,19 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 26,
+      "count": 27,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7626,20 +7623,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "ISW – uutishaku",
@@ -7648,8 +7644,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7659,19 +7655,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:01:26.498328+00:00",
-      "failures": 1
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7680,8 +7677,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7691,8 +7688,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7702,8 +7699,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7713,8 +7710,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7724,8 +7721,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7735,8 +7732,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7746,20 +7743,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -7768,8 +7764,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7779,8 +7775,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7790,20 +7786,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NVIDIA – uutishaku",
@@ -7812,8 +7807,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7823,8 +7818,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7834,8 +7829,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7845,8 +7840,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7856,8 +7851,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7867,8 +7862,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7878,8 +7873,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
@@ -7889,42 +7884,39 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
       "last_success": "2026-12-11T23:31:13.881485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -7933,266 +7925,321 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-11T23:31:13.881485+00:00",
-      "last_success": "2026-12-11T23:31:13.881485+00:00",
+      "checked": "2026-12-12T00:01:50.816433+00:00",
+      "last_success": "2026-12-12T00:01:50.816433+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Google DeepMind"
+    "NASASpaceflight",
+    "European Spaceflight",
+    "Kyiv Independent",
+    "Reuters – uutishaku",
+    "EU – uutishaku",
+    "Microsoft AI – uutishaku",
+    "Blue Origin – uutishaku",
+    "Arianespace – uutishaku",
+    "Euroopan avaruusteollisuus – uutishaku"
   ],
   "ai_usage": {
-    "day": "2026-12-11",
-    "calls": 6,
-    "last_call": "2026-12-11T17:01:15.244054+00:00",
-    "status": "daily_limit",
-    "last_translated": 18
+    "day": "2026-12-12",
+    "calls": 1,
+    "last_call": "2026-12-12T00:01:50.816433+00:00",
+    "status": "scheduled_pause"
   },
   "digest": {
-    "day": "2026-12-11",
-    "generated": "2026-12-11T00:01:38.673431+00:00",
-    "period_start": "2026-12-10T00:01:38.673431+00:00",
-    "previous_start": "2026-12-09T00:01:38.673431+00:00",
+    "day": "2026-12-12",
+    "generated": "2026-12-12T00:01:50.816433+00:00",
+    "period_start": "2026-12-11T00:01:50.816433+00:00",
+    "previous_start": "2026-12-10T00:01:50.816433+00:00",
     "sections": {
       "space": [
         {
           "type": "havainto",
-          "text": "Euroopan avaruusjärjestö ESA on myöntänyt ArianeGroupin tytäryhtiölle MaiaSpacelle 173 miljoonan euron European Launcher Challenge -sopimuksen. Sopimus solmittiin yli kolme kuukautta kilpailijoille tehtyjen ilmoitusten jälkeen.",
+          "text": "Italialainen ilmailu- ja puolustusteollisuuskonserni Leonardo on ilmoittanut aikeestaan nostaa omistusosuutensa kantorakettivalmistaja Aviossa 18,04 prosentista jopa 29,9 prosenttiin. Samalla yhtiö kertoi tukevansa suomalaisen ICEYEn kiinnostusta hankkia Avio eikä aio tehdä kilpailevaa ostotarjousta.",
           "sources": [
-            "037ce7d83e5fc0d6e113"
-          ]
-        },
-        {
-          "type": "epävarmuus",
-          "text": "Mediajulkaisun mukaan ESA aikoo suunnitella uudelleen uudelleenkäytettävän Space Rider -aluksen talteenottojärjestelmän. Syynä ovat järjestelmässä havaitut puutteet, jotka vaikuttivat täysikokoisen mallin tuhoutumiseen johtaneeseen pudotuskokeeseen lokakuussa.",
-          "sources": [
-            "c7123b75c26a0fabf31e"
+            "f732b2fbf48932d482f3"
           ]
         },
         {
           "type": "havainto",
-          "text": "SpaceX valmistelee Yhdysvaltain tiedusteluvirasto NRO:n luokitellun NROL-53-hyötykuorman laukaisua Falcon 9 -raketilla Vandenbergistä harvoin käytetylle retrogradiselle kiertoradalle.",
+          "text": "Amazon on tehnyt sopimuksen vähintään 70 laukaisusta Relativity Spacen Terran R -raketilla, joista 28 lentoa on tilattu valmiiksi Amazon Leo -satelliiteille alkaen vuodesta 2028. Lisäksi Relativity Space suunnittelee toista laukaisualustaa Cape Canaveraliin saatuaan kulkuluvan Yhdysvaltain avaruusvoimilta.",
           "sources": [
-            "71592f425515ccba50bd",
-            "645844856e0712d50ddb"
+            "c441c972eea26aae0575",
+            "3dbc093325092095e0fe"
+          ]
+        },
+        {
+          "type": "epävarmuus",
+          "text": "Aineistossa mainitaan lyhyesti ESAn BepiColombo-luotaimen saapuminen Merkuriukseen sekä SpaceX:n USSF-321-lento, mutta annettujen otsikoiden perusteella tarkempia tietoja tehtävien vaiheista tai tuloksista ei voida päätellä.",
+          "sources": [
+            "8e944c5143b34bd9a0de",
+            "ba60a4f2822991027bc7"
           ]
         }
       ],
       "ukraine": [
         {
           "type": "havainto",
-          "text": "Reutersin mukaan presidentti Vladimir Putin pitää kiinni vaatimuksistaan Ukrainan sodan suhteen venäläisten kysyessä sodan päättymisestä. Meduza puolestaan uutisoi Putinin todenneen puheessaan, että arviolta noin 70 000 asepalvelukseen soveltumattomaksi luokiteltua henkilöä palvelee Venäjän asevoimissa.",
+          "text": "Reutersin mukaan Venäjän joukot ovat iskeneet Kiovaan ja muihin Ukrainan kaupunkeihin vaurioittaen infrastruktuuria. Samaan aikaan uutisoitiin presidentti Vladimir Putinin hyväksyneen ajatuksen juhlapyhien tulitauosta.",
           "sources": [
-            "a0296cdef597ffb32f75",
-            "395117536a0cc8abf09f"
+            "bfbcb23c3d6ce2c5afb6",
+            "84f48fe80a973de97c59"
           ]
         },
         {
           "type": "propaganda",
-          "text": "Venäjän valtiollinen media TASS väittää Putinin suoran linjan kyselytunnin keränneen yli 2,5 miljoonaa kysymystä ja esittää asiantuntijan suulla Venäjän asettaneen selkeät ehdot dialogille Euroopan kanssa. Näitä valtiollisen median esittämiä lukuja ja tulkintoja ei voida aineiston perusteella riippumattomasti vahvistaa.",
+          "text": "Venäjän valtiollinen media TASS väittää Venäjän puolustusministeriön tietojen pohjalta iskeneen Kiovassa Yuzhny-siltaan ja sähköasemiin, sekä väittää ukrainalaisen kenraalin ja kahden upseerin kuolleen auto-onnettomuudessa tai räjähdyksessä Kiovassa. Näille väitteille ei ole aineistossa riippumatonta vahvistusta.",
           "sources": [
-            "af383fd52a43fde31e01",
-            "c68039e4f1f36affca2e"
+            "9c60cf72d8f447d9b1bf",
+            "e817f23c6c39dbbc9be9"
           ]
         },
         {
-          "type": "epävarmuus",
-          "text": "The Kyiv Independentin mukaan Putin jätti Krimin sillan korjausaikataulun avoimeksi toteamalla, että toimenpiteitä katsotaan turistikauteen mennessä. Korjaustöiden todellista edistymistä tai rintamatilanteen laajempaa kehitystä ei aineistosta voida päätellä.",
+          "type": "merkitys",
+          "text": "EU-maiden suurlähettiläät ovat sopineet 22. pakotepaketista Venäjää vastaan, mikä tuo rajoituksia energia- ja kryptovaluutta-alustoille sekä maahantulokiellon venäläiselle sotilashenkilöstölle. Venäjän sisäpolitiikassa lakialoitteella esitetään hätätilaministeriön palontorjuntayksiköiden varusmiesten käyttöä alueellisen puolustuksen tehtäviin.",
           "sources": [
-            "2f49f305705c64f5d88c"
+            "5f16573ed0d69218d02f",
+            "56e424850caf2e96b253"
           ]
         }
       ],
       "ai": [
         {
           "type": "havainto",
-          "text": "Black Forest Labs laajentaa toimintaansa ostamalla Mimic Roboticsin uutta robotiikkayksikköään varten. Samaan aikaan robotiikan alalla raportoidaan immateriaalioikeuskiistoista Teradyne Roboticsin haastettua kiinalaisen Dobotin oikeuteen patenttirikkomuksista.",
+          "text": "OpenAI on esitellyt uuden GPT-6.3 Astra -lippulaivamallinsa vaativiin työtehtäviin. Samalla Anthropic on päivittänyt tekoälyn linjaukseen ja tutkimus- ja kehitystoimintaan liittyviä riskiarvioitaan.",
           "sources": [
-            "b9bf3415616f743b908f",
-            "db0c928242b5593968ca"
-          ]
-        },
-        {
-          "type": "havainto",
-          "text": "TechCrunchin mukaan Nvidian toimitusjohtaja Jensen Huang on esitellyt Yhdysvaltain kongressille suunnitelman, jolla pyritään estämään yhtiön tekoälysirujen luvaton päätyminen rajoitusten kohteena oleviin kohteisiin.",
-          "sources": [
-            "f556b4ec62ae5c113753"
+            "c530ccf1893932c2fbed",
+            "1baaef4e4c7108a31681"
           ]
         },
         {
           "type": "merkitys",
-          "text": "Googlen insinööri Jeff Klingner on irtisanoutunut yhtiöstä arvostellen tekoälyaseiden kehitykseen liittyviä linjauksia ja kehitystahdin holtittomuutta. Samaan aikaan Google jatkaa kuluttajatyökalujen automaatiota tuomalla Geminin tallennetut tekoälytaidot osaksi Chrome-selainta.",
+          "text": "Tekoälykeskusten infrastruktuuriin ja jäähdytykseen kiinnitetään runsaasti resursseja, joista esimerkkinä on lämpöpumppuyhtiön keräämä 320 miljoonan dollarin rahoitus sekä SpaceX:n datakeskuksen meluongelmien hallinta. Toisaalta Yhdysvaltain viranomaisten kaavailema tekoälyalan lähentäminen valtiolliseen valvontaan voi kohdata haasteita tutkijoiden turvallisuusselvityksissä.",
           "sources": [
-            "017c58d8b6d8bb81c52d",
-            "11ef95ff670bb277983f"
+            "b827c50a7456b365e039",
+            "a2eb26cd40fb67a78120",
+            "3ba506ed22e3b9baecbc"
+          ]
+        },
+        {
+          "type": "havainto",
+          "text": "Fyysisen tekoälyn ja robotiikan kehityksessä raportoidaan haasteista datainfrastruktuurin skaalautuvuudessa sekä korkeaa tarkkuutta vaativissa sovelluksissa, kuten harmaakaihileikkauksissa.",
+          "sources": [
+            "28cf8c927cf2fb6ca338",
+            "5e1885feeb9bdfc94d73"
           ]
         }
       ]
     },
     "sources": {
-      "037ce7d83e5fc0d6e113": {
-        "id": "037ce7d83e5fc0d6e113",
+      "f732b2fbf48932d482f3": {
+        "id": "f732b2fbf48932d482f3",
         "category": "space",
         "period": "current",
-        "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-        "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its o",
+        "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+        "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competin",
         "source": "European Spaceflight",
         "kind": "media",
-        "published": "2026-12-10T15:25:45+00:00",
-        "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/"
+        "published": "2026-12-11T06:00:47+00:00",
+        "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/"
       },
-      "71592f425515ccba50bd": {
-        "id": "71592f425515ccba50bd",
+      "c441c972eea26aae0575": {
+        "id": "c441c972eea26aae0575",
         "category": "space",
         "period": "current",
-        "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
-        "summary": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+        "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+        "summary": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
         "source": "Spaceflight Now",
         "kind": "media",
-        "published": "2026-12-10T02:03:43+00:00",
-        "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+        "published": "2026-12-11T02:11:23+00:00",
+        "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
       },
-      "c7123b75c26a0fabf31e": {
-        "id": "c7123b75c26a0fabf31e",
+      "8e944c5143b34bd9a0de": {
+        "id": "8e944c5143b34bd9a0de",
         "category": "space",
         "period": "current",
-        "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
-        "summary": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December,",
-        "source": "European Spaceflight",
+        "title": "Latest updates: BepiColombo's arrival at Mercury - ESA",
+        "summary": "Latest updates: BepiColombo's arrival at Mercury ESA",
+        "source": "ESA",
+        "kind": "official",
+        "published": "2026-12-11T03:07:25+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzl6eHdXdFk5Q3BtOUhqLS02azhwaTNLN3hXRHZzQXIwV2djZFdGYTdzV2hNNXR6WmtPLWo3MlV3aGMtQ3dJYlhvd09MQzhwbmV0cDBRV0c1V3V5WldhZmxHYlFFLXpQTk1aZUNaTlc1TmpHT1ZzLUJzV3p3X2w0NkdmTDBacE01d3c3cFhYaFdxWEU0UGo1YkRQTzJUTlpCdkFaR2ljQkhTa1Q2RFBiODBtTmdyQVRpM1E?oc=5"
+      },
+      "3dbc093325092095e0fe": {
+        "id": "3dbc093325092095e0fe",
+        "category": "space",
+        "period": "current",
+        "title": "Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal",
+        "summary": "Relativity Space has secured a Right of Entry (ROE) from the US Space Force to… The post Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal appeared first on NASASpaceFlight.com .",
+        "source": "NASASpaceflight",
         "kind": "media",
-        "published": "2026-12-10T06:00:28+00:00",
-        "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/"
+        "published": "2026-12-11T01:46:57+00:00",
+        "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"
       },
-      "645844856e0712d50ddb": {
-        "id": "645844856e0712d50ddb",
+      "ba60a4f2822991027bc7": {
+        "id": "ba60a4f2822991027bc7",
         "category": "space",
         "period": "current",
-        "title": "NROL-53 Mission - SpaceX",
-        "summary": "NROL-53 Mission SpaceX",
+        "title": "USSF-321 Mission - SpaceX",
+        "summary": "USSF-321 Mission SpaceX",
         "source": "SpaceX – uutishaku",
         "kind": "official",
-        "published": "2026-12-10T22:47:38+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nekxIRG82ZXJFYVExUmxyQjZVQXJiSnM0R19pbTR5ekZySmc3YlJvd0RWYmNYNnZ5LXRaZlBZdzhjY3ZpcVVsYmd2bGFPMTg?oc=5"
+        "published": "2026-12-11T23:18:41+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5"
       },
-      "a0296cdef597ffb32f75": {
-        "id": "a0296cdef597ffb32f75",
+      "bfbcb23c3d6ce2c5afb6": {
+        "id": "bfbcb23c3d6ce2c5afb6",
         "category": "ukraine",
         "period": "current",
-        "title": "Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters",
-        "summary": "Putin sticks to Ukraine war demands as Russians ask when it will end Reuters",
+        "title": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit - Reuters",
+        "summary": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit Reuters",
         "source": "Reuters – uutishaku",
         "kind": "media",
-        "published": "2026-12-10T22:36:29+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5"
+        "published": "2026-12-11T09:22:16+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORl9IdWhfSlpUdndLdmRmZU43eUtid3hvSjhLdjNSZ0MyN3k3VFhzTDZFU29NVjZfMGdmRGpfNkR2VVp5ZjNDRDB1bnZObk9HdFpfc0hpajlfbkdDV09DakpqYm02dktNRHdNUUpvR0lBS184WG9yN2pscEVzQzNrS0hrbkxCS3JaaDVSaFA2bkotU0M0ZEVoODdmdV9pVDQ1LXRLUlBDdFIzM0dsbG43MWVUaUVfT2lo?oc=5"
       },
-      "af383fd52a43fde31e01": {
-        "id": "af383fd52a43fde31e01",
+      "e817f23c6c39dbbc9be9": {
+        "id": "e817f23c6c39dbbc9be9",
         "category": "ukraine",
         "period": "current",
-        "title": "Almost four hours, 88 questions, broadcasts in US, EU, Ukraine: Putin’s Q&A",
-        "summary": "This year more than 2.5 million questions were received for the Q&A",
+        "title": "Ukrainian general killed in car blast in Kiev — agency",
+        "summary": "The explosion also killed Lieutenant Colonel Bogdan Kalinyuk and Major Viktor Romanyuk",
         "source": "TASS",
         "kind": "state",
-        "published": "2026-12-10T20:04:00+00:00",
-        "url": "https://tass.com/politics/2233257"
+        "published": "2026-12-11T13:22:46+00:00",
+        "url": "https://tass.com/world/2233691"
       },
-      "2f49f305705c64f5d88c": {
-        "id": "2f49f305705c64f5d88c",
+      "9c60cf72d8f447d9b1bf": {
+        "id": "9c60cf72d8f447d9b1bf",
         "category": "ukraine",
         "period": "current",
-        "title": "Ukraine war latest: 'We'll see what can be done by tourist season' — Putin leaves timing of Crimean Bridge repairs unclear - The Kyiv Independent",
-        "summary": "Ukraine war latest: 'We'll see what can be done by tourist season' — Putin leaves timing of Crimean Bridge repairs unclear The Kyiv Independent",
-        "source": "Kyiv Independent – uutishaku",
+        "title": "Massive Russian strike hits Kiev bridge, power substations in Ukraine",
+        "summary": "The strike hit the Yuzhny bridge in Kiev, which ensures military cargo supplies by road and rail, according to the Russian Defense Ministry",
+        "source": "TASS",
+        "kind": "state",
+        "published": "2026-12-11T06:45:26+00:00",
+        "url": "https://tass.com/defense/2233419"
+      },
+      "84f48fe80a973de97c59": {
+        "id": "84f48fe80a973de97c59",
+        "category": "ukraine",
+        "period": "current",
+        "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine - Reuters",
+        "summary": "Russia's Putin agrees to a holiday ceasefire in Ukraine Reuters",
+        "source": "Reuters – uutishaku",
         "kind": "media",
-        "published": "2026-12-10T19:24:40+00:00",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSlRzZGVLeFNSQkhUVWZIYjQ1NmZlc1dhcGZKT0Fkb182Rnlqb0xYUzEtd09laEgzdk03TFFVM0RZRFZ4Tk0ycVZ1VV9oN1l2SDREaVJ5dG9COE80dXhTNjJuU3U5alRHb0VLNDhaREpvM001d2xKc2JfM2ZoeHAwR2JNME5UaDFrMkFQbE5ERjd3Q1hzOVJ6c2hWam9TVjZuSmdqM0drNUZzZlBZMmMwRE9FQ2lrUVRXZl9qT0ZYNzRpS0x4SlpLSnJPaGlSNmtadVJRVDY2UGpaMGw4Z1E?oc=5"
+        "published": "2026-12-11T22:30:06+00:00",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5"
       },
-      "395117536a0cc8abf09f": {
-        "id": "395117536a0cc8abf09f",
+      "56e424850caf2e96b253": {
+        "id": "56e424850caf2e96b253",
         "category": "ukraine",
         "period": "current",
-        "title": "Putin says about 70,000 people officially ‘unfit for military service’ are serving in Russia’s army. Is that legal?",
-        "summary": "About 70,000 people classified as Category D — unfit for military service — are serving in Russia’s armed forces. Russian President Vladimir Putin gave that estimate during his December 10 call-in show, “Direct Line.”",
+        "title": "Putin opened Russia’s military firefighting units to conscripts on November 30. Now senators in the upper house want those units used for territorial defense.",
+        "summary": "A group of senators has introduced a bill in the State Duma that would allow military units of the Emergencies Ministry’s State Fire Service to be assigned “certain defense tasks.”",
         "source": "Meduza (EN)",
         "kind": "media",
-        "published": "2026-12-10T19:01:38+00:00",
-        "url": "https://meduza.io/en/cards/putin-says-about-70-000-people-officially-unfit-for-military-service-are-serving-in-russia-s-army-is-that-legal"
+        "published": "2026-12-11T20:59:17+00:00",
+        "url": "https://meduza.io/en/news/2026/12/11/president-putin-opened-russia-s-military-firefighting-units-to-conscripts-on-november-30-now-senators-in-the-upper-house-want-those-units-used-for-territorial-defense-kommersant-reports"
       },
-      "c68039e4f1f36affca2e": {
-        "id": "c68039e4f1f36affca2e",
+      "5f16573ed0d69218d02f": {
+        "id": "5f16573ed0d69218d02f",
         "category": "ukraine",
         "period": "current",
-        "title": "Putin outlines clear conditions for dialogue with Europe — expert",
-        "summary": "Vladislav Belov said that the current focus was on launching basic consultations and gradually preparing for a negotiation process",
-        "source": "TASS",
-        "kind": "state",
-        "published": "2026-12-10T17:42:26+00:00",
-        "url": "https://tass.com/politics/2233223"
+        "title": "Denmark wanted tougher limits on visas for Russian tourists, Euronews reports, but the EU’s new sanctions package bans only Russian soldiers for now",
+        "summary": "Ambassadors from European Union countries have agreed on the 22nd package of sanctions against Russia. It includes restrictions on energy and cryptocurrency platforms, curbs on Russian athletes, and a ban on Russian military personnel entering Europe.",
+        "source": "Meduza (EN)",
+        "kind": "media",
+        "published": "2026-12-11T19:54:53+00:00",
+        "url": "https://meduza.io/en/news/2026/12/11/denmark-wanted-tougher-limits-on-visas-for-russian-tourists-euronews-reports-but-the-eu-s-new-sanctions-package-bans-only-russian-soldiers-for-now"
       },
-      "b9bf3415616f743b908f": {
-        "id": "b9bf3415616f743b908f",
+      "1baaef4e4c7108a31681": {
+        "id": "1baaef4e4c7108a31681",
         "category": "ai",
         "period": "current",
-        "title": "Black Forest Labs acquires mimic robotics",
-        "summary": "mimic robotics will be joining Black Forest Labs and operate as Black Forest Labs Robotics, the company's dedicated robotics division. The post Black Forest Labs acquires mimic robotics appeared first on The Robot Report .",
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+        "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic",
+        "source": "Anthropic – uutishaku",
+        "kind": "official",
+        "published": "2026-12-11T07:22:11+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5"
+      },
+      "28cf8c927cf2fb6ca338": {
+        "id": "28cf8c927cf2fb6ca338",
+        "category": "ai",
+        "period": "current",
+        "title": "The hidden data problem holding back physical AI",
+        "summary": "Robotics is drowning in data. Now, the infrastructure powering physical AI must evolve before the industry can scale. The post The hidden data problem holding back physical AI appeared first on The Robot Report .",
         "source": "The Robot Report",
         "kind": "media",
-        "published": "2026-12-10T21:46:09+00:00",
-        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
+        "published": "2026-12-11T22:37:08+00:00",
+        "url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/"
       },
-      "f556b4ec62ae5c113753": {
-        "id": "f556b4ec62ae5c113753",
+      "a2eb26cd40fb67a78120": {
+        "id": "a2eb26cd40fb67a78120",
         "category": "ai",
         "period": "current",
-        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-        "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
         "source": "TechCrunch – AI",
         "kind": "media",
-        "published": "2026-12-10T21:20:03+00:00",
-        "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        "published": "2026-12-11T20:57:05+00:00",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
       },
-      "017c58d8b6d8bb81c52d": {
-        "id": "017c58d8b6d8bb81c52d",
+      "c530ccf1893932c2fbed": {
+        "id": "c530ccf1893932c2fbed",
         "category": "ai",
         "period": "current",
-        "title": "Google engineer resigns over ‘reckless pace of AI development’",
-        "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-        "source": "TechCrunch – AI",
-        "kind": "media",
-        "published": "2026-12-10T21:14:59+00:00",
-        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        "title": "Introducing GPT‑6.3 Astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "source": "OpenAI",
+        "kind": "official",
+        "published": "2026-12-11T19:00:00+00:00",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra"
       },
-      "11ef95ff670bb277983f": {
-        "id": "11ef95ff670bb277983f",
+      "5e1885feeb9bdfc94d73": {
+        "id": "5e1885feeb9bdfc94d73",
         "category": "ai",
         "period": "current",
-        "title": "Gemini in Chrome can now automatically apply saved AI skills",
-        "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-        "source": "TechCrunch – AI",
-        "kind": "media",
-        "published": "2026-12-10T18:49:39+00:00",
-        "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-      },
-      "db0c928242b5593968ca": {
-        "id": "db0c928242b5593968ca",
-        "category": "ai",
-        "period": "current",
-        "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-        "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu. The post Teradyne Robotics sues China’s Dobot over cobot patents appeared first on The Robot Report .",
+        "title": "Why cataract surgery is an eye-opening challenge for robots",
+        "summary": "Operating on the eye requires a higher degree of precision than other surgeries, making it a difficult area to introduce technology. The post Why cataract surgery is an eye-opening challenge for robots appeared first on The Robot Report .",
         "source": "The Robot Report",
         "kind": "media",
-        "published": "2026-12-10T16:27:27+00:00",
-        "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"
+        "published": "2026-12-11T18:52:13+00:00",
+        "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots/"
+      },
+      "b827c50a7456b365e039": {
+        "id": "b827c50a7456b365e039",
+        "category": "ai",
+        "period": "current",
+        "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+        "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+        "source": "TechCrunch – AI",
+        "kind": "media",
+        "published": "2026-12-11T16:10:27+00:00",
+        "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+      },
+      "3ba506ed22e3b9baecbc": {
+        "id": "3ba506ed22e3b9baecbc",
+        "category": "ai",
+        "period": "current",
+        "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+        "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+        "source": "TechCrunch – AI",
+        "kind": "media",
+        "published": "2026-12-11T16:05:06+00:00",
+        "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
       }
     },
     "coverage": {
       "space": {
         "current": 8,
-        "previous": 4
+        "previous": 3
       },
       "ukraine": {
         "current": 8,
-        "previous": 0
+        "previous": 4
       },
       "ai": {
         "current": 8,
@@ -8200,18 +8247,20 @@
       }
     },
     "source_errors": [
+      "NASASpaceflight",
+      "European Spaceflight",
+      "Kyiv Independent",
       "Reuters – uutishaku",
-      "Suomen viranomaiset – uutishaku",
       "EU – uutishaku",
-      "Mistral AI – uutishaku",
-      "NVIDIA – uutishaku",
-      "Meta AI – uutishaku",
-      "SpaceX – uutishaku"
+      "Microsoft AI – uutishaku",
+      "Blue Origin – uutishaku",
+      "Arianespace – uutishaku",
+      "Euroopan avaruusteollisuus – uutishaku"
     ]
   },
   "digest_attempt": {
     "day": "2026-12-12",
-    "calls": 0,
-    "status": "daily_limit"
+    "calls": 1,
+    "status": "ok"
   }
 }
