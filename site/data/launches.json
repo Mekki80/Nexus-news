@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T17:30:48.609158+00:00",
-  "last_attempt": "2026-12-12T17:30:48.609158+00:00",
+  "updated": "2026-12-12T18:01:03.472417+00:00",
+  "last_attempt": "2026-12-12T18:01:03.472417+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -635,25 +635,6 @@
       "mission": "Classified US Space Force carrying two payloads directly to geostationary orbit.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/4c78e865-8f03-4f47-a081-b507da270d19/?format=json"
-    },
-    {
-      "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-      "name": "Themis Demonstrator | T1H-1",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Quarter 4",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-10-06T14:33:41Z",
-      "provider": "European Space Agency",
-      "rocket": "Themis Demonstrator",
-      "pad": "Launch Complex 3B",
-      "location": "Esrange Space Center",
-      "europe": true,
-      "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json"
     },
     {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -1981,6 +1962,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
     },
     {
+      "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
+      "name": "Falcon Heavy | NROL-86",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Fiscal Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2025-10-04T17:45:36Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon Heavy",
+      "pad": "Launch Complex 39A",
+      "location": "Kennedy Space Center, FL, USA",
+      "europe": false,
+      "mission": "Classified payload for the US National Reconnaissance Office",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2038,6 +2038,32 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/?format=json"
     },
     {
+      "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
+      "name": "Themis Demonstrator | T1H-1",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2026-12-12T17:59:51Z",
+      "provider": "European Space Agency",
+      "rocket": "Themis Demonstrator",
+      "pad": "Launch Complex 3B",
+      "location": "Esrange Space Center",
+      "europe": true,
+      "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Quarter 4",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-12T18:01:03.472417+00:00"
+      }
+    },
+    {
       "id": "1b11f81e-cdbf-49aa-a7ce-aa79f609046c",
       "name": "Orbex Prime | Maiden Flight",
       "net": "2029-12-31T00:00:00Z",
@@ -2087,13 +2113,13 @@
     {
       "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
       "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-      "net": "2026-12-11T13:30:00Z",
-      "precision": "Hour",
+      "net": "2026-12-11T10:50:00Z",
+      "precision": "Minute",
       "status": 3,
       "status_name": "Launch Successful",
       "window_start": "2026-12-11T06:00:00Z",
       "window_end": "2026-12-11T21:00:00Z",
-      "updated": "2026-12-11T23:55:06Z",
+      "updated": "2026-12-12T17:55:02Z",
       "provider": "Russian Space Forces",
       "rocket": "Angara 1.2",
       "pad": "35/1",
@@ -2103,11 +2129,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a2987e9d-6996-4d39-a386-4de61b3f122d/?format=json",
       "change": {
-        "previous_net": "2026-12-11T06:00:00Z",
-        "previous_precision": "Day",
+        "previous_net": "2026-12-11T13:30:00Z",
+        "previous_precision": "Hour",
         "previous_window_start": "2026-12-11T06:00:00Z",
         "previous_window_end": "2026-12-11T21:00:00Z",
-        "detected": "2026-12-11T16:01:02.132128+00:00"
+        "detected": "2026-12-12T18:01:03.472417+00:00"
       }
     },
     {
@@ -3045,25 +3071,6 @@
         "mission": "Classified US Space Force carrying two payloads directly to geostationary orbit.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/4c78e865-8f03-4f47-a081-b507da270d19/?format=json"
-      },
-      {
-        "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-        "name": "Themis Demonstrator | T1H-1",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Quarter 4",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-10-06T14:33:41Z",
-        "provider": "European Space Agency",
-        "rocket": "Themis Demonstrator",
-        "pad": "Launch Complex 3B",
-        "location": "Esrange Space Center",
-        "europe": true,
-        "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json"
       },
       {
         "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -4375,6 +4382,25 @@
         "mission": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
+      },
+      {
+        "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
+        "name": "Falcon Heavy | NROL-86",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Fiscal Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2025-10-04T17:45:36Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon Heavy",
+        "pad": "Launch Complex 39A",
+        "location": "Kennedy Space Center, FL, USA",
+        "europe": false,
+        "mission": "Classified payload for the US National Reconnaissance Office",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
       }
     ],
     "history": [
@@ -4400,13 +4426,13 @@
       {
         "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
         "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-        "net": "2026-12-11T13:30:00Z",
-        "precision": "Hour",
+        "net": "2026-12-11T10:50:00Z",
+        "precision": "Minute",
         "status": 3,
         "status_name": "Launch Successful",
         "window_start": "2026-12-11T06:00:00Z",
         "window_end": "2026-12-11T21:00:00Z",
-        "updated": "2026-12-11T23:55:06Z",
+        "updated": "2026-12-12T17:55:02Z",
         "provider": "Russian Space Forces",
         "rocket": "Angara 1.2",
         "pad": "35/1",
@@ -4861,13 +4887,13 @@
       {
         "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
         "name": "Themis Demonstrator | T1H-1",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Quarter 4",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
         "status": 2,
         "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-10-06T14:33:41Z",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2026-12-12T17:59:51Z",
         "provider": "European Space Agency",
         "rocket": "Themis Demonstrator",
         "pad": "Launch Complex 3B",
