@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-12T01:30:34.228654+00:00",
-  "last_attempt": "2026-12-12T01:30:34.228654+00:00",
-  "trigger": "schedule",
+  "updated": "2026-12-12T02:01:08.662798+00:00",
+  "last_attempt": "2026-12-12T02:01:08.662798+00:00",
+  "trigger": "workflow_dispatch",
   "items": [
     {
       "image": null,
@@ -4959,22 +4959,6 @@
     },
     {
       "image": null,
-      "id": "a0296cdef597ffb32f75",
-      "title": "Putin sticks to Ukraine war demands as Russians ask when it will end - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
-      "summary": "Putin sticks to Ukraine war demands as Russians ask when it will end Reuters",
-      "published": "2026-12-11T07:10:09+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "8e5cecdd1c2839956613",
       "title": "Russia fossil fuel exports hit new wartime low despite EU surge in LNG demand - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0M1dmEwVXp4ZVNsSkNuR0F1Z0VZWE10QjN4WUp6YTFfUHcwZ1YxTjBNOFJoYW9PeG96OXFVZWRmbUhtUmZBTURoZXNaVWhiRHlTWlhCN1EtZV9fT1M5M3c1dmVZNXZ1eDc1aXZMLTZpbzRQOGtKb0tvMks0dG83MW9qQUZuWFV1WjJ4eXZWaFpFbExXbF9Wc0lCdmdiT2p0N00tdUwxTlJ3dw?oc=5",
@@ -6582,6 +6566,22 @@
       "related": []
     },
     {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/891f/live/048f99c0-f4d4-11f1-8195-9b194497d3ab.jpg",
+      "id": "011f9f77790a80bd2a99",
+      "title": "What Russians wanted to know from Putin at his press conference",
+      "url": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Russian president answered questions from the public at his annual televised press conference.",
+      "published": "2026-12-10T20:06:57+00:00",
+      "source": "BBC – Europe",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
       "image": null,
       "id": "413991a54afca56ae059",
       "title": "The Open Data Behind Nemotron Models",
@@ -7516,8 +7516,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7527,8 +7527,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7538,8 +7538,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7549,8 +7549,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7560,8 +7560,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7571,8 +7571,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7582,8 +7582,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7593,8 +7593,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7604,8 +7604,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7615,8 +7615,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7626,8 +7626,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7637,8 +7637,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7648,8 +7648,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7659,19 +7659,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:01:25.494223+00:00",
-      "failures": 1
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7680,8 +7681,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7691,8 +7692,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7702,8 +7703,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7713,8 +7714,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7724,8 +7725,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7735,8 +7736,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7746,8 +7747,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7757,8 +7758,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7768,8 +7769,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7779,8 +7780,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7790,8 +7791,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7801,8 +7802,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7812,8 +7813,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7823,8 +7824,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7834,8 +7835,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7845,8 +7846,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7856,8 +7857,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7867,8 +7868,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7878,8 +7879,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7889,8 +7890,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7900,8 +7901,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7911,8 +7912,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7922,8 +7923,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     },
     {
@@ -7933,14 +7934,12 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-12T01:30:34.228654+00:00",
-      "last_success": "2026-12-12T01:30:34.228654+00:00",
+      "checked": "2026-12-12T02:01:08.662798+00:00",
+      "last_success": "2026-12-12T02:01:08.662798+00:00",
       "failures": 0
     }
   ],
-  "errors": [
-    "Google DeepMind"
-  ],
+  "errors": [],
   "ai_usage": {
     "day": "2026-12-12",
     "calls": 1,
