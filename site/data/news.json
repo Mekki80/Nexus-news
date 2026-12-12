@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-12T02:01:08.662798+00:00",
-  "last_attempt": "2026-12-12T02:01:08.662798+00:00",
+  "updated": "2026-12-12T02:30:50.428847+00:00",
+  "last_attempt": "2026-12-12T02:30:50.428847+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "ba60a4f2822991027bc7",
+      "title": "USSF-321 Mission - SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5",
+      "summary": "USSF-321 Mission SpaceX",
+      "published": "2026-12-12T02:17:41+00:00",
+      "source": "SpaceX – uutishaku",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
     {
       "image": null,
       "id": "c38b999d60d95119accc",
@@ -117,6 +133,22 @@
     },
     {
       "image": null,
+      "id": "0b7fd7b1217368fc3440",
+      "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
+      "summary": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes Reuters",
+      "published": "2026-12-11T23:29:40+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "971a922db08dea36131c",
       "title": "Zelensky says Ukraine ready for equal prisoner exchange with Russia",
       "url": "https://tass.com/world/2233979",
@@ -129,22 +161,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "ba60a4f2822991027bc7",
-      "title": "USSF-321 Mission - SpaceX",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jTldWTmUtOUI0VF9ONzJmWnhrVlpraExBb2FMRmVmWHE0cjN1bkMwOFNsNko0UGR0c1dZeEI1MnJDVkszWENOWTJDWFNKVDdp?oc=5",
-      "summary": "USSF-321 Mission SpaceX",
-      "published": "2026-12-11T23:18:41+00:00",
-      "source": "SpaceX – uutishaku",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -381,22 +397,6 @@
       "source": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
       "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "0b7fd7b1217368fc3440",
-      "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5",
-      "summary": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes Reuters",
-      "published": "2026-12-11T21:31:05+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -7516,8 +7516,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7527,8 +7527,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7538,8 +7538,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7549,8 +7549,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7560,8 +7560,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7571,8 +7571,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7582,8 +7582,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7593,8 +7593,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7604,8 +7604,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7615,8 +7615,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7626,8 +7626,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7637,8 +7637,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7648,8 +7648,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7659,8 +7659,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7670,8 +7670,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7681,8 +7681,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7692,8 +7692,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7703,8 +7703,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7714,8 +7714,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7725,8 +7725,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7736,8 +7736,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7747,8 +7747,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7758,8 +7758,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7769,8 +7769,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7780,8 +7780,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7791,8 +7791,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7802,8 +7802,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7813,8 +7813,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7824,8 +7824,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7835,8 +7835,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7846,8 +7846,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7857,8 +7857,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7868,8 +7868,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7879,8 +7879,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7890,8 +7890,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7901,8 +7901,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7912,8 +7912,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7923,8 +7923,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     },
     {
@@ -7934,8 +7934,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-12T02:01:08.662798+00:00",
-      "last_success": "2026-12-12T02:01:08.662798+00:00",
+      "checked": "2026-12-12T02:30:50.428847+00:00",
+      "last_success": "2026-12-12T02:30:50.428847+00:00",
       "failures": 0
     }
   ],
