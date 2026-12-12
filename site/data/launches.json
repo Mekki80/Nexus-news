@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12T02:30:46.802422+00:00",
-  "last_attempt": "2026-12-12T03:30:49.560943+00:00",
+  "updated": "2026-12-12T04:00:51.916062+00:00",
+  "last_attempt": "2026-12-12T04:00:51.916062+00:00",
   "errors": [
-    "world: TimeoutError"
+    "history: TimeoutError"
   ],
   "upcoming": [
     {
@@ -1926,6 +1926,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
     },
     {
+      "id": "870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7",
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer D",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Quarter 2",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2026-01-11T10:40:29Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Unknown Pad",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2421,25 +2440,6 @@
   ],
   "snapshots": {
     "world": [
-      {
-        "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-        "name": "Long March 4B | Gaofen 7-02",
-        "net": "2026-12-11T03:11:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-11T03:03:00Z",
-        "window_end": "2026-12-11T03:31:00Z",
-        "updated": "2026-12-11T23:54:15Z",
-        "provider": "China Aerospace Science and Technology Corporation",
-        "rocket": "Long March 4B",
-        "pad": "Launch Complex 9",
-        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-        "europe": false,
-        "mission": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/?format=json"
-      },
       {
         "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
         "name": "Angara 1.2 | Kosmos (Unknown Payload)",
@@ -4320,6 +4320,25 @@
         "mission": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
+      },
+      {
+        "id": "870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7",
+        "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer D",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Quarter 2",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2026-01-11T10:40:29Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Unknown Pad",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/?format=json"
       }
     ],
     "history": [
