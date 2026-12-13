@@ -1,8 +1,42 @@
 {
-  "updated": "2026-12-13T09:30:53.226152+00:00",
-  "last_attempt": "2026-12-13T09:30:53.226152+00:00",
+  "updated": "2026-12-13T10:01:39.410977+00:00",
+  "last_attempt": "2026-12-13T10:01:39.410977+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "ee8da544b03e9eb28809",
+      "title": "Jääkiekon EHT-kiertue jatkuu tuttujen maiden kesken - Yle",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE40RG5yQnp3dHZGemdXZXpZZmsxVDFiOWloSWFfUXJ1YUk1cUJvbkMwS1hEZVJ5VFdhLUdBR25JME15QQ?oc=5",
+      "summary": "Jääkiekon EHT-kiertue jatkuu tuttujen maiden kesken Yle",
+      "published": "2026-12-13T09:45:55+00:00",
+      "source": "Yle – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": "fi",
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "8092faa06fe9c883e7f5",
+      "title": "Putin to join G20 summit remotely — Kremlin",
+      "url": "https://tass.com/politics/2234211",
+      "summary": "Kremlin Spokesman Dmitry Peskov added that US President Donald Trump offered to do so during a phone call between the two leaders on Friday",
+      "published": "2026-12-13T09:43:37+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 75,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Kreml väittää: Putin osallistuu G20-huippukokoukseen etänä",
+      "fi_summary": "Kremlin väitteen mukaan Donald Trump ehdotti Vladimir Putinille puhelussa etäosallistumista G20-kokoukseen."
+    },
     {
       "image": null,
       "id": "5c65ca97b77438dc289a",
@@ -17,7 +51,9 @@
       "score": 70,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäläisväite: Trump odottaa Putinin osallistuvan G20-kokoukseen etänä",
+      "fi_summary": "Venäjän valtiollisen median mukaan Trump odottaa Putinin osallistuvan G20-kokoukseen etänä ja myös ulkoministeri Lavrovin olevan paikalla."
     },
     {
       "image": null,
@@ -30,10 +66,12 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäläismedia väittää: Eurooppa yrittää turhaan saada Zelenskyiä G20-kokoukseen",
+      "fi_summary": "Venäjän valtiollisen median mukaan EU-edustajien odotetaan nostavan Zelenskyin poissaolo ja Ukrainan konflikti esille G20-kokouksessa."
     },
     {
       "image": null,
@@ -64,10 +102,12 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 75,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäläisväite: Ukrainan iskuissa haavoittui 16 ihmistä Belgorodin alueella",
+      "fi_summary": "Venäjän valtiollisen median mukaan Ukrainan iskut Valuikissa haavoittivat 16 ihmistä, mukaan lukien viittä lasta. Aiemmin puhuttiin 12:sta."
     },
     {
       "image": null,
@@ -80,10 +120,12 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 75,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäläisväite: Aseita ja tarvikkeita kuljettaneisiin rahtialuksiin iskettiin",
+      "fi_summary": "Venäjän valtiollinen media väittää joukkojensa iskeneen kolmeen ukrainalaisia joukkoja huoltaneeseen rahtilaivaan Odessan alueella."
     },
     {
       "image": null,
@@ -96,10 +138,12 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 70,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäläisväite: Venäjä iski öljytuotteita ja kemikaaleja valmistavaan tehtaaseen",
+      "fi_summary": "Venäjän valtiollisen median väitteen mukaan iskut osuivat Zotik OJSC:n teollisuuslaitokseen Ravnopolyessä."
     },
     {
       "image": null,
@@ -768,6 +812,22 @@
       "summary": "Ukraine makes record EU progress but anti-corruption reforms still lag The Kyiv Independent",
       "published": "2026-12-12T16:31:06+00:00",
       "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "f8d8002ad93526b064cf",
+      "title": "Trump to host Xi for dinner at end of G20 summit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+      "summary": "Trump to host Xi for dinner at end of G20 summit Reuters",
+      "published": "2026-12-12T16:23:57+00:00",
+      "source": "Reuters – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
@@ -3316,10 +3376,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Siipikärjet",
+      "fi_summary": "Aerodynamiikan perusoppaan mukaan vastukseen vaikuttavat kappaleen muoto, koko, kaltevuus ja ilmavirtauksen olosuhteet."
     },
     {
       "image": null,
@@ -3332,10 +3394,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Siivekkeet",
+      "fi_summary": "Ilmailun perusoppaan mukaan siiven ulko-osan siivekkeitä käytetään lentokoneen kallistusliikkeen hallintaan."
     },
     {
       "image": null,
@@ -3521,10 +3585,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 15,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Hit Kioskin interaktiivinen simulaattori",
+      "fi_summary": "Ilmailun opetusohjelmistolla voi tutkia baseball-pallon lentoa muuttamalla aerodynaamisiin voimiin vaikuttavia tekijöitä."
     },
     {
       "image": null,
@@ -3537,10 +3603,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Korkeusvakaimen interaktiivinen opas",
+      "fi_summary": "Ilmailuoppaan mukaan lentokoneen perässä oleva vaakavakain pitää koneen lennon suorassa ja vakaana."
     },
     {
       "image": null,
@@ -3553,10 +3621,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Muodon vaikutukset nosteeseen -interaktiivinen opas",
+      "fi_summary": "Aerodynamiikan oppaan mukaan kappaleen noste riippuu monimutkaisesti sen muodosta ja virtauksen kääntymisestä."
     },
     {
       "image": null,
@@ -3569,10 +3639,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Solakot-interaktiivinen opas",
+      "fi_summary": "Ilmailuoppaan mukaan siiven solakoilla voidaan hidastaa lentokonetta, laskeutua tai ohjata kallistusliikettä."
     },
     {
       "image": null,
@@ -6246,80 +6318,6 @@
     },
     {
       "image": null,
-      "id": "189eba74c60786d2536f",
-      "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation - Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeE0xaTYtd1VJaW1ma3VRR25WWlVHeHhpOEpMeThLcGQxRUt2ODFVQlI5aFdHQV9NRXp2V3hDbVNVSjNDMHc2VXJzZlR4YmhuUTBTRzhwMEE1cE0zX21QLXZSLXZhVWM1bkN3YnpvMW5QZllxVlRFZTIyNjZUVDBGaDQyX1NrZ1pQR0NyaHpHTU9POTNXQUxMZ1pvUHNmemVES2J0dmF6VkVZTm1uUXJDeEZUM055R0JySmlaSU5JNGxvcmNmNDhyVW9JZkR3MlJJTThmbElHZDdQNDZadzhJUmgtb2dkYl9BMXIzRFB3cGllOWVtMWh0a3hydWQ1bUVoMzNKNVlMbDBYUGhyOXU4eEJsbXk?oc=5",
-      "summary": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation Council, European Union",
-      "published": "2026-12-11T10:49:13+00:00",
-      "source": "EU – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": [
-        {
-          "id": "c866c68e5102a589b355",
-          "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation - Council, European Union",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQN3JOendfQzRkdmwwdkVjaDQ3YmRDTm9NS1RuTHhQNmhVSHdxY1dSSnIyWm85MkJoYmFHT2dtUEhKV2dOOVNoUHlMcXhnLXdsb1FsY0tKZFRrRWgwSVJTWnYwbWFjTm5oeHVNNG55XzlWeGRsbVM3VVRhMnd1NDQ5RWFPbHlZbFhKSXZ2Z0Z4WXlPbzFobWJSZkFwMXlvTFVRZFdMVk96ZVh6NmEtelQzLUFELUYwN3hGSF9NQk8wa0RWbU1NV1ZERTVoaVRpOHhOT3hRR1c3TWhDak55TlhyTEhfdGF0RXlxVTdOcE0wem43VFlOcUZYUllIWktBT1R5WkV4b3NiamJCMTlZR0VFclVaY3M?oc=5",
-          "source": "EU – uutishaku",
-          "kind": "official",
-          "published": "2026-12-11T10:48:23+00:00",
-          "fi_summary": null,
-          "summary": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation Council, European Union"
-        }
-      ],
-      "event_id": "189eba74c60786d2536f"
-    },
-    {
-      "image": null,
-      "id": "c30921ca227d8c7199b1",
-      "title": "Simplification: Council greenlights new laws to support growing businesses and fast-track digitalisation - Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPN2ZwUENWNE1XdUxfb0lydmtwQmkzWWYwbDVnTG94bUk5WTNGRC15QUlBcjVsbV9ubGJlclZ0MGkxNmFkUldVbGtFTlVZQWMwNXg0OFlIdDdNclh6by1RYmZxcGxTaE5oUlJFOTgzelRWUVdVbElfOXZMaXFCZzBrQ1JLWi1sT2JQU3pWNVJpaTlwUW4zNGlDaXVhX0p2YXVHekxENl9VWTdpWDlCLVJLcXl1ZExQVXdUN1hMa0F4aUtPSU1JZTNOakxBbWcxY0JEQnd5V2NFN2lsdU9pQXNIbDUwNkc2SXhwUEtwZTFxNmJUaU1QYkZVRERaQkd6WHhx?oc=5",
-      "summary": "Simplification: Council greenlights new laws to support growing businesses and fast-track digitalisation Council, European Union",
-      "published": "2026-12-11T10:49:12+00:00",
-      "source": "EU – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "c866c68e5102a589b355",
-      "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation - Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQN3JOendfQzRkdmwwdkVjaDQ3YmRDTm9NS1RuTHhQNmhVSHdxY1dSSnIyWm85MkJoYmFHT2dtUEhKV2dOOVNoUHlMcXhnLXdsb1FsY0tKZFRrRWgwSVJTWnYwbWFjTm5oeHVNNG55XzlWeGRsbVM3VVRhMnd1NDQ5RWFPbHlZbFhKSXZ2Z0Z4WXlPbzFobWJSZkFwMXlvTFVRZFdMVk96ZVh6NmEtelQzLUFELUYwN3hGSF9NQk8wa0RWbU1NV1ZERTVoaVRpOHhOT3hRR1c3TWhDak55TlhyTEhfdGF0RXlxVTdOcE0wem43VFlOcUZYUllIWktBT1R5WkV4b3NiamJCMTlZR0VFclVaY3M?oc=5",
-      "summary": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation Council, European Union",
-      "published": "2026-12-11T10:48:23+00:00",
-      "source": "EU – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": [
-        {
-          "id": "189eba74c60786d2536f",
-          "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation - Council, European Union",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeE0xaTYtd1VJaW1ma3VRR25WWlVHeHhpOEpMeThLcGQxRUt2ODFVQlI5aFdHQV9NRXp2V3hDbVNVSjNDMHc2VXJzZlR4YmhuUTBTRzhwMEE1cE0zX21QLXZSLXZhVWM1bkN3YnpvMW5QZllxVlRFZTIyNjZUVDBGaDQyX1NrZ1pQR0NyaHpHTU9POTNXQUxMZ1pvUHNmemVES2J0dmF6VkVZTm1uUXJDeEZUM055R0JySmlaSU5JNGxvcmNmNDhyVW9JZkR3MlJJTThmbElHZDdQNDZadzhJUmgtb2dkYl9BMXIzRFB3cGllOWVtMWh0a3hydWQ1bUVoMzNKNVlMbDBYUGhyOXU4eEJsbXk?oc=5",
-          "source": "EU – uutishaku",
-          "kind": "official",
-          "published": "2026-12-11T10:49:13+00:00",
-          "fi_summary": null,
-          "summary": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation Council, European Union"
-        }
-      ],
-      "event_id": "189eba74c60786d2536f"
-    },
-    {
-      "image": null,
       "id": "614cdcfa2c6d4773419e",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
@@ -6707,10 +6705,13 @@
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 50,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Kuinka Mozilla käytti GPT-6 Cyberiä 146 Firefox-bugin löytämiseen",
+      "fi_summary": "Mozilla ilmoitti löytäneensä 146 bugia Firefoxista kolmessa viikossa GPT-6 Cyberin avulla. Insinöörit tarkastavat havainnot.",
+      "ai_caution": "Lähde viittaa 'GPT-6 Cyber' -malliin, jota ei tiettävästi ole olemassa; tieto voi olla kuvitteellista tai virheellistä."
     },
     {
       "image": null,
@@ -6777,10 +6778,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Googlen insinööri irtisanoutui tekoälykehityksen ”harkitsemattoman tahdin” vuoksi",
+      "fi_summary": "Insinööri Jeff Klingner irtisanoutui Googlelta 14 vuoden jälkeen protestina asekehitykselle ja tekoälyn harkitsemattomalle kehitystahdille."
     },
     {
       "image": null,
@@ -6793,10 +6796,12 @@
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
-      "score": 70,
+      "score": 30,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Nemotron-mallien taustalla oleva avoin data",
+      "fi_summary": "Lähdeaineisto ei sisällä tiivistelmää tai lisätietoja aiheesta."
     },
     {
       "image": null,
@@ -6812,7 +6817,9 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Chromen Gemini osaa nyt soveltaa tallennettuja tekoälytaitoja automaattisesti",
+      "fi_summary": "Chrome voi soveltaa taitoja automaattisesti, luoda uusia taitoja Geminin kanssa keskustellen ja hyödyntää viitetiedostoja."
     },
     {
       "image": null,
@@ -6825,10 +6832,12 @@
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
-      "score": 70,
+      "score": 30,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Miksi avoimet mallit ovat tärkeitä ja milloin tiimien tulisi mukauttaa niitä",
+      "fi_summary": "Lähdeaineisto ei sisällä tiivistelmää tai tarkempia tietoja aiheesta."
     },
     {
       "image": null,
@@ -6841,10 +6850,12 @@
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 25,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Tarkka ja vankka transkriptio tosielämän äänelle",
+      "fi_summary": "Lähdeaineisto ei sisällä tiivistelmää tai lisätietoja aiheesta."
     },
     {
       "image": null,
@@ -7667,8 +7678,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7678,8 +7689,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7689,8 +7700,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7700,8 +7711,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7711,8 +7722,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7722,20 +7733,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
       "last_success": "2026-12-13T09:30:53.226152+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meduza (EN)",
@@ -7744,8 +7754,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7755,8 +7765,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7766,8 +7776,8 @@
       "count": 23,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7777,8 +7787,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7788,8 +7798,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7799,8 +7809,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7810,8 +7820,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7821,8 +7831,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7832,8 +7842,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7843,8 +7853,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7854,8 +7864,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7865,8 +7875,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7876,8 +7886,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7887,8 +7897,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7898,8 +7908,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7909,8 +7919,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7920,20 +7930,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
       "last_success": "2026-12-13T09:30:53.226152+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Mistral AI – uutishaku",
@@ -7942,8 +7951,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7953,8 +7962,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7964,8 +7973,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7975,8 +7984,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7986,8 +7995,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -7997,8 +8006,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -8007,9 +8016,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
       "last_success": "2026-12-13T04:31:00.989352+00:00",
-      "failures": 10
+      "failures": 11
     },
     {
       "name": "arXiv – robotiikka",
@@ -8017,9 +8026,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 58
+      "failures": 59
     },
     {
       "name": "SpaceX – uutishaku",
@@ -8028,8 +8037,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -8039,20 +8048,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
       "last_success": "2026-12-13T09:30:53.226152+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
@@ -8061,8 +8069,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -8072,8 +8080,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
-      "last_success": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
+      "last_success": "2026-12-13T10:01:39.410977+00:00",
       "failures": 0
     },
     {
@@ -8082,21 +8090,24 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-13T09:30:53.226152+00:00",
+      "checked": "2026-12-13T10:01:39.410977+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 58
+      "failures": 59
     }
   ],
   "errors": [
+    "Kyiv Independent",
+    "Kyiv Independent – uutishaku",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
+    "Blue Origin – uutishaku",
     "arXiv – astrofysiikka"
   ],
   "ai_usage": {
     "day": "2026-12-13",
-    "calls": 3,
-    "last_call": "2026-12-13T07:01:30.754550+00:00",
-    "status": "scheduled_pause",
+    "calls": 4,
+    "last_call": "2026-12-13T10:01:39.410977+00:00",
+    "status": "ok",
     "last_translated": 18
   },
   "digest": {
