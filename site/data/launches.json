@@ -1,7 +1,14 @@
 {
   "updated": "2026-12-13T22:30:50.770483+00:00",
-  "last_attempt": "2026-12-13T22:30:50.770483+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-13T23:01:00.112005+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "history: TimeoutError",
+    "Andoya: TimeoutError",
+    "SaxaVord: TimeoutError",
+    "Esrange: TimeoutError",
+    "Santa Maria: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
