@@ -1,8 +1,10 @@
 {
   "updated": "2026-12-13T16:30:52.378712+00:00",
-  "last_attempt": "2026-12-13T17:00:57.156802+00:00",
+  "last_attempt": "2026-12-13T17:30:47.358210+00:00",
   "errors": [
-    "world: TimeoutError"
+    "world: TimeoutError",
+    "history: TimeoutError",
+    "SaxaVord: TimeoutError"
   ],
   "upcoming": [
     {
