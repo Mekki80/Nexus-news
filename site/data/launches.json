@@ -1,7 +1,9 @@
 {
-  "updated": "2026-12-13T19:00:59.119359+00:00",
-  "last_attempt": "2026-12-13T19:00:59.119359+00:00",
-  "errors": [],
+  "updated": "2026-12-13T19:30:48.901653+00:00",
+  "last_attempt": "2026-12-13T19:30:48.901653+00:00",
+  "errors": [
+    "Esrange: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -75,32 +77,6 @@
       }
     },
     {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "name": "HASTE | Blizzard",
-      "net": "2026-12-14T17:30:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-14T17:30:00Z",
-      "window_end": "2026-12-14T23:15:00Z",
-      "updated": "2026-12-09T15:42:42Z",
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-      "location": "Wallops Flight Facility, Virginia, USA",
-      "europe": false,
-      "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json",
-      "change": {
-        "previous_net": "2026-12-31T00:00:00Z",
-        "previous_precision": "Year",
-        "previous_window_start": "2026-12-31T00:00:00Z",
-        "previous_window_end": "2026-12-31T00:00:00Z",
-        "detected": "2026-12-09T18:31:36.963012+00:00"
-      }
-    },
-    {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
       "name": "Kinetica 1 | Unknown Payload",
       "net": "2026-12-15T03:15:00Z",
@@ -124,6 +100,32 @@
         "previous_window_start": "2026-12-17T02:00:00Z",
         "previous_window_end": "2026-12-17T06:00:00Z",
         "detected": "2026-12-10T14:01:10.548564+00:00"
+      }
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Blizzard",
+      "net": "2026-12-15T17:30:00Z",
+      "precision": "Hour",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-15T17:30:00Z",
+      "window_end": "2026-12-15T23:15:00Z",
+      "updated": "2026-12-13T19:21:41Z",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+      "location": "Wallops Flight Facility, Virginia, USA",
+      "europe": false,
+      "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json",
+      "change": {
+        "previous_net": "2026-12-14T17:30:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-14T17:30:00Z",
+        "previous_window_end": "2026-12-14T23:15:00Z",
+        "detected": "2026-12-13T19:30:48.901653+00:00"
       }
     },
     {
@@ -2560,25 +2562,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
       },
       {
-        "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-        "name": "HASTE | Blizzard",
-        "net": "2026-12-14T17:30:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-14T17:30:00Z",
-        "window_end": "2026-12-14T23:15:00Z",
-        "updated": "2026-12-09T15:42:42Z",
-        "provider": "Rocket Lab",
-        "rocket": "Electron",
-        "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": "Wallops Flight Facility, Virginia, USA",
-        "europe": false,
-        "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
-      },
-      {
         "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
         "name": "Kinetica 1 | Unknown Payload",
         "net": "2026-12-15T03:15:00Z",
@@ -2596,6 +2579,25 @@
         "mission": "Details TBD.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
+      },
+      {
+        "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+        "name": "HASTE | Blizzard",
+        "net": "2026-12-15T17:30:00Z",
+        "precision": "Hour",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-15T17:30:00Z",
+        "window_end": "2026-12-15T23:15:00Z",
+        "updated": "2026-12-13T19:21:41Z",
+        "provider": "Rocket Lab",
+        "rocket": "Electron",
+        "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "europe": false,
+        "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
       },
       {
         "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
