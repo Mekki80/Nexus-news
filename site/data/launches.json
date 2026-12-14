@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-14T02:30:47.662071+00:00",
-  "last_attempt": "2026-12-14T03:00:56.419915+00:00",
-  "errors": [
-    "world: TimeoutError",
-    "history: TimeoutError",
-    "Andoya: TimeoutError",
-    "Esrange: TimeoutError"
-  ],
+  "updated": "2026-12-14T03:30:55.029834+00:00",
+  "last_attempt": "2026-12-14T03:30:55.029834+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -54,32 +49,6 @@
       }
     },
     {
-      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "name": "Kinetica 1 | Unknown Payload",
-      "net": "2026-12-15T03:15:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-15T03:11:00Z",
-      "window_end": "2026-12-15T04:26:00Z",
-      "updated": "2026-12-10T13:30:23Z",
-      "provider": "CAS Space",
-      "rocket": "Kinetica 1",
-      "pad": "Yellow Sea (launch location 6)",
-      "location": "Haiyang Oriental Spaceport",
-      "europe": false,
-      "mission": "Details TBD.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
-      "change": {
-        "previous_net": "2026-12-17T02:00:00Z",
-        "previous_precision": "Hour",
-        "previous_window_start": "2026-12-17T02:00:00Z",
-        "previous_window_end": "2026-12-17T06:00:00Z",
-        "detected": "2026-12-10T14:01:10.548564+00:00"
-      }
-    },
-    {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
       "name": "HASTE | Blizzard",
       "net": "2026-12-15T17:30:00Z",
@@ -103,6 +72,32 @@
         "previous_window_start": "2026-12-14T17:30:00Z",
         "previous_window_end": "2026-12-14T23:15:00Z",
         "detected": "2026-12-13T19:30:48.901653+00:00"
+      }
+    },
+    {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Kinetica 1 | Unknown Payload",
+      "net": "2026-12-16T03:15:00Z",
+      "precision": "Hour",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-16T03:11:00Z",
+      "window_end": "2026-12-16T04:26:00Z",
+      "updated": "2026-12-14T02:51:17Z",
+      "provider": "CAS Space",
+      "rocket": "Kinetica 1",
+      "pad": "Yellow Sea (launch location 6)",
+      "location": "Haiyang Oriental Spaceport",
+      "europe": false,
+      "mission": "Details TBD.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
+      "change": {
+        "previous_net": "2026-12-15T03:15:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-15T03:11:00Z",
+        "previous_window_end": "2026-12-15T04:26:00Z",
+        "detected": "2026-12-14T03:30:55.029834+00:00"
       }
     },
     {
@@ -2497,7 +2492,7 @@
         "status_name": "Launch in Flight",
         "window_start": "2026-12-14T00:11:00Z",
         "window_end": "2026-12-14T04:11:00Z",
-        "updated": "2026-12-14T02:20:24Z",
+        "updated": "2026-12-14T02:30:51Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -2546,25 +2541,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
       },
       {
-        "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-        "name": "Kinetica 1 | Unknown Payload",
-        "net": "2026-12-15T03:15:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-15T03:11:00Z",
-        "window_end": "2026-12-15T04:26:00Z",
-        "updated": "2026-12-10T13:30:23Z",
-        "provider": "CAS Space",
-        "rocket": "Kinetica 1",
-        "pad": "Yellow Sea (launch location 6)",
-        "location": "Haiyang Oriental Spaceport",
-        "europe": false,
-        "mission": "Details TBD.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
-      },
-      {
         "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
         "name": "HASTE | Blizzard",
         "net": "2026-12-15T17:30:00Z",
@@ -2582,6 +2558,25 @@
         "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
+      },
+      {
+        "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+        "name": "Kinetica 1 | Unknown Payload",
+        "net": "2026-12-16T03:15:00Z",
+        "precision": "Hour",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-16T03:11:00Z",
+        "window_end": "2026-12-16T04:26:00Z",
+        "updated": "2026-12-14T02:51:17Z",
+        "provider": "CAS Space",
+        "rocket": "Kinetica 1",
+        "pad": "Yellow Sea (launch location 6)",
+        "location": "Haiyang Oriental Spaceport",
+        "europe": false,
+        "mission": "Details TBD.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
       },
       {
         "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
