@@ -1,27 +1,11 @@
 {
   "updated": "2026-12-14T07:01:06.548234+00:00",
-  "last_attempt": "2026-12-14T07:01:06.548234+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-14T07:30:46.164752+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "Santa Maria: TimeoutError"
+  ],
   "upcoming": [
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "net": "2026-12-14T07:25:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-14T07:18:00Z",
-      "window_end": "2026-12-14T07:48:00Z",
-      "updated": "2026-12-14T06:43:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 12",
-      "pad": "Commercial LC-2",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "europe": false,
-      "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
-    },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
@@ -2059,6 +2043,32 @@
   ],
   "previous": [
     {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2026-12-14T07:25:00Z",
+      "precision": "Minute",
+      "status": 6,
+      "status_name": "Launch in Flight",
+      "window_start": "2026-12-14T07:18:00Z",
+      "window_end": "2026-12-14T07:48:00Z",
+      "updated": "2026-12-14T07:30:40Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 12",
+      "pad": "Commercial LC-2",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "europe": false,
+      "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json",
+      "change": {
+        "previous_net": "2026-12-14T07:25:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-14T07:18:00Z",
+        "previous_window_end": "2026-12-14T07:48:00Z",
+        "detected": "2026-12-14T07:30:46.164752+00:00"
+      }
+    },
+    {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "name": "Falcon 9 Block 5 | USSF-321",
       "net": "2026-12-14T02:10:58Z",
@@ -2460,25 +2470,6 @@
       "mission": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/?format=json"
-    },
-    {
-      "id": "7bdc412b-c965-4517-a131-f57a01189803",
-      "name": "Ariane 64 Block 2 | Amazon Leo (LE-04)",
-      "net": "2026-11-24T11:14:52Z",
-      "precision": "Second",
-      "status": 3,
-      "status_name": "Launch Successful",
-      "window_start": "2026-11-24T10:45:00Z",
-      "window_end": "2026-11-24T11:14:52Z",
-      "updated": "2026-11-25T02:45:37Z",
-      "provider": "Arianespace",
-      "rocket": "Ariane 64 Block 2",
-      "pad": "Ariane Launch Area 4",
-      "location": "Guiana Space Centre, French Guiana",
-      "europe": false,
-      "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit that will offer broadband internet access, this constellation will be managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\n35-40 satellites will be carried on each Ariane 6 launch.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/?format=json"
     }
   ],
   "snapshots": {
@@ -4386,6 +4377,25 @@
     ],
     "history": [
       {
+        "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+        "name": "Long March 12 | SatNet LEO Group TBD?",
+        "net": "2026-12-14T07:25:00Z",
+        "precision": "Minute",
+        "status": 6,
+        "status_name": "Launch in Flight",
+        "window_start": "2026-12-14T07:18:00Z",
+        "window_end": "2026-12-14T07:48:00Z",
+        "updated": "2026-12-14T07:30:40Z",
+        "provider": "China Aerospace Science and Technology Corporation",
+        "rocket": "Long March 12",
+        "pad": "Commercial LC-2",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "europe": false,
+        "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
+      },
+      {
         "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
         "name": "Falcon 9 Block 5 | USSF-321",
         "net": "2026-12-14T02:10:58Z",
@@ -4745,25 +4755,6 @@
         "mission": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/460d9db7-eaf6-4cd9-b095-cff433534c09/?format=json"
-      },
-      {
-        "id": "7bdc412b-c965-4517-a131-f57a01189803",
-        "name": "Ariane 64 Block 2 | Amazon Leo (LE-04)",
-        "net": "2026-11-24T11:14:52Z",
-        "precision": "Second",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-11-24T10:45:00Z",
-        "window_end": "2026-11-24T11:14:52Z",
-        "updated": "2026-11-25T02:45:37Z",
-        "provider": "Arianespace",
-        "rocket": "Ariane 64 Block 2",
-        "pad": "Ariane Launch Area 4",
-        "location": "Guiana Space Centre, French Guiana",
-        "europe": false,
-        "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit that will offer broadband internet access, this constellation will be managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\n35-40 satellites will be carried on each Ariane 6 launch.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/7bdc412b-c965-4517-a131-f57a01189803/?format=json"
       }
     ],
     "Andoya": [],
