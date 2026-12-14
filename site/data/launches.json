@@ -1,7 +1,11 @@
 {
   "updated": "2026-12-14T14:30:51.258483+00:00",
-  "last_attempt": "2026-12-14T14:30:51.258483+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-14T15:00:59.827567+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "history: TimeoutError",
+    "Esrange: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
