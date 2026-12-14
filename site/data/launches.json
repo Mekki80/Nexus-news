@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-14T07:01:06.548234+00:00",
-  "last_attempt": "2026-12-14T07:30:46.164752+00:00",
+  "updated": "2026-12-14T08:01:00.224682+00:00",
+  "last_attempt": "2026-12-14T08:01:00.224682+00:00",
   "errors": [
-    "world: TimeoutError",
+    "history: TimeoutError",
     "Santa Maria: TimeoutError"
   ],
   "upcoming": [
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-14T12:00:00Z",
+      "net": "2026-12-14T12:15:00Z",
       "precision": "Minute",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-14T11:45:00Z",
       "window_end": "2026-12-14T14:35:00Z",
-      "updated": "2026-12-13T12:34:23Z",
+      "updated": "2026-12-14T07:02:03Z",
       "provider": "Rocket Lab",
       "rocket": "Electron",
       "pad": "Unknown Pad",
@@ -25,11 +25,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json",
       "change": {
-        "previous_net": "2026-12-15T12:00:00Z",
+        "previous_net": "2026-12-14T12:00:00Z",
         "previous_precision": "Minute",
-        "previous_window_start": "2026-12-15T11:30:00Z",
-        "previous_window_end": "2026-12-15T14:35:00Z",
-        "detected": "2026-12-13T13:00:56.822503+00:00"
+        "previous_window_start": "2026-12-14T11:45:00Z",
+        "previous_window_end": "2026-12-14T14:35:00Z",
+        "detected": "2026-12-14T08:01:00.224682+00:00"
       }
     },
     {
@@ -128,6 +128,25 @@
       "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
+    },
+    {
+      "id": "71b49ac5-941f-4804-9943-e9346877914a",
+      "name": "Long March 6A | Unknown Payload",
+      "net": "2026-12-18T17:10:00Z",
+      "precision": "Hour",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-18T17:04:00Z",
+      "window_end": "2026-12-18T17:25:00Z",
+      "updated": "2026-12-14T07:36:06Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 6A",
+      "pad": "Launch Complex 9A",
+      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "europe": false,
+      "mission": "Details TBD.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -1920,25 +1939,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
     },
     {
-      "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
-      "name": "Falcon Heavy | NROL-86",
-      "net": "2027-06-30T00:00:00Z",
-      "precision": "Fiscal Year",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-06-30T00:00:00Z",
-      "window_end": "2027-06-30T00:00:00Z",
-      "updated": "2025-10-04T17:45:36Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon Heavy",
-      "pad": "Launch Complex 39A",
-      "location": "Kennedy Space Center, FL, USA",
-      "europe": false,
-      "mission": "Classified payload for the US National Reconnaissance Office",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
-    },
-    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2051,7 +2051,7 @@
       "status_name": "Launch in Flight",
       "window_start": "2026-12-14T07:18:00Z",
       "window_end": "2026-12-14T07:48:00Z",
-      "updated": "2026-12-14T07:30:40Z",
+      "updated": "2026-12-14T07:31:41Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 12",
       "pad": "Commercial LC-2",
@@ -2497,12 +2497,12 @@
         "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
         "name": "Long March 12 | SatNet LEO Group TBD?",
         "net": "2026-12-14T07:25:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "precision": "Minute",
+        "status": 6,
+        "status_name": "Launch in Flight",
         "window_start": "2026-12-14T07:18:00Z",
         "window_end": "2026-12-14T07:48:00Z",
-        "updated": "2026-12-14T06:43:00Z",
+        "updated": "2026-12-14T07:31:41Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 12",
         "pad": "Commercial LC-2",
@@ -2515,13 +2515,13 @@
       {
         "id": "548df42c-ae26-4cc9-921a-f0042941911a",
         "name": "Electron | BlackSky Gen-3 6",
-        "net": "2026-12-14T12:00:00Z",
+        "net": "2026-12-14T12:15:00Z",
         "precision": "Minute",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-14T11:45:00Z",
         "window_end": "2026-12-14T14:35:00Z",
-        "updated": "2026-12-13T12:34:23Z",
+        "updated": "2026-12-14T07:02:03Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Unknown Pad",
@@ -2606,6 +2606,25 @@
         "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
+      },
+      {
+        "id": "71b49ac5-941f-4804-9943-e9346877914a",
+        "name": "Long March 6A | Unknown Payload",
+        "net": "2026-12-18T17:10:00Z",
+        "precision": "Hour",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-18T17:04:00Z",
+        "window_end": "2026-12-18T17:25:00Z",
+        "updated": "2026-12-14T07:36:06Z",
+        "provider": "China Aerospace Science and Technology Corporation",
+        "rocket": "Long March 6A",
+        "pad": "Launch Complex 9A",
+        "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+        "europe": false,
+        "mission": "Details TBD.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
       },
       {
         "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -4354,25 +4373,6 @@
         "mission": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
-      },
-      {
-        "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
-        "name": "Falcon Heavy | NROL-86",
-        "net": "2027-06-30T00:00:00Z",
-        "precision": "Fiscal Year",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-06-30T00:00:00Z",
-        "window_end": "2027-06-30T00:00:00Z",
-        "updated": "2025-10-04T17:45:36Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon Heavy",
-        "pad": "Launch Complex 39A",
-        "location": "Kennedy Space Center, FL, USA",
-        "europe": false,
-        "mission": "Classified payload for the US National Reconnaissance Office",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
       }
     ],
     "history": [
