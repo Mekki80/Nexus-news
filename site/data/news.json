@@ -1,8 +1,27 @@
 {
-  "updated": "2026-12-14T02:31:08.480037+00:00",
-  "last_attempt": "2026-12-14T02:31:08.480037+00:00",
+  "updated": "2026-12-14T03:01:40.634085+00:00",
+  "last_attempt": "2026-12-14T03:01:40.634085+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "f44193742e70387e26e7",
+      "title": "Xi Jinping, Merz discuss Ukraine crisis during meeting in Miami",
+      "url": "https://tass.com/world/2234373",
+      "summary": "No details of the discussion were provided",
+      "published": "2026-12-14T02:56:40+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 30,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Väite: Xi Jinping ja Merz keskustelivat Ukrainan kriisistä Miamissa",
+      "fi_summary": "Valtiollisen median mukaan Xi Jinping ja Merz tapasivat Miamissa ja keskustelivat Ukrainan kriisistä, mutta tapaamisen yksityiskohtia ei kerrottu.",
+      "ai_caution": "Valtiollisen median epäilyttävä väite; tapahtumapaikka ja osapuolet vaikuttavat poikkeuksellisilta tai virheellisiltä."
+    },
     {
       "image": null,
       "id": "af119f6f408250694752",
@@ -14,10 +33,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 50,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Suurlähettilään väite: Alankomaiden syyttäjät tutkivat Destinus-yhtiön osallisuutta iskuihin Venäjää vastaan",
+      "fi_summary": "Venäjän suurlähettilään mukaan Alankomaiden syyttäjät selvittävät Destinusta, mutta Alankomaat ei suoraan vastannut kysymyksiin viranomaisten tietoisuudesta.",
+      "ai_caution": "Venäjän valtiollisen median välittämä vahvistamaton väite."
     },
     {
       "image": null,
@@ -30,10 +52,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 40,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Peskov esitteli tulevan G20-huippukokouksen asialistaa",
+      "fi_summary": "Venäjän presidentin tiedottajan Peskovin väitteen mukaan tulevassa G20-kokouksessa keskitytään maailmantalouden prosesseihin.",
+      "ai_caution": "Venäjän valtiollisen median välittämä lausunto."
     },
     {
       "image": null,
@@ -46,10 +71,12 @@
       "category": "space",
       "kind": "media",
       "topic_hint": null,
-      "score": 70,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Suora lähetys: SpaceX laukaisee satelliitteja Yhdysvaltain avaruusvoimille ilmatalikohteiden seurantaan",
+      "fi_summary": "SpaceX valmistautuu laukaisemaan avaruusvoimien SB-AMTI-ohjelman satelliitteja Vandenbergin tukikohdasta ilmaturvallisuuden ja lentokohteiden seurannan tueksi."
     },
     {
       "image": null,
@@ -80,10 +107,31 @@
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
-      "score": 70,
+      "score": 65,
       "language": null,
       "feed_mode": "search",
-      "related": []
+      "related": [],
+      "fi_title": "Britannian Burnham lupaa ottaa Putinin toimet Ukrainassa esille G20-kokouksessa",
+      "fi_summary": "Reutersin mukaan Britannian edustaja Burnham aikoo nostaa Putinin toimet Ukrainassa suoraan esiin tulevassa G20-huippukokouksessa."
+    },
+    {
+      "image": null,
+      "id": "9089e0f58d61e2f29b46",
+      "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026 - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWUU2Z09OaVd4bmE5SC00LUVGVThLbW1ZZHpvNHhaQUF0OXBYT1pVU09scmdXUXlUSGFFMjk3U2dyYVJSVF96NzdVOFB4dVlUUVlnVm5RcVJKalcwaHNyUFR1azJsMWZjd3RHTWFVcXhkSUR6YW9UOU1GUVBfWVlHTGdUN1dHNUFiMm1BOExadXplc3JFd0R6M2ZUYzhjVmJaNl9VYmhWYXNfQ0hDYkFJU3B4NVh4OXNjTy1ib1dDVzlycjF5ei1TRHcyelZVRmluRW9lakx2U0RGR0xvRU1qdEdZSEZEZUFrYTEwOHJOajFJakx2eXJoVnBVaTZOYUhoRC1DMThteWthaE9wX1YzNGZlczhoQUt3eWJXVWt4YVhOU1IxbVlDTXVYV1otRHRBWkl6Tnp6VHNXem9vd29Xaw?oc=5",
+      "summary": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026 Council, European Union",
+      "published": "2026-12-14T00:29:13+00:00",
+      "source": "EU – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": [],
+      "fi_title": "EU-johtajien yhteenveto tapaamisesta presidentti Xi Jinpingin kanssa Miamissa",
+      "fi_summary": "António Costa ja Ursula von der Leyen julkaisivat tiedotteen tapaamisestaan Kiinan presidentin Xi Jinpingin kanssa Miamissa.",
+      "ai_caution": "Lähdeaineistossa esiintyy epäilyttävä tulevaisuuden päivämäärä ja poikkeuksellinen kokouspaikka."
     },
     {
       "image": null,
@@ -114,10 +162,12 @@
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 75,
       "language": null,
       "feed_mode": "search",
-      "related": []
+      "related": [],
+      "fi_title": "Britannian armeijan komentaja varoittaa Venäjän kiihdyttävän iskuja Ukrainaan ja hybridisotaa vuonna 2027",
+      "fi_summary": "Reutersin mukaan Britannian asevoimien komentaja aikoo varoittaa Venäjän aikeista tehostaa Ukrainan vastaisia hyökkäyksiä ja hybridisodankäyntiä vuoteen 2027 mennessä."
     },
     {
       "image": null,
@@ -178,9 +228,27 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 70,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Apple saattaa julkaista älylasit ja useita iPhoneja vuonna 2027",
+      "fi_summary": "Raportin mukaan Apple aikoo juhlistaa iPhonen 20-vuotispäivää vuonna 2027 tuomalla markkinoille runsaasti uusia laitteita, kuten älylasit."
+    },
+    {
+      "image": null,
+      "id": "73e8435eb8eeea9de7fa",
+      "title": "Presidential Message on the 390th Birthday of the National Guard - The White House (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUHRqSmNWeDUxaXhqODVnMVdJTnVrak9EMi14SDhncWlGbWR1eksyZENVVHlSSEtFc1AxdTdsejRmcGMyNzY0bVhydUswZHltYTh5ZWxjaHZfTVY3WUlTNEsteTJmeWtaTFZIcUZWN1YtV1ZMa1Q5dm5QT1JhbGt3dlV3RXpDOXRYZWFZVDNZSUlURmw3Qml2VTd3NUc1VUthTkgxbHZ6cXc5MlpYcEVDbWtPOWpNc1BNbk9pZU9n?oc=5",
+      "summary": "Presidential Message on the 390th Birthday of the National Guard The White House (.gov)",
+      "published": "2026-12-13T21:43:23+00:00",
+      "source": "Yhdysvaltain hallinto – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -210,10 +278,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 40,
       "language": null,
       "feed_mode": "fallback",
-      "related": []
+      "related": [],
+      "fi_title": "ESA:n väliministerikokous 2026",
+      "fi_summary": "Euroopan avaruusjärjestö ESA on ilmoittanut vuoden 2026 väliministerikokouksestaan."
     },
     {
       "image": null,
@@ -290,10 +360,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Clauden käyttäjien suurin toive on tekoälyturvallisuus",
+      "fi_summary": "Anthropic kysyi lähes puolelta miljoonalta Clauden ja Claude Coden käyttäjältä tekoälyn vaikutuksista heidän elämäänsä sekä heidän toiveistaan yhtiölle."
     },
     {
       "image": null,
@@ -386,22 +458,24 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 70,
       "language": null,
       "feed_mode": "fallback",
       "related": [
         {
           "id": "c10962271c1e4b9532f0",
           "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-          "fi_title": null,
+          "fi_title": "Kazakstan liittyi Artemis-sopimuksen 79. jäsenmaaksi",
           "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
           "source": "NASA",
           "kind": "official",
           "published": "2026-12-13T16:59:26+00:00",
-          "fi_summary": null,
+          "fi_summary": "Kazakstanista tuli Artemis-sopimuksen 79. allekirjoittajamaa edistämään turvallista ja avointa avaruustutkimusta yhdessä Yhdysvaltojen kanssa.",
           "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakhstan […]"
         }
       ],
+      "fi_title": "Kazakstan liittyy Artemis-sopimukseen NASAn ennätysvuonna",
+      "fi_summary": "Kazakstan on liittynyt Yhdysvaltain johtamaan Artemis-avaruussopimukseen NASAn ennätyksellisenä allekirjoitusvuotena.",
       "event_id": "4d70d2e9de6894ecb124"
     },
     {
@@ -433,22 +507,24 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 70,
       "language": null,
       "feed_mode": "direct",
       "related": [
         {
           "id": "4d70d2e9de6894ecb124",
           "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year - NASA (.gov)",
-          "fi_title": null,
+          "fi_title": "Kazakstan liittyy Artemis-sopimukseen NASAn ennätysvuonna",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWg5dWZicmN6Xy1LMVZiLXNjN20xdnRoUkQ4T0l4STg3Y2s2azJwZk1lS2NSdnlYd3EtZHdVYXFlUDl3NVpzazdPdWp4TGsyQ3o3elhxNU1WUXBlcFlEMXZSbjgtYU9ELWJrbnJ2am1Sc1ZrTkdWSkVPZEY1WlM4bnNVTFJ1dkFLRVNGZjdhWUJKYzY0RDVoTXdWbTRWWl82ZkJwdW5n?oc=5",
           "source": "NASA",
           "kind": "official",
           "published": "2026-12-13T17:27:56+00:00",
-          "fi_summary": null,
+          "fi_summary": "Kazakstan on liittynyt Yhdysvaltain johtamaan Artemis-avaruussopimukseen NASAn ennätyksellisenä allekirjoitusvuotena.",
           "summary": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year NASA (.gov)"
         }
       ],
+      "fi_title": "Kazakstan liittyi Artemis-sopimuksen 79. jäsenmaaksi",
+      "fi_summary": "Kazakstanista tuli Artemis-sopimuksen 79. allekirjoittajamaa edistämään turvallista ja avointa avaruustutkimusta yhdessä Yhdysvaltojen kanssa.",
       "event_id": "4d70d2e9de6894ecb124"
     },
     {
@@ -507,10 +583,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 35,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Verkossa leviävän tekoälyviikinkisisällön taustalla on muutakin",
+      "fi_summary": "Verkossa kiertävät tekoälyllä luodut viikinkivideot heijastelevat äärioikeistolaisissa poliittisissa liikkeissä suosittua kuvastoa."
     },
     {
       "image": null,
@@ -539,10 +617,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Tutkijat havaitsivat Tetriksen kaltaisten videopelien voivan estää tekoälyn kyberhyökkäyksiä",
+      "fi_summary": "Tutkijat ovat löytäneet epätavallisen työkalun, jonka avulla voidaan suojautua tekoälyä hyödyntäviltä kyberhyökkäyksiltä."
     },
     {
       "image": null,
@@ -587,10 +667,12 @@
       "category": "space",
       "kind": "media",
       "topic_hint": null,
-      "score": 70,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Starshipin 16. lennon esitestit valmiit Booster 24:n saapuessa Kennedyn avaruuskeskukseen",
+      "fi_summary": "SpaceX pyrkii saamaan Starshipin lennon 16 matkaan ennen vuoden loppua aluksen läpäistyä esilentotestit."
     },
     {
       "image": null,
@@ -1190,12 +1272,12 @@
         {
           "id": "fe715efc1a0d66240968",
           "title": "APOD: 2026 December 13 - Geminid Meteors over MAGIC Telescopes - NASA Science (.gov)",
-          "fi_title": null,
+          "fi_title": "Päivän tähtitiedekuva: Geminidien meteorit MAGIC-teleskooppien yllä",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjZkeUtLbG5Uck9IZVhUbTFfd2g2MjFweUFUWmlFSEF5OTVwMjI1VUs1WnlFZXZPb1lsVnZHRkdPY3NqV1RhNkZOYnRRQ0FZSmFqYTlzYloyUTRsSWNKMU8xQlFjQmhLUmg2MTd5NUczeTQzdkdTeEQwZkhhejBUZkVZc0htNGJKdHpvVE8xZjkzWlNkRnR4b1FlbW1BUUdW?oc=5",
           "source": "NASA",
           "kind": "official",
           "published": "2026-12-13T05:05:00+00:00",
-          "fi_summary": null,
+          "fi_summary": "NASAn tähtitiedekuvassa esitellään geminidien tähdenlentoparvea MAGIC-teleskooppien yläpuolella.",
           "summary": "APOD: 2026 December 13 - Geminid Meteors over MAGIC Telescopes NASA Science (.gov)"
         }
       ],
@@ -1214,7 +1296,7 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 30,
       "language": null,
       "feed_mode": "fallback",
       "related": [
@@ -1230,6 +1312,8 @@
           "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over […]"
         }
       ],
+      "fi_title": "Päivän tähtitiedekuva: Geminidien meteorit MAGIC-teleskooppien yllä",
+      "fi_summary": "NASAn tähtitiedekuvassa esitellään geminidien tähdenlentoparvea MAGIC-teleskooppien yläpuolella.",
       "event_id": "f51bebbbf3b60b9547bf"
     },
     {
@@ -6143,54 +6227,6 @@
     },
     {
       "image": null,
-      "id": "7e762b3bcb1fad74ed97",
-      "title": "Vietnam’s newest counterpart to Russia’s heavy flamethrower system displayed in Hanoi",
-      "url": "https://tass.com/defense/2233721",
-      "summary": "The PNA-2 is equipped with 18 launch tubes for 220-mm projectiles",
-      "published": "2026-12-11T14:06:21+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "3503002801cee7b7df18",
-      "title": "Russian Deputy PM compares investments in Bitcoin with casino",
-      "url": "https://tass.com/economy/2233715",
-      "summary": "Anton Siluanov noted that Bitcoin is very poorly predictable compared to other assets",
-      "published": "2026-12-11T14:03:03+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "e1db621ac60d8f568fe8",
-      "title": "Europe does not want peace in Ukraine — Lukashenko about Macron-Burnham conversation",
-      "url": "https://tass.com/world/2233707",
-      "summary": "\"Even if it is not a genuine transcript, the essence of what has been leaked has long been clear,\" the Belarusian leader underscored",
-      "published": "2026-12-11T14:01:09+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "645844856e0712d50ddb",
       "title": "NROL-53 Mission - SpaceX",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nekxIRG82ZXJFYVExUmxyQjZVQXJiSnM0R19pbTR5ekZySmc3YlJvd0RWYmNYNnZ5LXRaZlBZdzhjY3ZpcVVsYmd2bGFPMTg?oc=5",
@@ -7053,10 +7089,12 @@
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "OpenAI sijoittaa San Franciscon asuntorakentamiseen",
+      "fi_summary": "OpenAI sitoutuu antamaan jopa 100 miljoonaa dollaria lainoina asuntorahastolle vauhdittaakseen pysähdyksissä olevia asuntoprojekteja San Franciscossa."
     },
     {
       "image": null,
@@ -7069,10 +7107,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Nscalen Anthropic-datakeskushanke jäihin Nvidian säästötoimien myötä",
+      "fi_summary": "Nscale ilmoittaa keskeyttävänsä Anthropicille rakennettavan datakeskuksen työt Nvidian säästötoimenpiteiden heijastuessa toimintaan."
     },
     {
       "image": null,
@@ -7703,8 +7743,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7714,8 +7754,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7725,8 +7765,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7736,8 +7776,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7747,8 +7787,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7758,8 +7798,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7769,8 +7809,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7780,8 +7820,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7791,30 +7831,31 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 14,
+      "count": 12,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:01:19.523560+00:00",
-      "failures": 1
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
+      "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
@@ -7823,8 +7864,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7834,8 +7875,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7845,19 +7886,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:01:19.523560+00:00",
-      "failures": 1
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7866,8 +7908,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7877,8 +7919,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7888,8 +7930,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7899,20 +7941,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
       "last_success": "2026-12-14T02:31:08.480037+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
@@ -7921,8 +7962,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7932,8 +7973,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7943,8 +7984,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7954,8 +7995,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7965,8 +8006,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7976,8 +8017,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7987,8 +8028,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -7998,20 +8039,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
       "last_success": "2026-12-14T02:31:08.480037+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8020,8 +8060,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -8031,8 +8071,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -8041,9 +8081,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
       "last_success": "2026-12-13T04:31:00.989352+00:00",
-      "failures": 44
+      "failures": 45
     },
     {
       "name": "arXiv – robotiikka",
@@ -8051,9 +8091,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 92
+      "failures": 93
     },
     {
       "name": "SpaceX – uutishaku",
@@ -8061,9 +8101,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
       "last_success": "2026-12-14T02:01:19.523560+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "JPL – uutishaku",
@@ -8072,20 +8112,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
       "last_success": "2026-12-14T02:31:08.480037+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
@@ -8094,8 +8133,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -8105,8 +8144,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
-      "last_success": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
+      "last_success": "2026-12-14T03:01:40.634085+00:00",
       "failures": 0
     },
     {
@@ -8115,24 +8154,26 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-14T02:31:08.480037+00:00",
+      "checked": "2026-12-14T03:01:40.634085+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 92
+      "failures": 93
     }
   ],
   "errors": [
-    "Yle – uutishaku",
-    "Google DeepMind",
+    "BOFIT – uutishaku",
+    "Meta AI – uutishaku",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
     "SpaceX – uutishaku",
+    "Blue Origin – uutishaku",
     "arXiv – astrofysiikka"
   ],
   "ai_usage": {
     "day": "2026-12-14",
-    "calls": 1,
-    "last_call": "2026-12-14T00:01:29.428365+00:00",
-    "status": "scheduled_pause"
+    "calls": 2,
+    "last_call": "2026-12-14T03:01:40.634085+00:00",
+    "status": "ok",
+    "last_translated": 18
   },
   "digest": {
     "day": "2026-12-14",
