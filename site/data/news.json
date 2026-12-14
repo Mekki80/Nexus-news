@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-13T23:30:53.502479+00:00",
-  "last_attempt": "2026-12-13T23:30:53.502479+00:00",
+  "updated": "2026-12-14T00:01:29.428365+00:00",
+  "last_attempt": "2026-12-14T00:01:29.428365+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "8a8b3a64b303d62cfde4",
+      "title": "Ukrainian forces attack DPR settlements 14 times over past day",
+      "url": "https://tass.com/defense/2234345",
+      "summary": "Three civilians sustained injuries",
+      "published": "2026-12-13T23:57:42+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "b08d4857284df0a26f25",
@@ -6143,22 +6159,6 @@
     },
     {
       "image": null,
-      "id": "554ff3eeffeb639076b5",
-      "title": "Sales of new Russian passenger cars may reach four-year high — expert",
-      "url": "https://tass.com/economy/2233701",
-      "summary": "Lada led sales among Russian brands in November, with 22,100 cars sold",
-      "published": "2026-12-11T13:51:25+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "ae8e6db43636b6255e2c",
       "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
       "url": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
@@ -7703,8 +7703,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7714,8 +7714,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7725,8 +7725,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7736,8 +7736,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7747,8 +7747,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7758,20 +7758,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-13T23:30:53.502479+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meduza (EN)",
@@ -7780,8 +7779,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7791,8 +7790,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7802,8 +7801,8 @@
       "count": 17,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7813,8 +7812,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7824,8 +7823,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7835,8 +7834,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7846,20 +7845,19 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-13T23:30:53.502479+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Hugging Face",
@@ -7868,8 +7866,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7879,8 +7877,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7890,8 +7888,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7901,8 +7899,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7912,20 +7910,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-13T23:30:53.502479+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NATO – uutishaku",
@@ -7934,8 +7931,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7945,8 +7942,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7956,8 +7953,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7967,8 +7964,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7978,8 +7975,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -7989,8 +7986,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -8000,20 +7997,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-13T23:30:53.502479+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8022,8 +8018,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -8033,8 +8029,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -8043,9 +8039,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-13T04:31:00.989352+00:00",
-      "failures": 38
+      "failures": 39
     },
     {
       "name": "arXiv – robotiikka",
@@ -8053,9 +8049,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 86
+      "failures": 87
     },
     {
       "name": "SpaceX – uutishaku",
@@ -8064,8 +8060,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -8074,9 +8070,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-13T23:01:44.347944+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Blue Origin – uutishaku",
@@ -8085,8 +8081,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -8096,8 +8092,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -8107,8 +8103,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
-      "last_success": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
+      "last_success": "2026-12-14T00:01:29.428365+00:00",
       "failures": 0
     },
     {
@@ -8117,193 +8113,202 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-13T23:30:53.502479+00:00",
+      "checked": "2026-12-14T00:01:29.428365+00:00",
       "last_success": "2026-12-12T04:30:51.262695+00:00",
-      "failures": 86
+      "failures": 87
     }
   ],
   "errors": [
+    "Kyiv Independent",
+    "Google DeepMind",
+    "Suomen viranomaiset – uutishaku",
+    "Meta AI – uutishaku",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
     "JPL – uutishaku",
     "arXiv – astrofysiikka"
   ],
   "ai_usage": {
-    "day": "2026-12-13",
-    "calls": 6,
-    "last_call": "2026-12-13T16:31:14.104809+00:00",
-    "status": "daily_limit",
-    "last_translated": 18
+    "day": "2026-12-14",
+    "calls": 1,
+    "last_call": "2026-12-14T00:01:29.428365+00:00",
+    "status": "scheduled_pause"
   },
   "digest": {
-    "day": "2026-12-13",
-    "generated": "2026-12-13T00:01:47.363870+00:00",
-    "period_start": "2026-12-12T00:01:47.363870+00:00",
-    "previous_start": "2026-12-11T00:01:47.363870+00:00",
+    "day": "2026-12-14",
+    "generated": "2026-12-14T00:01:29.428365+00:00",
+    "period_start": "2026-12-13T00:01:29.428365+00:00",
+    "previous_start": "2026-12-12T00:01:29.428365+00:00",
     "sections": {
       "space": [
         {
           "type": "havainto",
-          "text": "NASA ja Northrop Grumman työskentelevät Artemis-ohjelman lisätyöntövoiman kehittämiseksi. Aineiston lyhyt otsikkokuvaus ei tarjoa tarkempia teknisiä tietoja hankkeen etenemisestä tai suorituskykyarvioista.",
+          "text": "SpaceX on siirtänyt Kennedyn avaruuskeskukseen ensimmäisen Floridasta laukaistavaksi tarkoitetun Super Heavy -rakettivaiheen, ja Starship Flight 16 on suorittanut ennakkotestauksia.",
           "sources": [
-            "4685b6b6132661ead253"
+            "e00d35c6c6b4e580a0d6",
+            "1f39d84cbe6fa8e1b58e"
+          ]
+        },
+        {
+          "type": "havainto",
+          "text": "Kazakstan on liittynyt Yhdysvaltain johtamaan Artemis-sopimukseen sen 79. allekirjoittajavaltiona.",
+          "sources": [
+            "c10962271c1e4b9532f0"
           ]
         }
       ],
       "ukraine": [
         {
-          "type": "propaganda",
-          "text": "Venäjän valtiollinen uutistoimisto TASS väittää Yhdysvaltain Nato-lähettilään Matthew Whitakerin arvioineen juhlapyhien tulitauon voivan pohjustaa laajempaa sopimusta Ukrainaan; samankaltaista tulitaukoehdotusta ylistettiin TASSin uutisissa myös edeltävänä päivänä. Koska kyseessä on Venäjän valtiollisen median raportoima näkemys, väitteen paikkansapitävyyttä tai poliittista pohjaa ei voida riippumattomasti vahvistaa.",
+          "type": "havainto",
+          "text": "Presidentti Zelenskyi on vedonnut länsiliittolaisiin, jotta nämä eivät ohittaisi kiihtyviä Venäjän iskuja, samalla kun Ukrainan raportoidaan tehneen vastaiskuja taistelukentällä.",
           "sources": [
-            "c637fdec10ebae964c05",
-            "c0887086f7083dd402df"
+            "31580690ac7dbb4425a3",
+            "bb98c4b26c110959da72"
+          ]
+        },
+        {
+          "type": "propaganda",
+          "text": "Venäjän valtiollinen media TASS välittää Vladimir Putinin väitteen, jonka mukaan Sarmat-ohjus kykenee lentämään kummankin navan yli ja on tehokkain ohjusjärjestelmä. Kyseessä on valtionjohdon yksipuolinen väite, jolle aineisto ei tarjoa riippumatonta vahvistusta.",
+          "sources": [
+            "3307f42b629a6e0a79a6"
           ]
         },
         {
           "type": "havainto",
-          "text": "Median raportoimien tietojen mukaan ukrainalaisen lennokki-iskun kerrotaan tappaneen ihmisen Venäjän Belgorodin alueella, kun taas edeltävällä jaksolla Venäjän raportoitiin iskeneen Kiovaan ja muihin kohteisiin vaurioittaen infrastruktuuria. Annetun aineiston perusteella rintamatilanteen yleisistä muutoksista tai joukkojen liikkeistä ei voida tehdä päätelmiä.",
+          "text": "Uutisraportin mukaan Donald Trump on kehottanut Zelenskyiä suostumaan rauhansopimukseen G20-kokouksen kynnyksellä. Samaan aikaan Venäjän valtionmedia väittää Putinin osallistuvan kyseiseen G20-huippukokoukseen etäyhteydellä.",
           "sources": [
-            "e1549a28d2e7e7d68f2a",
-            "bfbcb23c3d6ce2c5afb6"
+            "e1167f0e9048620d364e",
+            "8092faa06fe9c883e7f5"
           ]
         }
       ],
       "ai": [
         {
-          "type": "merkitys",
-          "text": "Entisten OpenAI:n ja Anthropicin turvallisuustyöntekijöiden raportoidaan vetoavan lainsäätäjiin tekoälykehityksen hidastamiseksi, vedoten kilpailupaineiden aiheuttamiin turvallisuusriskeihin. Myös Anthropic ilmoitti edeltävällä seurantajaksolla päivittäneensä linjaus- ja T&K-riskien arviointejaan.",
-          "sources": [
-            "fc7346e1d133e05a00a1",
-            "1baaef4e4c7108a31681"
-          ]
-        },
-        {
           "type": "havainto",
-          "text": "Uutisraportin mukaan OpenAI:n liikevaihdon kasvu on hidastunut ja yhtiö jäi useimmista marraskuun tulostavoitteistaan. Samaan aikaan raportoidaan Googlen mahdollisesti keskeyttäneen yhteistyönsä datamerkintäyritys Mercorin kanssa.",
+          "text": "Anthropicin toteuttaman, yli 490 000 käyttäjää kattaneen kyselyn mukaan Claude- ja Claude Code -käyttäjien suurin toive yhtiölle koskee tekoälyturvallisuutta.",
           "sources": [
-            "2137846223283e0704ba",
-            "448c1ad557ea839cd771"
+            "147ee710fd9342b7d31e"
           ]
         },
         {
           "type": "epävarmuus",
-          "text": "ArXiv-tutkimusjulkaisussa esitellään Qwen-SVG-malli, joka pyrkii yhdistämään näkö-, kieli- ja äänisisältöjen luomisen koodiesityksen avulla. Menetelmän todellista suorituskykyä tai käytännön sovellettavuutta ei voida arvioida pelkän tutkimustiivistelmän pohjalta.",
+          "text": "Uutisraportin mukaan OpenAI on kohdannut merkittävän liikevaihdon kasvun hidastumisen ja jäänyt tavoitteistaan marraskuussa. Aineisto ei kuitenkaan sisällä vahvistettuja talouslukuja tai tarkempia tietoja kehityksestä.",
           "sources": [
-            "0198cb09b7696d6cb3a8"
+            "2137846223283e0704ba"
           ]
         }
       ]
     },
     "sources": {
-      "4685b6b6132661ead253": {
-        "id": "4685b6b6132661ead253",
+      "e00d35c6c6b4e580a0d6": {
+        "id": "e00d35c6c6b4e580a0d6",
         "category": "space",
         "period": "current",
-        "title": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis - NASA (.gov)",
-        "summary": "NASA, Northrop Grumman Work Toward Extra Kick for Artemis NASA (.gov)",
+        "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+        "summary": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+        "source": "Spaceflight Now",
+        "kind": "media",
+        "published": "2026-12-13T12:59:40+00:00",
+        "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+      },
+      "1f39d84cbe6fa8e1b58e": {
+        "id": "1f39d84cbe6fa8e1b58e",
+        "category": "space",
+        "period": "current",
+        "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+        "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+        "source": "NASASpaceflight",
+        "kind": "media",
+        "published": "2026-12-13T13:23:52+00:00",
+        "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
+      },
+      "c10962271c1e4b9532f0": {
+        "id": "c10962271c1e4b9532f0",
+        "category": "space",
+        "period": "current",
+        "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+        "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Art",
         "source": "NASA",
         "kind": "official",
-        "published": "2026-12-12T15:03:34+00:00",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmJTN0R6VmxaVTVVSjlTbnZYZER6eGQ1U3NfMEx4ekZVR1IzNTdSLXUtMlZkWVkyWHZDNmhlbGNZY3pPZ0R2TV9RbDBtWmlRWE1yNWljWk5wNEZnOHNQamU1U0VKRUJadVlFY1hlLVVXX1BPMndKNkwwSkI2ZWF6alRYUWRvSUh1UE9tcEJ1M2FLY01XNF9zZTBxMkY5UUhUYmo0b2R4RQ?oc=5"
+        "published": "2026-12-13T16:59:26+00:00",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
       },
-      "c637fdec10ebae964c05": {
-        "id": "c637fdec10ebae964c05",
+      "31580690ac7dbb4425a3": {
+        "id": "31580690ac7dbb4425a3",
         "category": "ukraine",
         "period": "current",
-        "title": "US envoy to NATO sees prospect of broader Ukraine deal",
-        "summary": "Matthew Whitaker opined that New Year and Christmas ceasefires could pave the way for a broader Ukraine settlement",
-        "source": "TASS",
-        "kind": "state",
-        "published": "2026-12-12T00:34:00+00:00",
-        "url": "https://tass.com/world/2233985"
-      },
-      "e1549a28d2e7e7d68f2a": {
-        "id": "e1549a28d2e7e7d68f2a",
-        "category": "ukraine",
-        "period": "current",
-        "title": "Ukrainian drone kills man in Russia's Belgorod region - Reuters",
-        "summary": "Ukrainian drone kills man in Russia's Belgorod region Reuters",
+        "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
+        "summary": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters",
         "source": "Reuters – uutishaku",
         "kind": "media",
-        "published": "2026-12-12T19:12:09+00:00",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGF1bmRMQm9zRUU4aF96OVNtVUE1Z1Ffb0Y1RzZnRUVvRVY2NmxhVEVPZzJ2TzJmZVVxQTFhWU55ak5YbnZaSmczejBQeGFKT2pjcENxSURTS3JQOUVQZDQ3cUVqeXVvNzlSeVcwRW15NXgwMC1ndHh4QmZYaU55Q3hvVUNkelJxN1RkRUluY21EQk52aXc?oc=5"
+        "published": "2026-12-13T17:21:53+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5"
       },
-      "bfbcb23c3d6ce2c5afb6": {
-        "id": "bfbcb23c3d6ce2c5afb6",
+      "bb98c4b26c110959da72": {
+        "id": "bb98c4b26c110959da72",
         "category": "ukraine",
-        "period": "previous",
-        "title": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit - Reuters",
-        "summary": "Russian forces attack Kyiv, other Ukrainian cities, infrastructure hit Reuters",
+        "period": "current",
+        "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+        "summary": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters",
         "source": "Reuters – uutishaku",
         "kind": "media",
-        "published": "2026-12-11T09:22:16+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORl9IdWhfSlpUdndLdmRmZU43eUtid3hvSjhLdjNSZ0MyN3k3VFhzTDZFU29NVjZfMGdmRGpfNkR2VVp5ZjNDRDB1bnZObk9HdFpfc0hpajlfbkdDV09DakpqYm02dktNRHdNUUpvR0lBS184WG9yN2pscEVzQzNrS0hrbkxCS3JaaDVSaFA2bkotU0M0ZEVoODdmdV9pVDQ1LXRLUlBDdFIzM0dsbG43MWVUaUVfT2lo?oc=5"
+        "published": "2026-12-13T17:18:34+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5"
       },
-      "c0887086f7083dd402df": {
-        "id": "c0887086f7083dd402df",
+      "e1167f0e9048620d364e": {
+        "id": "e1167f0e9048620d364e",
         "category": "ukraine",
-        "period": "previous",
-        "title": "Russian presidential envoy hails proposed holiday ceasefire, prisoner swap",
-        "summary": "Kirill Dmitriev described the proposed Christmas and New Year ceasefire and a large-scale prisoner exchange between Russia and Ukraine as \"major humanitarian breakthroughs\"",
+        "period": "current",
+        "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal - Reuters",
+        "summary": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal Reuters",
+        "source": "Reuters – uutishaku",
+        "kind": "media",
+        "published": "2026-12-13T06:43:13+00:00",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5"
+      },
+      "3307f42b629a6e0a79a6": {
+        "id": "3307f42b629a6e0a79a6",
+        "category": "ukraine",
+        "period": "current",
+        "title": "Sarmat missile can fly over both North, South Poles — Putin",
+        "summary": "This is the most powerful missile system, the Russian president said",
         "source": "TASS",
         "kind": "state",
-        "published": "2026-12-11T21:57:52+00:00",
-        "url": "https://tass.com/politics/2233967"
+        "published": "2026-12-13T12:16:59+00:00",
+        "url": "https://tass.com/defense/2234267"
       },
-      "448c1ad557ea839cd771": {
-        "id": "448c1ad557ea839cd771",
+      "8092faa06fe9c883e7f5": {
+        "id": "8092faa06fe9c883e7f5",
+        "category": "ukraine",
+        "period": "current",
+        "title": "Putin to join G20 summit remotely — Kremlin",
+        "summary": "Kremlin Spokesman Dmitry Peskov added that US President Donald Trump offered to do so during a phone call between the two leaders on Friday",
+        "source": "TASS",
+        "kind": "state",
+        "published": "2026-12-13T09:43:37+00:00",
+        "url": "https://tass.com/politics/2234211"
+      },
+      "147ee710fd9342b7d31e": {
+        "id": "147ee710fd9342b7d31e",
         "category": "ai",
         "period": "current",
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "title": "Claude users’ biggest request is AI safety",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
         "source": "TechCrunch – AI",
         "kind": "media",
-        "published": "2026-12-12T20:50:56+00:00",
-        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-      },
-      "fc7346e1d133e05a00a1": {
-        "id": "fc7346e1d133e05a00a1",
-        "category": "ai",
-        "period": "current",
-        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-        "source": "TechCrunch – AI",
-        "kind": "media",
-        "published": "2026-12-12T18:00:00+00:00",
-        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        "published": "2026-12-13T19:33:17+00:00",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
       },
       "2137846223283e0704ba": {
         "id": "2137846223283e0704ba",
         "category": "ai",
-        "period": "current",
+        "period": "previous",
         "title": "OpenAI reportedly sees major revenue slowdown",
         "summary": "OpenAI reportedly missed most of its revenue targets in November.",
         "source": "TechCrunch – AI",
         "kind": "media",
         "published": "2026-12-12T17:27:55+00:00",
         "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-      },
-      "0198cb09b7696d6cb3a8": {
-        "id": "0198cb09b7696d6cb3a8",
-        "category": "ai",
-        "period": "current",
-        "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-        "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and ",
-        "source": "arXiv – tekoäly",
-        "kind": "research",
-        "published": "2026-12-12T05:00:00+00:00",
-        "url": "https://arxiv.org/abs/2612.15631"
-      },
-      "1baaef4e4c7108a31681": {
-        "id": "1baaef4e4c7108a31681",
-        "category": "ai",
-        "period": "previous",
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-        "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report Anthropic",
-        "source": "Anthropic – uutishaku",
-        "kind": "official",
-        "published": "2026-12-11T07:22:11+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5"
       }
     },
     "coverage": {
@@ -8316,27 +8321,24 @@
         "previous": 4
       },
       "ai": {
-        "current": 6,
+        "current": 3,
         "previous": 4
       }
     },
     "source_errors": [
-      "NASASpaceflight",
-      "Yle – uutishaku",
-      "ISW – uutishaku",
-      "Anthropic – uutishaku",
-      "EU – uutishaku",
-      "Kyiv Independent – uutishaku",
-      "Mistral AI – uutishaku",
+      "Kyiv Independent",
+      "Google DeepMind",
+      "Suomen viranomaiset – uutishaku",
       "Meta AI – uutishaku",
+      "arXiv – tekoäly",
       "arXiv – robotiikka",
-      "SpaceX – uutishaku",
+      "JPL – uutishaku",
       "arXiv – astrofysiikka"
     ]
   },
   "digest_attempt": {
     "day": "2026-12-14",
-    "calls": 0,
-    "status": "daily_limit"
+    "calls": 1,
+    "status": "ok"
   }
 }
