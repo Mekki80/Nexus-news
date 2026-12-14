@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T18:01:23.224557+00:00",
-  "last_attempt": "2026-12-14T18:01:23.224557+00:00",
+  "updated": "2026-12-14T18:31:12.928710+00:00",
+  "last_attempt": "2026-12-14T18:31:12.928710+00:00",
   "trigger": "workflow_dispatch",
   "items": [
     {
@@ -8,13 +8,143 @@
       "id": "974ad9b2839a5e5f6e74",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "published": "2026-12-14T20:00:00+00:00",
       "source": "OpenAI",
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
       "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "1fff6036fee04cd3c8a9",
+      "title": "G20 summit, United States, 14-15 December 2026 - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkFZV0t5NFFNaENqd2FEczNBLXBfV2g5THBqbF9mODB3TXBFdXViNTFISm1OenR0QTBZX2xvOUZURHhsUjdGV1d1WUNxWXNqWlMwWk9BRm5BNVFBOE5oTllUeWRHWE1CQVR2NGxPdUxnRDVqTkI3UnplNkc1bTl4bEFUNk5ydw?oc=5",
+      "summary": "G20 summit, United States, 14-15 December 2026 Council, European Union",
+      "published": "2026-12-14T18:25:23+00:00",
+      "source": "EU – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 65,
+      "language": null,
+      "feed_mode": "search",
+      "related": [],
+      "fi_title": "G20-huippukokous, Yhdysvallat, 14.–15. joulukuuta 2026 – Eurooppa-neuvosto",
+      "fi_summary": "Eurooppa-neuvoston aineisto koskee Yhdysvalloissa 14.–15. joulukuuta 2026 järjestettävää G20-huippukokousta."
+    },
+    {
+      "image": "https://meduza.io/image/attachments/images/013/097/080/small/WMSiiY4ly2-EmkXCgbhgLg",
+      "id": "7915a132ce4b7d0511c1",
+      "title": "Russian President Vladimir Putin tells the G20 that Russia never invaded Ukraine",
+      "url": "https://meduza.io/en/feature/2026/12/14/russian-president-vladimir-putin-tells-the-g20-that-russia-never-invaded-ukraine",
+      "summary": "Russian President Vladimir Putin addressed the G20 summit in Miami by video link on Monday, December 14. In his remarks, Putin railed against Western sanctions, thanked U.S. President Donald Trump for his peace efforts, and denied that Russia had invaded Ukraine. He also questioned the legitimacy of Ukraine’s leadership, outlining new obstacles to a peace agreement. Meduza has translated his remarks in full, highlighting key excerpts.",
+      "published": "2026-12-14T18:23:45+00:00",
+      "source": "Meduza (EN)",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "492c8b909d3d4ec54311",
+      "title": "Putin notes successful US chairmanship at G20",
+      "url": "https://tass.com/politics/2234949",
+      "summary": "The Russian leader noted that many important decisions had been made in 2026",
+      "published": "2026-12-14T18:22:41+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "6f9fcae10eccef9d74fe",
+      "title": "Russian forces firmly hold strategic initiative in Ukraine conflict — UN envoy",
+      "url": "https://tass.com/politics/2234975",
+      "summary": "The Russian troops' advance is gaining pace, Russia's Permanent Representative to the United Nations Vasily Nebenzya noted",
+      "published": "2026-12-14T18:18:54+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "2422073e2587e1bdc2af",
+      "title": "Putin urges to prevent speculative bubbles amid AI development",
+      "url": "https://tass.com/politics/2234951",
+      "summary": "Global capital investments in artificial intelligence will stand at about $2.75 trillion in 2026, the Russian leader noted",
+      "published": "2026-12-14T18:15:04+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "4a251e37e6e465c8f400",
+      "title": "US to continue Ukraine settlement efforts, success not guaranteed — special envoy",
+      "url": "https://tass.com/world/2234981",
+      "summary": "Jared Kushner emphasized that the US would continue to engage respectfully and constructively with both sides",
+      "published": "2026-12-14T18:08:44+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": "https://meduza.io/image/attachments/images/013/092/068/small/1r64SmzLIztzTb9O47fpIQ",
+      "id": "9213b9fb57598ea44496",
+      "title": "An Estonian expert says he used AI to crack Russia’s ‘doomsday radio.’ Hobbyists who have tracked the ‘Buzzer’ military station for years aren’t so sure.",
+      "url": "https://meduza.io/en/feature/2026/12/14/an-estonian-expert-says-he-used-ai-to-crack-russia-s-doomsday-radio-hobbyists-who-have-tracked-the-buzzer-military-station-for-years-aren-t-so-sure",
+      "summary": "UVB-76 is one of the world’s most mysterious radio stations. It has broadcast nonstop since 1975, but most of the time all it airs is an intermittent buzz, which earned it the nickname “the Buzzer.” Every so often, though, listeners hear seemingly unrelated words and numbers, such as NZHTI 92809 ISPOLSHCHIK 7854 7985 (a message from November 20, 2023). Operators spell out the words using a phonetic alphabet, so NZHTI is broadcast as “Nikolai, Zhe",
+      "published": "2026-12-14T18:06:38+00:00",
+      "source": "Meduza (EN)",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "7567009af700cfd7dbc2",
+      "title": "Putin’s speech at G20 summit lasted 7.5 minutes",
+      "url": "https://tass.com/politics/2234959",
+      "summary": "The Russian leader joined the first leadership session at the summit online from his residence in Valday",
+      "published": "2026-12-14T18:00:35+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 70,
       "language": null,
       "feed_mode": "direct",
       "related": []
@@ -65,6 +195,22 @@
       "score": 70,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "45832b7a1f0a6ab4ecf4",
+      "title": "At G20, Putin denies invading Ukraine, challenges Kyiv's legitimacy, and sets new conditions for peace - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkl5azh4LUhsd1VNYVFZU3VIdUxwQzAyV2hJMDFEYnhLQmVVeG92dmtTYU5mR1NzbmM2UTh0eEZpZm5aaWRZam5fS2hlcUc1TFRseExmVk1KNXozdUR1ZGV5NmYxZFhTUVkyTXc1QkJRS3BKSTZVaWhTU3ZpcXJMSjJseDFhVlZBQXdZRHl1TDBuWmtyWm5BcGdlSWtic0xkYnNrNS1JbWkyQi12VlNPMA?oc=5",
+      "summary": "At G20, Putin denies invading Ukraine, challenges Kyiv's legitimacy, and sets new conditions for peace The Kyiv Independent",
+      "published": "2026-12-14T17:50:34+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -357,24 +503,6 @@
     },
     {
       "image": null,
-      "id": "1fff6036fee04cd3c8a9",
-      "title": "G20 summit, United States, 14-15 December 2026 - Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkFZV0t5NFFNaENqd2FEczNBLXBfV2g5THBqbF9mODB3TXBFdXViNTFISm1OenR0QTBZX2xvOUZURHhsUjdGV1d1WUNxWXNqWlMwWk9BRm5BNVFBOE5oTllUeWRHWE1CQVR2NGxPdUxnRDVqTkI3UnplNkc1bTl4bEFUNk5ydw?oc=5",
-      "summary": "G20 summit, United States, 14-15 December 2026 Council, European Union",
-      "published": "2026-12-14T16:59:48+00:00",
-      "source": "EU – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 65,
-      "language": null,
-      "feed_mode": "search",
-      "related": [],
-      "fi_title": "G20-huippukokous, Yhdysvallat, 14.–15. joulukuuta 2026 – Eurooppa-neuvosto",
-      "fi_summary": "Eurooppa-neuvoston aineisto koskee Yhdysvalloissa 14.–15. joulukuuta 2026 järjestettävää G20-huippukokousta."
-    },
-    {
-      "image": null,
       "id": "cc57ea8c1716f9ccc97d",
       "title": "West rise disruption of peace efforts to status of diplomatic achievement — Russian envoy",
       "url": "https://tass.com/politics/2234857",
@@ -641,6 +769,22 @@
     },
     {
       "image": null,
+      "id": "a4b247d1df5ddfd09d85",
+      "title": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNkgwZWhuaVJoaVhHdThScTViZHc0Wi1SWlF4SDFpVC04MUFzQUU2NFVWMkJmaUJBclY2T0VuWnNTMkdwZHE1QW5BWnlhRUZUR2pDUEprTlpxb2ExWlBHcE9vdUZ3T19ONXYzVUxoS0kwM3dKN0xyWGhINFRnTU8xQkRoUmpHcERzbjZrSHI5dmpuc3l5VnFsQ2tOZzFOaldWYzNiUTl1NjNGU1RUaVpOQjdHcTM0VjZYcGRQVXVyWQ?oc=5",
+      "summary": "Deliberate or accidental? Serbian officials probe devastating munitions factory blast Reuters",
+      "published": "2026-12-14T15:54:48+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "3bd27b02c95a3ffcdeb8",
       "title": "EU introduced repeated sanctions against Russian officials, journalists",
       "url": "https://tass.com/world/2234797",
@@ -674,7 +818,7 @@
     {
       "image": null,
       "id": "9d0c8b6a48419d6bae09",
-      "title": "ISU to deprive countries of hosting int’l tournaments in case of Russia’s ban — statement",
+      "title": "ISU against depriving countries of hosting int’l tournaments in case of Russia’s ban",
       "url": "https://tass.com/sports/2234789",
       "summary": "Norway and the Netherlands earlier refused to issue entry visas to Russian speed skaters to participate in the World Cup stages",
       "published": "2026-12-14T15:36:24+00:00",
@@ -855,6 +999,22 @@
       "summary": "Russia to start fining Russian Telegram, YouTube advertisers in January Reuters",
       "published": "2026-12-14T14:53:50+00:00",
       "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "0f7f8c149984ec2a4b4e",
+      "title": "Moscow will likely escalate hybrid attacks in Europe next year, UK military chief warns - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObjNMMDVLTjdiNklCOXNOS3hHQ2l6VGxYZDNqSzN2NDg3a2h1bjBrVnpza2xQNEdnQUVHTS13eGdhXzRLNEFyUGp2eFNNbWEzSkx1XzlzdU1WaURXR0RsVnA1Z3VnQS1PN0Y3UlJURHNUVWp3V2l5cTBnYjRDbDY1eV9fWlFJczYzZ0d6Y3RVOXVaVWhxSU1FbVBCcTBYQjhXN2JoYkhIS2pJeXZRM0xwM0J1ODY?oc=5",
+      "summary": "Moscow will likely escalate hybrid attacks in Europe next year, UK military chief warns The Kyiv Independent",
+      "published": "2026-12-14T14:46:53+00:00",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
@@ -3286,24 +3446,6 @@
     },
     {
       "image": null,
-      "id": "bb98c4b26c110959da72",
-      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
-      "summary": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters",
-      "published": "2026-12-14T04:13:24+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 85,
-      "language": null,
-      "feed_mode": "search",
-      "related": [],
-      "fi_title": "Ukraina iskee takaisin taistelukentällä kärsiessään Venäjän iskuista",
-      "fi_summary": "Ukraina vastaa iskuilla taistelukentällä samalla, kun maa kärsii Venäjän tekemistä hyökkäyksistä."
-    },
-    {
-      "image": null,
       "id": "a0075b9e22eaea15451c",
       "title": "Eurooppa valmistautuu sotaan - Yle Areena",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1OT2oyVEZCZ09rcnZjTlpXM0VCSGtrVGNEUUszNlF1SXhFRFQxNW1Eb0o4cWpMQWlXSmpZb0NOTUJqNkRZbzd3?oc=5",
@@ -3491,6 +3633,22 @@
       "related": [],
       "fi_title": "Britannian armeijan komentaja varoittaa Venäjän kiihdyttävän iskuja Ukrainaan ja hybridisotaa vuonna 2027",
       "fi_summary": "Reutersin mukaan Britannian asevoimien komentaja aikoo varoittaa Venäjän aikeista tehostaa Ukrainan vastaisia hyökkäyksiä ja hybridisodankäyntiä vuoteen 2027 mennessä."
+    },
+    {
+      "image": null,
+      "id": "5410625b4f9dcddccce5",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "published": "2026-12-14T00:00:00+00:00",
+      "source": "OpenAI",
+      "category": "ai",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
     },
     {
       "image": null,
@@ -4477,6 +4635,24 @@
     },
     {
       "image": null,
+      "id": "bb98c4b26c110959da72",
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+      "summary": "Ukraine hits back on battlefield while suffering under Russian strikes Reuters",
+      "published": "2026-12-13T09:15:00+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 85,
+      "language": null,
+      "feed_mode": "search",
+      "related": [],
+      "fi_title": "Ukraina iskee takaisin taistelukentällä kärsiessään Venäjän iskuista",
+      "fi_summary": "Ukraina vastaa iskuilla taistelukentällä samalla, kun maa kärsii Venäjän tekemistä hyökkäyksistä."
+    },
+    {
+      "image": null,
       "id": "058522fb6c3e95fb874c",
       "title": "Serbia tightens security as death toll from blasts rises to 14 - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
@@ -4814,13 +4990,13 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTkZNRnQwdlBlQkpJcEdaalBSNHNFUVA4U0FhbHRSUXN4RkFOd3V0ajNENmlIN3RUTDlPZTZWNk11c09mV184VEhnZGZ1Q21GOGZCUDF1V05yWF9YdnI2OUdzTzc4aG5YMDUxaVZXN1V3SGhONGt4OW1zRkM2VDBnVThWbHFaN19ZMVBVakUtZVVfYVRrVHc?oc=5",
       "summary": "Ukraine begins designing its own nuclear fuel production plant The Kyiv Independent",
       "published": "2026-12-13T02:31:52+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 75,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": [],
       "fi_title": "Ukraina aloittaa oman ydinpolttoainetehtaan suunnittelun",
       "fi_summary": "Ukraina on aloittanut oman ydinpolttoainetta valmistavan laitoksen suunnittelutyön The Kyiv Independentin mukaan."
@@ -4878,6 +5054,22 @@
       "fi_title": "Italian entinen pääministeri Conte: Rooman tulisi lopettaa aseiden toimittaminen Ukrainalle",
       "fi_summary": "Valtiollisen median mukaan Giuseppe Conte väittää asetoimitusten lopettamisen olevan tarpeen, jotta Italia ei joutuisi vedetyksi mukaan Ukrainan konfliktiin.",
       "ai_caution": "Valtiollisen median välittämä lausunto."
+    },
+    {
+      "image": null,
+      "id": "e9f7ab861f1d42194251",
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5",
+      "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model Mistral AI",
+      "published": "2026-12-13T01:14:51+00:00",
+      "source": "Mistral AI – uutishaku",
+      "category": "ai",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
     },
     {
       "image": null,
@@ -4964,38 +5156,6 @@
     },
     {
       "image": null,
-      "id": "45c69c5c505f1cc650fd",
-      "title": "Iran Update, December 12, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMENkMGk3bVRzWExsZkJyUHJvRkRUX3JhUkdyVkFPeE1uVDR3Z0hNQk5WNE82NzB0dkFobUR2a1lsMU1ERE9xSFctV2s2Ukx6OHBWVERyVFdlUU9kLU9vSjd2VEY2VlBrVU9DWGVXd0daanhncGxsbk00Qzc0WTdMaUJWbDQxZw?oc=5",
-      "summary": "Iran Update, December 12, 2026 Institute for the Study of War",
-      "published": "2026-12-12T21:29:35+00:00",
-      "source": "ISW – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "3fe72f54b1d0067f73f3",
-      "title": "TASS receives special Runet Award for its project devoted to first man in space",
-      "url": "https://tass.com/society/2234151",
-      "summary": "The Runet Award has been presented annually since 2004 to celebrate the most outstanding companies, projects, and mobile applications in the Russian-language segment of the Internet",
-      "published": "2026-12-12T21:07:35+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "448c1ad557ea839cd771",
       "title": "Google may have paused its work with data labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -5011,134 +5171,6 @@
       "related": [],
       "fi_title": "Google on saattanut keskeyttää yhteistyön datanmerkintäyhtiö Mercorin kanssa",
       "fi_summary": "Google on mahdollisesti tauottanut työnsä Mercorin kanssa. Uutisen todetaan olevan näennäisesti erillään yhtiön Kiinan-toimintaan kohdistuvista syytöksistä."
-    },
-    {
-      "image": null,
-      "id": "eaf4e19fd7595a5b6444",
-      "title": "Russian Film Festival in Paris is important diplomatic event, says Russian embassy",
-      "url": "https://tass.com/society/2234149",
-      "summary": "Charge d'Affaires in France Alexander Zezyulin added that the festival aims to uplift spirits ahead of Christmas and New Year",
-      "published": "2026-12-12T20:47:24+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "271fdfd5ffeb7086e2ba",
-      "title": "'As soon as they have peace, I'll go' — Trump responds to Zelensky invitation to visit Ukraine - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRE9iazBlamM4RVdxbVJOeFpObWR1Q1lhT0hJNGFZTTdvWGx0VllRZ3pwclFIT0tkR0VkVTJ0dXFvbXFfRmlkNU1ZdkgtTWhTZjdycXMwb2NuRXJZQ2k5RFUyTzh4UnhwREpjWWlqRjRaLWZXMVpicDBXMVRTYmhfSkhmZkNuZHB6S1pPUFdBWTBfbnFtUjJlcUFJQlRqc3Q2cG9zRDlxWTRYMmZRVnNUcks1elVHbm1T?oc=5",
-      "summary": "'As soon as they have peace, I'll go' — Trump responds to Zelensky invitation to visit Ukraine The Kyiv Independent",
-      "published": "2026-12-12T20:36:55+00:00",
-      "source": "Kyiv Independent – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "b3a21ffdd4d6e43a0609",
-      "title": "Initiative for New Year truce confirms Russia’s readiness to end conflict — expert",
-      "url": "https://tass.com/world/2234147",
-      "summary": "Dieter Reinisch added that \"even if it is only for a short term,\" the initiative should be welcomed from a humanitarian perspective",
-      "published": "2026-12-12T20:22:59+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "7336a523339b9d2d9fa5",
-      "title": "Twelve injured in Ukrainian drone attack on Valuyki District of Belgorod Region",
-      "url": "https://tass.com/emergencies/2234145",
-      "summary": "One woman and one child are in serious condition",
-      "published": "2026-12-12T20:08:58+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "8724cb2b9fe3988ed9be",
-      "title": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026 - The White House (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2xTVTVWV1E5eHBIMlFMejQtTGk3NkR5M29fMWFKR0VRX2V1ZlpNSGx6R0tJd1pqbjF2aWx5Y0trOU1JLWVjajhSaTJfUlA1NElFOVZIdjRyWE5WblpYajFXNEdPM1MxZVhpYUtNVmoyaXNPd2E0MVlYamFCTk5uUUs4X3pqM3htblZmUHIzaUV5MjExM2dNZTZ3bF9YbTc5S1R3QzdyWlJGQ0pDY29lQ19BdHQ5dk82?oc=5",
-      "summary": "President Trump Gaggles with Press Upon Departure from the White House, Dec. 12, 2026 The White House (.gov)",
-      "published": "2026-12-12T20:00:41+00:00",
-      "source": "Yhdysvaltain hallinto – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "1966c1c6a139636c30dd",
-      "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
-      "summary": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 Reuters",
-      "published": "2026-12-12T19:42:57+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "35101fb11b8f873c5895",
-      "title": "Dmitriev to participate in G20 summit events as part of Russian delegation",
-      "url": "https://tass.com/politics/2234143",
-      "summary": "It will be led by Foreign Minister Sergey Lavrov",
-      "published": "2026-12-12T19:28:42+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "aacd0bd56aab8fff2b0a",
-      "title": "Russian ambassador does not rule out Moldova could be drawn into conflict with Russia",
-      "url": "https://tass.com/politics/2234141",
-      "summary": "Oleg Ozerov commented on a statement from the diplomatic mission that warned of the risk of provocations",
-      "published": "2026-12-12T19:21:25+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     },
     {
       "image": null,
@@ -7645,38 +7677,6 @@
       "related": [],
       "fi_title": "EgoExoWM: Toimijan ja ympäristön erottelu maailmamalleissa",
       "fi_summary": "Tutkimus esittelee EgoExoWM-maailmamallin, joka oppii järjestelmien dynamiikkaa erottelemalla toimijan ja ympäristön havainnoista."
-    },
-    {
-      "image": null,
-      "id": "fc8be3b3998fd0308377",
-      "title": "HARP: Hindsight Reflection Autonomously Improves Robot Policies",
-      "url": "https://arxiv.org/abs/2612.13865",
-      "summary": "arXiv:2612.13865v1 Announce Type: new Abstract: Real-world robot policies must operate in unseen settings and perform tasks beyond the support of their training data. While scaling up pretraining has enabled broadly capable robot policies, learning autonomously from experience allows policies to continually improve as they encounter new scenarios. A central challenge to achieving this is incorporating prior knowledge into the learning process, al",
-      "published": "2026-12-10T05:00:00+00:00",
-      "source": "arXiv – robotiikka",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": "robots",
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "aca9324069f97c062ae0",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "published": "2026-12-10T02:00:00+00:00",
-      "source": "TechCrunch – AI",
-      "category": "ai",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7687,8 +7687,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7698,8 +7698,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7709,8 +7709,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7720,8 +7720,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7731,8 +7731,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7742,8 +7742,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7753,8 +7753,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7764,8 +7764,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7775,31 +7775,30 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 23,
+      "count": 25,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
       "last_success": "2026-12-14T18:01:23.224557+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Reuters – uutishaku",
@@ -7808,8 +7807,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7819,8 +7818,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7830,19 +7829,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T17:01:20.735186+00:00",
-      "failures": 2
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7851,8 +7851,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7862,8 +7862,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7873,8 +7873,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7884,29 +7884,31 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T17:30:57.093085+00:00",
-      "failures": 1
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
+      "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T17:30:57.093085+00:00",
-      "failures": 1
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
+      "failures": 0
     },
     {
       "name": "NATO – uutishaku",
@@ -7915,8 +7917,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7926,8 +7928,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7937,8 +7939,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7948,8 +7950,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7959,19 +7961,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T17:30:57.093085+00:00",
-      "failures": 1
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
+      "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
@@ -7980,8 +7983,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -7991,8 +7994,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -8002,8 +8005,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -8012,9 +8015,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
       "last_success": "2026-12-14T16:01:29.749637+00:00",
-      "failures": 4
+      "failures": 5
     },
     {
       "name": "arXiv – tekoäly",
@@ -8023,8 +8026,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -8034,8 +8037,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -8045,8 +8048,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -8056,19 +8059,20 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T17:30:57.093085+00:00",
-      "failures": 1
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
+      "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
@@ -8077,8 +8081,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -8088,8 +8092,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     },
     {
@@ -8099,18 +8103,14 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-14T18:01:23.224557+00:00",
-      "last_success": "2026-12-14T18:01:23.224557+00:00",
+      "checked": "2026-12-14T18:31:12.928710+00:00",
+      "last_success": "2026-12-14T18:31:12.928710+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Google DeepMind",
-    "BOFIT – uutishaku",
-    "Suomen viranomaiset – uutishaku",
-    "Microsoft AI – uutishaku",
-    "The Robot Report",
-    "Blue Origin – uutishaku"
+    "Yle – uutishaku",
+    "The Robot Report"
   ],
   "ai_usage": {
     "day": "2026-12-14",
