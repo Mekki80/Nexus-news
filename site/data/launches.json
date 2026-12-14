@@ -1,36 +1,11 @@
 {
-  "updated": "2026-12-14T17:30:51.457748+00:00",
-  "last_attempt": "2026-12-14T19:30:48.768061+00:00",
+  "updated": "2026-12-14T20:00:57.624470+00:00",
+  "last_attempt": "2026-12-14T20:00:57.624470+00:00",
   "errors": [
-    "world: TimeoutError"
+    "Andoya: TimeoutError",
+    "Esrange: TimeoutError"
   ],
   "upcoming": [
-    {
-      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-      "name": "HASTE | Blizzard",
-      "net": "2026-12-15T17:30:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-15T17:30:00Z",
-      "window_end": "2026-12-15T23:15:00Z",
-      "updated": "2026-12-13T19:21:41Z",
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-      "location": "Wallops Flight Facility, Virginia, USA",
-      "europe": false,
-      "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json",
-      "change": {
-        "previous_net": "2026-12-14T17:30:00Z",
-        "previous_precision": "Hour",
-        "previous_window_start": "2026-12-14T17:30:00Z",
-        "previous_window_end": "2026-12-14T23:15:00Z",
-        "detected": "2026-12-13T19:30:48.901653+00:00"
-      }
-    },
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
       "name": "Kinetica 1 | Unknown Payload",
@@ -55,6 +30,32 @@
         "previous_window_start": "2026-12-15T03:11:00Z",
         "previous_window_end": "2026-12-15T04:26:00Z",
         "detected": "2026-12-14T03:30:55.029834+00:00"
+      }
+    },
+    {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Blizzard",
+      "net": "2026-12-16T17:30:00Z",
+      "precision": "Hour",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-16T17:30:00Z",
+      "window_end": "2026-12-16T23:15:00Z",
+      "updated": "2026-12-14T19:29:37Z",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+      "location": "Wallops Flight Facility, Virginia, USA",
+      "europe": false,
+      "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json",
+      "change": {
+        "previous_net": "2026-12-15T17:30:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-15T17:30:00Z",
+        "previous_window_end": "2026-12-15T23:15:00Z",
+        "detected": "2026-12-14T20:00:57.624470+00:00"
       }
     },
     {
@@ -174,6 +175,32 @@
       }
     },
     {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-20T21:00:00Z",
+      "precision": "Minute",
+      "status": 8,
+      "status_name": "To Be Confirmed",
+      "window_start": "2026-12-20T21:00:00Z",
+      "window_end": "2026-12-20T22:15:00Z",
+      "updated": "2026-12-14T19:23:08Z",
+      "provider": "SpaceX",
+      "rocket": "Starship V3",
+      "pad": "Orbital Launch Pad 2",
+      "location": "SpaceX Starbase, TX, USA",
+      "europe": false,
+      "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Month",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-14T20:00:57.624470+00:00"
+      }
+    },
+    {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group TBD?",
       "net": "2026-12-20T23:00:00Z",
@@ -243,25 +270,6 @@
         "previous_window_end": "2026-12-23T00:00:00Z",
         "detected": "2026-12-14T07:01:06.548234+00:00"
       }
-    },
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-12-03T20:17:55Z",
-      "provider": "SpaceX",
-      "rocket": "Starship V3",
-      "pad": "Orbital Launch Pad 2",
-      "location": "SpaceX Starbase, TX, USA",
-      "europe": false,
-      "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
     },
     {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -2501,7 +2509,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-12-14T11:45:00Z",
         "window_end": "2026-12-14T14:35:00Z",
-        "updated": "2026-12-14T16:23:12Z",
+        "updated": "2026-12-14T19:28:56Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Rocket Lab Launch Complex 1A",
@@ -2510,25 +2518,6 @@
         "mission": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
-      },
-      {
-        "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-        "name": "HASTE | Blizzard",
-        "net": "2026-12-15T17:30:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-15T17:30:00Z",
-        "window_end": "2026-12-15T23:15:00Z",
-        "updated": "2026-12-13T19:21:41Z",
-        "provider": "Rocket Lab",
-        "rocket": "Electron",
-        "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-        "location": "Wallops Flight Facility, Virginia, USA",
-        "europe": false,
-        "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
       },
       {
         "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -2548,6 +2537,25 @@
         "mission": "Details TBD.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
+      },
+      {
+        "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+        "name": "HASTE | Blizzard",
+        "net": "2026-12-16T17:30:00Z",
+        "precision": "Hour",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-16T17:30:00Z",
+        "window_end": "2026-12-16T23:15:00Z",
+        "updated": "2026-12-14T19:29:37Z",
+        "provider": "Rocket Lab",
+        "rocket": "Electron",
+        "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "europe": false,
+        "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
       },
       {
         "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -2645,6 +2653,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
       },
       {
+        "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+        "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+        "net": "2026-12-20T21:00:00Z",
+        "precision": "Minute",
+        "status": 8,
+        "status_name": "To Be Confirmed",
+        "window_start": "2026-12-20T21:00:00Z",
+        "window_end": "2026-12-20T22:15:00Z",
+        "updated": "2026-12-14T19:23:08Z",
+        "provider": "SpaceX",
+        "rocket": "Starship V3",
+        "pad": "Orbital Launch Pad 2",
+        "location": "SpaceX Starbase, TX, USA",
+        "europe": false,
+        "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
+      },
+      {
         "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
         "name": "Long March 8A | SatNet LEO Group TBD?",
         "net": "2026-12-20T23:00:00Z",
@@ -2700,25 +2727,6 @@
         "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
-      },
-      {
-        "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-        "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-12-03T20:17:55Z",
-        "provider": "SpaceX",
-        "rocket": "Starship V3",
-        "pad": "Orbital Launch Pad 2",
-        "location": "SpaceX Starbase, TX, USA",
-        "europe": false,
-        "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
       },
       {
         "id": "c5783e2b-d458-4b99-9936-4043c236190b",
