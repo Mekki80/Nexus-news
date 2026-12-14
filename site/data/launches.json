@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-14T03:30:55.029834+00:00",
-  "last_attempt": "2026-12-14T04:01:02.478848+00:00",
-  "errors": [
-    "world: TimeoutError"
-  ],
+  "updated": "2026-12-14T04:30:50.287241+00:00",
+  "last_attempt": "2026-12-14T04:30:50.287241+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -14,7 +12,7 @@
       "status_name": "Go for Launch",
       "window_start": "2026-12-14T07:18:00Z",
       "window_end": "2026-12-14T07:48:00Z",
-      "updated": "2026-12-07T13:29:34Z",
+      "updated": "2026-12-14T04:21:58Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 12",
       "pad": "Commercial LC-2",
@@ -2490,11 +2488,11 @@
         "name": "Falcon 9 Block 5 | USSF-321",
         "net": "2026-12-14T02:10:58Z",
         "precision": "Second",
-        "status": 6,
-        "status_name": "Launch in Flight",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-14T00:11:00Z",
         "window_end": "2026-12-14T04:11:00Z",
-        "updated": "2026-12-14T02:30:51Z",
+        "updated": "2026-12-14T03:56:16Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -2513,7 +2511,7 @@
         "status_name": "Go for Launch",
         "window_start": "2026-12-14T07:18:00Z",
         "window_end": "2026-12-14T07:48:00Z",
-        "updated": "2026-12-07T13:29:34Z",
+        "updated": "2026-12-14T04:21:58Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 12",
         "pad": "Commercial LC-2",
