@@ -1,7 +1,9 @@
 {
-  "updated": "2026-12-15T00:31:06.208013+00:00",
-  "last_attempt": "2026-12-15T00:31:06.208013+00:00",
-  "errors": [],
+  "updated": "2026-12-15T01:01:04.090106+00:00",
+  "last_attempt": "2026-12-15T01:01:04.090106+00:00",
+  "errors": [
+    "Andoya: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -90,7 +92,7 @@
       "status_name": "Go for Launch",
       "window_start": "2026-12-18T00:36:00Z",
       "window_end": "2026-12-18T00:36:00Z",
-      "updated": "2026-12-14T10:22:57Z",
+      "updated": "2026-12-15T00:36:06Z",
       "provider": "Arianespace",
       "rocket": "Ariane 62",
       "pad": "Ariane Launch Area 4",
@@ -2582,7 +2584,7 @@
         "status_name": "Go for Launch",
         "window_start": "2026-12-18T00:36:00Z",
         "window_end": "2026-12-18T00:36:00Z",
-        "updated": "2026-12-14T10:22:57Z",
+        "updated": "2026-12-15T00:36:06Z",
         "provider": "Arianespace",
         "rocket": "Ariane 62",
         "pad": "Ariane Launch Area 4",
