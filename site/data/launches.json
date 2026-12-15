@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T07:31:03.081798+00:00",
-  "last_attempt": "2026-12-15T07:31:03.081798+00:00",
+  "updated": "2026-12-15T08:01:02.445351+00:00",
+  "last_attempt": "2026-12-15T08:01:02.445351+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -343,25 +343,6 @@
       "mission": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
-    },
-    {
-      "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
-      "name": "Electron | iQPS Launch 11",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Year",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2025-10-08T03:26:48Z",
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "pad": "Unknown Pad",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "europe": false,
-      "mission": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f9a8c9f6-5dc4-4e83-9876-2a51140ec806/?format=json"
     },
     {
       "id": "8d2a11e2-51e3-4841-a616-d41589373025",
@@ -1955,6 +1936,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
     },
     {
+      "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
+      "name": "Falcon Heavy | WGS-12 (USSF-206)",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Fiscal Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2025-10-04T17:46:23Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon Heavy",
+      "pad": "Launch Complex 39A",
+      "location": "Kennedy Space Center, FL, USA",
+      "europe": false,
+      "mission": "Twelfth Wideband Global SATCOM (WGS) encrypted military communication satellite",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2800,25 +2800,6 @@
         "mission": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
-      },
-      {
-        "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
-        "name": "Electron | iQPS Launch 11",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Year",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2025-10-08T03:26:48Z",
-        "provider": "Rocket Lab",
-        "rocket": "Electron",
-        "pad": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "europe": false,
-        "mission": "Synthetic aperture radar Earth observation satellite for Japanese Earth imaging company iQPS.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/f9a8c9f6-5dc4-4e83-9876-2a51140ec806/?format=json"
       },
       {
         "id": "8d2a11e2-51e3-4841-a616-d41589373025",
@@ -4396,6 +4377,25 @@
         "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
+      },
+      {
+        "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
+        "name": "Falcon Heavy | WGS-12 (USSF-206)",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Fiscal Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2025-10-04T17:46:23Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon Heavy",
+        "pad": "Launch Complex 39A",
+        "location": "Kennedy Space Center, FL, USA",
+        "europe": false,
+        "mission": "Twelfth Wideband Global SATCOM (WGS) encrypted military communication satellite",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/?format=json"
       }
     ],
     "history": [
