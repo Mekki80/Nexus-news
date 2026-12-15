@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T02:01:12.667251+00:00",
-  "last_attempt": "2026-12-15T02:01:12.667251+00:00",
+  "updated": "2026-12-15T02:31:03.441727+00:00",
+  "last_attempt": "2026-12-15T02:31:03.441727+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -1917,6 +1917,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
     },
     {
+      "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
+      "name": "Falcon Heavy | NROL-86",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Fiscal Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2025-10-04T17:45:36Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon Heavy",
+      "pad": "Launch Complex 39A",
+      "location": "Kennedy Space Center, FL, USA",
+      "europe": false,
+      "mission": "Classified payload for the US National Reconnaissance Office",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2459,25 +2478,6 @@
   ],
   "snapshots": {
     "world": [
-      {
-        "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
-        "name": "Falcon 9 Block 5 | USSF-321",
-        "net": "2026-12-14T02:10:58Z",
-        "precision": "Second",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-14T00:11:00Z",
-        "window_end": "2026-12-14T04:11:00Z",
-        "updated": "2026-12-14T22:32:12Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json"
-      },
       {
         "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
         "name": "Long March 12 | SatNet LEO Group 31",
@@ -4358,6 +4358,25 @@
         "mission": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
+      },
+      {
+        "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
+        "name": "Falcon Heavy | NROL-86",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Fiscal Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2025-10-04T17:45:36Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon Heavy",
+        "pad": "Launch Complex 39A",
+        "location": "Kennedy Space Center, FL, USA",
+        "europe": false,
+        "mission": "Classified payload for the US National Reconnaissance Office",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
       }
     ],
     "history": [
