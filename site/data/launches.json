@@ -1,13 +1,8 @@
 {
-  "updated": "2026-12-15T16:01:10.269841+00:00",
-  "last_attempt": "2026-12-15T17:30:49.812487+00:00",
+  "updated": "2026-12-15T18:00:57.657335+00:00",
+  "last_attempt": "2026-12-15T18:00:57.657335+00:00",
   "errors": [
-    "world: TimeoutError",
-    "history: TimeoutError",
-    "Andoya: TimeoutError",
-    "SaxaVord: TimeoutError",
-    "Esrange: TimeoutError",
-    "Santa Maria: TimeoutError"
+    "Andoya: TimeoutError"
   ],
   "upcoming": [
     {
@@ -187,7 +182,7 @@
       "status_name": "To Be Confirmed",
       "window_start": "2026-12-20T21:00:00Z",
       "window_end": "2026-12-20T22:15:00Z",
-      "updated": "2026-12-14T19:23:08Z",
+      "updated": "2026-12-15T17:29:55Z",
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "pad": "Orbital Launch Pad 2",
@@ -2665,7 +2660,7 @@
         "status_name": "To Be Confirmed",
         "window_start": "2026-12-20T21:00:00Z",
         "window_end": "2026-12-20T22:15:00Z",
-        "updated": "2026-12-14T19:23:08Z",
+        "updated": "2026-12-15T17:29:55Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
