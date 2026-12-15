@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T07:01:03.690254+00:00",
-  "last_attempt": "2026-12-15T07:01:03.690254+00:00",
+  "updated": "2026-12-15T07:31:03.081798+00:00",
+  "last_attempt": "2026-12-15T07:31:03.081798+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -1936,6 +1936,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
     },
     {
+      "id": "13db71e3-2f7e-4a95-8d51-b096bac36e74",
+      "name": "PSLV-CA | ISSA-J1",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Quarter 2",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2025-09-12T14:44:44Z",
+      "provider": "Indian Space Research Organization",
+      "rocket": "PSLV-CA",
+      "pad": "Unknown Pad",
+      "location": "Satish Dhawan Space Centre, India",
+      "europe": false,
+      "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2478,25 +2497,6 @@
   ],
   "snapshots": {
     "world": [
-      {
-        "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-        "name": "Long March 12 | SatNet LEO Group 31",
-        "net": "2026-12-14T07:25:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-14T07:18:00Z",
-        "window_end": "2026-12-14T07:48:00Z",
-        "updated": "2026-12-14T22:32:13Z",
-        "provider": "China Aerospace Science and Technology Corporation",
-        "rocket": "Long March 12",
-        "pad": "Commercial LC-2",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "europe": false,
-        "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
-      },
       {
         "id": "548df42c-ae26-4cc9-921a-f0042941911a",
         "name": "Electron | Insight In Shining Armor (BlackSky Gen-3 6)",
@@ -4377,6 +4377,25 @@
         "mission": "Classified payload for the US National Reconnaissance Office",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
+      },
+      {
+        "id": "13db71e3-2f7e-4a95-8d51-b096bac36e74",
+        "name": "PSLV-CA | ISSA-J1",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Quarter 2",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2025-09-12T14:44:44Z",
+        "provider": "Indian Space Research Organization",
+        "rocket": "PSLV-CA",
+        "pad": "Unknown Pad",
+        "location": "Satish Dhawan Space Centre, India",
+        "europe": false,
+        "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
       }
     ],
     "history": [
