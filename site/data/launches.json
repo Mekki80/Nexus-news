@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T09:30:48.257755+00:00",
-  "last_attempt": "2026-12-15T10:30:46.815138+00:00",
+  "updated": "2026-12-15T11:01:00.103395+00:00",
+  "last_attempt": "2026-12-15T11:01:00.103395+00:00",
   "errors": [
-    "world: TimeoutError"
+    "Santa Maria: TimeoutError"
   ],
   "upcoming": [
     {
@@ -249,17 +249,17 @@
       "name": "Vega-C | IRIDE 1",
       "net": "2026-12-23T09:44:00Z",
       "precision": "Minute",
-      "status": 8,
-      "status_name": "To Be Confirmed",
+      "status": 1,
+      "status_name": "Go for Launch",
       "window_start": "2026-12-23T09:44:00Z",
       "window_end": "2026-12-23T09:44:00Z",
-      "updated": "2026-12-14T06:59:06Z",
+      "updated": "2026-12-15T10:08:52Z",
       "provider": "Avio S.p.A",
       "rocket": "Vega-C",
       "pad": "Ariane Launch Area 1 (ELV)",
       "location": "Guiana Space Centre, French Guiana",
       "europe": false,
-      "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+      "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
       "change": {
@@ -2713,17 +2713,17 @@
         "name": "Vega-C | IRIDE 1",
         "net": "2026-12-23T09:44:00Z",
         "precision": "Minute",
-        "status": 8,
-        "status_name": "To Be Confirmed",
+        "status": 1,
+        "status_name": "Go for Launch",
         "window_start": "2026-12-23T09:44:00Z",
         "window_end": "2026-12-23T09:44:00Z",
-        "updated": "2026-12-14T06:59:06Z",
+        "updated": "2026-12-15T10:08:52Z",
         "provider": "Avio S.p.A",
         "rocket": "Vega-C",
         "pad": "Ariane Launch Area 1 (ELV)",
         "location": "Guiana Space Centre, French Guiana",
         "europe": false,
-        "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six satellites onboard.",
+        "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
       },
