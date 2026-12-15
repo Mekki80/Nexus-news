@@ -1,7 +1,9 @@
 {
   "updated": "2026-12-15T14:30:50.689618+00:00",
-  "last_attempt": "2026-12-15T14:30:50.689618+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-15T15:01:02.172843+00:00",
+  "errors": [
+    "world: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -2408,7 +2410,7 @@
       "status_name": "Launch Successful",
       "window_start": "2026-11-29T15:47:23Z",
       "window_end": "2026-11-29T15:47:23Z",
-      "updated": "2026-12-14T15:19:09Z",
+      "updated": "2026-12-15T14:53:53Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 40",
@@ -2503,7 +2505,7 @@
       "status_name": "Launch Successful",
       "window_start": "2026-11-25T00:08:00Z",
       "window_end": "2026-11-25T00:48:00Z",
-      "updated": "2026-12-14T15:19:09Z",
+      "updated": "2026-12-15T14:53:53Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 2F/G",
       "pad": "Launch Area 91 (SLS-1 / 921)",
@@ -4693,7 +4695,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-11-29T15:47:23Z",
         "window_end": "2026-11-29T15:47:23Z",
-        "updated": "2026-12-14T15:19:09Z",
+        "updated": "2026-12-15T14:53:53Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 40",
@@ -4788,7 +4790,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-11-25T00:08:00Z",
         "window_end": "2026-11-25T00:48:00Z",
-        "updated": "2026-12-14T15:19:09Z",
+        "updated": "2026-12-15T14:53:53Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 2F/G",
         "pad": "Launch Area 91 (SLS-1 / 921)",
