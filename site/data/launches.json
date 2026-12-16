@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-16T21:30:55.228505+00:00",
-  "last_attempt": "2026-12-16T22:00:56.857564+00:00",
-  "errors": [
-    "world: TimeoutError",
-    "SaxaVord: TimeoutError"
-  ],
+  "updated": "2026-12-16T22:22:26.295565+00:00",
+  "last_attempt": "2026-12-16T22:22:26.295565+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -15,7 +12,7 @@
       "status_name": "Go for Launch",
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
-      "updated": "2026-12-16T20:48:43Z",
+      "updated": "2026-12-16T22:22:23Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -2510,13 +2507,13 @@
       {
         "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
         "name": "HASTE | Blizzard",
-        "net": "2026-12-16T20:40:00Z",
+        "net": "2026-12-16T20:39:00Z",
         "precision": "Minute",
-        "status": 6,
-        "status_name": "Launch in Flight",
+        "status": 9,
+        "status_name": "Payload Deployed",
         "window_start": "2026-12-16T17:30:00Z",
         "window_end": "2026-12-16T23:15:00Z",
-        "updated": "2026-12-16T21:11:13Z",
+        "updated": "2026-12-16T21:46:45Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
@@ -2535,7 +2532,7 @@
         "status_name": "Go for Launch",
         "window_start": "2026-12-17T02:21:00Z",
         "window_end": "2026-12-17T06:21:00Z",
-        "updated": "2026-12-16T20:48:43Z",
+        "updated": "2026-12-16T22:22:23Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",

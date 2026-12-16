@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-16T22:01:19.304124+00:00",
-  "last_attempt": "2026-12-16T22:01:19.304124+00:00",
-  "trigger": "workflow_dispatch",
+  "updated": "2026-12-16T22:22:28.660022+00:00",
+  "last_attempt": "2026-12-16T22:22:28.660022+00:00",
+  "trigger": "schedule",
   "items": [
+    {
+      "image": null,
+      "id": "e57a95f641fc60f9c37a",
+      "title": "USSF-491 Mission - SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
+      "summary": "USSF-491 Mission SpaceX",
+      "published": "2026-12-16T22:11:07+00:00",
+      "source": "SpaceX – uutishaku",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
     {
       "image": null,
       "id": "3c21eefd68205009f49c",
@@ -17,6 +33,41 @@
       "score": 70,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "d4dddbd6d95cde1aedfc",
+      "title": "European Council, 16 December 2026 - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jT2dXekQwMHdOdjlVSjZDeGNGcHJvVFBha1ZHVGJrODVSdDFsNi1PMXNoWDh5Y21rZ0duZlZmaXRtOUxtYWhUSGtfZkhjOGVQeE81d0N2aHQ2d2hsQnV0Ulkxa2dYRjVuQUVuQWI5czYxT3ZLWnVEUUZrNUo?oc=5",
+      "summary": "European Council, 16 December 2026 Council, European Union",
+      "published": "2026-12-16T21:50:21+00:00",
+      "source": "EU – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 40,
+      "language": null,
+      "feed_mode": "search",
+      "related": [],
+      "fi_title": "Eurooppa-neuvoston kokous 16. joulukuuta",
+      "fi_summary": "Eurooppa-neuvoston virallinen merkintä koskien 16. joulukuuta järjestettävää kokousta.",
+      "ai_caution": "Lähdetiedoissa esiintyy tulevaisuuteen viittaava vuosiluku 2026 ilman lisäkontekstia."
+    },
+    {
+      "image": null,
+      "id": "64b49af0916b436691cc",
+      "title": "Pablo Hernández de Cos appointed President of the European Central Bank - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb3hWcWgwUG9nZGVRQTZraURnSmNxT2ZoUkp2enoxMmlIWVRIN09MUUxlVHY2UElzUUszd2FSbXdOR2dBaUJQd0ZuWE43b2hlNzZ0VmdaMjNFeHMyUVdPcTlFUzVFaGNZcEdyNU5rcFFXNXhCaHhkYk5tQ1AzdmQ5VXpVbEtRd3drVGl6YlVyY3NKZzk0UkR4cFNWMXZaLUxOSVhhS2lCU1Q5dTg5VnRwYndLaXZTNW1faFJuZmpaUG5qNVdoQ0tJaW5vd2dxdGYzS0pidmJB?oc=5",
+      "summary": "Pablo Hernández de Cos appointed President of the European Central Bank Council, European Union",
+      "published": "2026-12-16T21:45:55+00:00",
+      "source": "EU – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -277,6 +328,22 @@
     },
     {
       "image": null,
+      "id": "dd2a682565b46cd0f5bc",
+      "title": "Joint press release following the EU-India Leaders' meeting - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLU54SDVYdS1QWWl4ZWxkX3JSZndheUZob0MwcTd3NUFIcmVCcHhTbHNrMXhhTXE1OENjdkpSeWZsdFBSeGh0cjQ4dWdEYUJlM1RfOEhjakN2ZlU0dXA3VnFNVHlkLWlxU212OVY3ZW1KeEdMLVRHNjZKRUI1RXpHQ3FJMmM1MlJlY3B2Y05RTDA2ZDVGdzFMWUJ1LTRmWHdIWUJpcUVBZzM4N0R0ZFA0aHpLSFI5aFNYSUFqY1dQdUhnMEtk?oc=5",
+      "summary": "Joint press release following the EU-India Leaders' meeting Council, European Union",
+      "published": "2026-12-16T20:10:51+00:00",
+      "source": "EU – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "f2fa605e58ec3ccf4577",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -338,25 +405,6 @@
       "language": null,
       "feed_mode": "search",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "d4dddbd6d95cde1aedfc",
-      "title": "European Council, 16 December 2026 - Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jT2dXekQwMHdOdjlVSjZDeGNGcHJvVFBha1ZHVGJrODVSdDFsNi1PMXNoWDh5Y21rZ0duZlZmaXRtOUxtYWhUSGtfZkhjOGVQeE81d0N2aHQ2d2hsQnV0Ulkxa2dYRjVuQUVuQWI5czYxT3ZLWnVEUUZrNUo?oc=5",
-      "summary": "European Council, 16 December 2026 Council, European Union",
-      "published": "2026-12-16T19:52:33+00:00",
-      "source": "EU – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 40,
-      "language": null,
-      "feed_mode": "search",
-      "related": [],
-      "fi_title": "Eurooppa-neuvoston kokous 16. joulukuuta",
-      "fi_summary": "Eurooppa-neuvoston virallinen merkintä koskien 16. joulukuuta järjestettävää kokousta.",
-      "ai_caution": "Lähdetiedoissa esiintyy tulevaisuuteen viittaava vuosiluku 2026 ilman lisäkontekstia."
     },
     {
       "image": null,
@@ -932,6 +980,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "a782c4a1ba35b4524fcd",
+      "title": "What kind of investment does Ukraine need to avoid? - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOXBPMVdQdGtQbWhOejNONUdkNzg5UjFRbnhaQXhBMy1nNmpBQ1c5UVE1RS1MSjNabE92LTV0Q1k2SS1ZamFKY1QxYk9oalBoUTNINlh2VzMzQ3NjUk81TzMwM0hFSDFrSE5BaFV6SEkxb2hJT1VzSWpKZGZyMjhFQnhHVUpqZw?oc=5",
+      "summary": "What kind of investment does Ukraine need to avoid? The Kyiv Independent",
+      "published": "2026-12-16T17:13:02+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -2324,6 +2388,22 @@
       "related": [],
       "fi_title": "G20-kokouksen antia: Voitto Venäjälle, lämmin vastaanotto Xille ja vähän edistystä tekoälyssä",
       "fi_summary": "Reutersin mukaan G20-kokouksen keskeisiksi tuloksiksi nousivat Venäjän voitto, Kiinan presidentti Xin saama lämmin vastaanotto ja vähäinen edistys tekoälyasioissa."
+    },
+    {
+      "image": null,
+      "id": "7862ed7337c702931af8",
+      "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
+      "summary": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war Reuters",
+      "published": "2026-12-16T12:15:23+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
     },
     {
       "image": null,
@@ -4894,6 +4974,22 @@
     },
     {
       "image": null,
+      "id": "344e90fb05d9b3f6d115",
+      "title": "December 2026 - Council of EU - Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGFiZG9NMFhqVlNDVmlxZEo3a0pCTE5DTk1nanV4TzVLUFdoMjZPTHVrWHlVcGV4SjBiQWxxajh5OG51M0dFZTdla2NLRG1fS2RCQjdwbGlRNWZOZWd5dUJZRVNsUVVDWDFJZWVTZVJJTXJETGFoSVlMY0cwS0xRXzdaRWVQcWU3Z3p3?oc=5",
+      "summary": "December 2026 Council of EU - Newsroom",
+      "published": "2026-12-15T22:24:53+00:00",
+      "source": "EU – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "8e6b7676a97e773a4617",
       "title": "Dialogue on further prisoner exchanges ongoing between Russia, Ukraine — Kremlin",
       "url": "https://tass.com/politics/2235845",
@@ -5224,22 +5320,6 @@
     },
     {
       "image": null,
-      "id": "7862ed7337c702931af8",
-      "title": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHFIRElraVBzOFRBeG5DNmdZNUZKeS1ScEhTaXB6N05lanN5ZXBncW52R1RoWTNOZmw0SUhDWEFSRUlHOHA3dk52NkRPYW5wUXVDSF9tcUx5XzNpd3FWTzF6M3kyQkdGYlpDNkNhTFRHSG1mNXlqRGQ5MmppaDAxbmZwTFpPRk9uYzgyTEJVTEVKM09JdE4yWnJyQWRLZUZ4NEU5bGVqVm9hQQ?oc=5",
-      "summary": "EXCLUSIVE: Zelenskiy says he would step down if it meant Russia would end the war Reuters",
-      "published": "2026-12-15T20:36:00+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "520da783f1f02bbdf640",
       "title": "Will a cuter robot get physical AI into homes faster?",
       "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
@@ -5368,54 +5448,6 @@
     },
     {
       "image": null,
-      "id": "852b470ddaedce90c38c",
-      "title": "Russia, China agree to expedite agreements on new energy projects",
-      "url": "https://tass.com/economy/2235749",
-      "summary": "Russian Energy Minister Sergey Tsivilyov met with Wang Hongzhi, head of China’s National Energy Administration, with the sides agreeing to expedite efforts to reach agreements on a number of new projects and facilitate an increase in energy supplies",
-      "published": "2026-12-15T20:01:00+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "a31da3be0964e1661b95",
-      "title": "Ukraine and Russia swap 500 POWs each in first day of major exchange - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
-      "summary": "Ukraine and Russia swap 500 POWs each in first day of major exchange Reuters",
-      "published": "2026-12-15T19:58:41+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1797364697/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says",
-      "id": "2c9bdc730c4146fb2483",
-      "title": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
-      "url": "https://meduza.io/en/news/2026/12/15/death-toll-from-ukraine-s-strike-on-the-russian-port-city-of-taganrog-rises-to-17-rostov-governor-yury-slyusar-says",
-      "summary": "A person injured in the Ukrainian strike on Taganrog has died at Moscow’s Sklifosovsky Research Institute of Emergency Medicine, said Yury Slyusar, the governor of Russia’s Rostov region.",
-      "published": "2026-12-15T19:58:17+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "e21ede455f0f09f137c0",
       "title": "AI agents are running into a busywork problem",
       "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
@@ -5423,22 +5455,6 @@
       "published": "2026-12-15T19:48:51+00:00",
       "source": "TechCrunch – AI",
       "category": "ai",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1797363416/en/news/2026/12/15/british-military-has-drawn-up-two-plans-in-event-of-russian-attack",
-      "id": "2647797c1819d762556e",
-      "title": "British military has drawn up two plans ‘in event of Russian attack’",
-      "url": "https://meduza.io/en/news/2026/12/15/british-military-has-drawn-up-two-plans-in-event-of-russian-attack",
-      "summary": "Britain has drawn up two new plans for a possible war with Russia, according to Richard Knighton, the country’s chief of the defense staff.",
-      "published": "2026-12-15T19:36:56+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
@@ -7599,22 +7615,6 @@
     },
     {
       "image": null,
-      "id": "e57a95f641fc60f9c37a",
-      "title": "USSF-491 Mission - SpaceX",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SjRORzdXVjNwcktGV244UEduUXA2OS04cHd5UU9teW9XUHM4b19EdnBYeHZaUF93UTJ4TWpwcmdSQ2VVbUozcWNHdHl2V3pj?oc=5",
-      "summary": "USSF-491 Mission SpaceX",
-      "published": "2026-12-12T06:20:53+00:00",
-      "source": "SpaceX – uutishaku",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "77186fd4df631e6162a0",
       "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
       "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
@@ -7640,8 +7640,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7651,8 +7651,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7662,8 +7662,8 @@
       "count": 9,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7673,8 +7673,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7684,8 +7684,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7695,8 +7695,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7706,8 +7706,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7717,8 +7717,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7728,8 +7728,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7739,8 +7739,8 @@
       "count": 23,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7750,8 +7750,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7761,19 +7761,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
+      "failures": 0
     },
     {
       "name": "OpenAI",
@@ -7782,8 +7783,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7792,9 +7793,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
       "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Hugging Face",
@@ -7803,8 +7804,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7814,19 +7815,20 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
+      "failures": 0
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7835,8 +7837,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7846,8 +7848,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7857,8 +7859,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7868,19 +7870,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
+      "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -7889,8 +7892,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7900,39 +7903,42 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
+      "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
+      "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
+      "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
@@ -7941,8 +7947,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7952,8 +7958,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7963,8 +7969,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7974,8 +7980,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7985,8 +7991,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -7996,8 +8002,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -8007,8 +8013,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -8018,19 +8024,20 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T21:30:59.127797+00:00",
-      "failures": 1
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
+      "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -8039,8 +8046,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     },
     {
@@ -8050,20 +8057,13 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-16T22:01:19.304124+00:00",
-      "last_success": "2026-12-16T22:01:19.304124+00:00",
+      "checked": "2026-12-16T22:22:28.660022+00:00",
+      "last_success": "2026-12-16T22:22:28.660022+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "ISW – uutishaku",
-    "Google DeepMind",
-    "Anthropic – uutishaku",
-    "EU – uutishaku",
-    "Mistral AI – uutishaku",
-    "Microsoft AI – uutishaku",
-    "NVIDIA – uutishaku",
-    "Arianespace – uutishaku"
+    "Google DeepMind"
   ],
   "ai_usage": {
     "day": "2026-12-16",
