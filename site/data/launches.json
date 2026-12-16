@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-16T19:00:59.488957+00:00",
-  "last_attempt": "2026-12-16T19:00:59.488957+00:00",
-  "errors": [
-    "Santa Maria: TimeoutError"
-  ],
+  "updated": "2026-12-16T19:31:03.549607+00:00",
+  "last_attempt": "2026-12-16T19:31:03.549607+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -34,13 +32,13 @@
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-491",
-      "net": "2026-12-17T02:25:37Z",
+      "net": "2026-12-17T04:16:56Z",
       "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
-      "updated": "2026-12-16T17:13:13Z",
+      "updated": "2026-12-16T19:12:40Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -50,11 +48,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
       "change": {
-        "previous_net": "2026-12-17T02:21:00Z",
-        "previous_precision": "Minute",
+        "previous_net": "2026-12-17T02:25:37Z",
+        "previous_precision": "Second",
         "previous_window_start": "2026-12-17T02:21:00Z",
         "previous_window_end": "2026-12-17T06:21:00Z",
-        "detected": "2026-12-16T16:00:57.847668+00:00"
+        "detected": "2026-12-16T19:31:03.549607+00:00"
       }
     },
     {
@@ -2547,13 +2545,13 @@
       {
         "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
         "name": "Falcon 9 Block 5 | USSF-491",
-        "net": "2026-12-17T02:25:37Z",
+        "net": "2026-12-17T04:16:56Z",
         "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-17T02:21:00Z",
         "window_end": "2026-12-17T06:21:00Z",
-        "updated": "2026-12-16T17:13:13Z",
+        "updated": "2026-12-16T19:12:40Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
