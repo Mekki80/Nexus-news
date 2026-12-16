@@ -1,7 +1,9 @@
 {
-  "updated": "2026-12-16T03:30:51.761656+00:00",
-  "last_attempt": "2026-12-16T03:30:51.761656+00:00",
-  "errors": [],
+  "updated": "2026-12-16T04:01:00.902593+00:00",
+  "last_attempt": "2026-12-16T04:01:00.902593+00:00",
+  "errors": [
+    "history: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -2060,28 +2062,28 @@
   "previous": [
     {
       "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "name": "Kinetica 1 | Unknown Payload",
-      "net": "2026-12-16T03:15:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
+      "name": "Kinetica 1 | 2 satellites",
+      "net": "2026-12-16T03:21:00Z",
+      "precision": "Minute",
+      "status": 3,
+      "status_name": "Launch Successful",
       "window_start": "2026-12-16T03:11:00Z",
       "window_end": "2026-12-16T04:26:00Z",
-      "updated": "2026-12-14T02:51:17Z",
+      "updated": "2026-12-16T03:58:17Z",
       "provider": "CAS Space",
       "rocket": "Kinetica 1",
       "pad": "Yellow Sea (launch location 6)",
       "location": "Haiyang Oriental Spaceport",
       "europe": false,
-      "mission": "Details TBD.",
+      "mission": "2 satellites launched on ride-share to 530 km, 55° LEO:\r\n\r\n* Taijing-6\r\n\r\n* China Mobile 03",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
       "change": {
-        "previous_net": "2026-12-15T03:15:00Z",
+        "previous_net": "2026-12-16T03:15:00Z",
         "previous_precision": "Hour",
-        "previous_window_start": "2026-12-15T03:11:00Z",
-        "previous_window_end": "2026-12-15T04:26:00Z",
-        "detected": "2026-12-14T03:30:55.029834+00:00"
+        "previous_window_start": "2026-12-16T03:11:00Z",
+        "previous_window_end": "2026-12-16T04:26:00Z",
+        "detected": "2026-12-16T04:01:00.902593+00:00"
       }
     },
     {
@@ -2506,20 +2508,20 @@
     "world": [
       {
         "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-        "name": "Kinetica 1 | Unknown Payload",
-        "net": "2026-12-16T03:15:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "name": "Kinetica 1 | 2 satellites",
+        "net": "2026-12-16T03:21:00Z",
+        "precision": "Minute",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-16T03:11:00Z",
         "window_end": "2026-12-16T04:26:00Z",
-        "updated": "2026-12-14T02:51:17Z",
+        "updated": "2026-12-16T03:58:17Z",
         "provider": "CAS Space",
         "rocket": "Kinetica 1",
         "pad": "Yellow Sea (launch location 6)",
         "location": "Haiyang Oriental Spaceport",
         "europe": false,
-        "mission": "Details TBD.",
+        "mission": "2 satellites launched on ride-share to 530 km, 55° LEO:\r\n\r\n* Taijing-6\r\n\r\n* China Mobile 03",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
       },
