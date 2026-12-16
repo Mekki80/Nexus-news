@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T00:01:47.474859+00:00",
-  "last_attempt": "2026-12-16T00:01:47.474859+00:00",
+  "updated": "2026-12-16T00:30:53.915934+00:00",
+  "last_attempt": "2026-12-16T00:30:53.915934+00:00",
   "trigger": "workflow_dispatch",
   "items": [
     {
@@ -29,6 +29,22 @@
       "source": "TechCrunch – AI",
       "category": "ai",
       "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "5aa60661bce3ea71acfb",
+      "title": "Trump criticizes Zelensky’s leadership, says Kiev not seeking peace despite losing ground",
+      "url": "https://tass.com/world/2235861",
+      "summary": "The US leader stressed that Ukraine had lost a quarter of its territory under Vladimir Zelensky’s rule and that perhaps a million Ukrainians had died",
+      "published": "2026-12-15T23:40:01+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -277,6 +293,22 @@
     },
     {
       "image": null,
+      "id": "a4fce0513044246a7791",
+      "title": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
+      "summary": "G20 takeaways: A boost for Russia, a warm welcome for Xi and little progress on AI Reuters",
+      "published": "2026-12-15T21:52:07+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "c2e2829fc703cd9d8585",
       "title": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
@@ -357,6 +389,35 @@
     },
     {
       "image": null,
+      "id": "57d3b00ce101900f97e3",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnNKc1Z0UXFmVHZHeGkyamtpbEhnS3psYU1ZdU1qX1I4OTEtWDM0YmRnSncwR3oyZzV6U0ppcGRvYldUWFFkYTFMX0lRX2ltSEpMbElObFJzOEptOW1PV25zVE9BUkt2Z1NWVGVoLXlNNG9vM1dVN3ZFOGNlMzN5WjdMYTdLY1pOU1VRRnFYNktzdWtiVk9LM1Y5cjNVQQ?oc=5",
+      "summary": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation NASA (.gov)",
+      "published": "2026-12-15T21:26:50+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "78fd77c2905aa798c1fd",
+          "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-15T18:21:41+00:00",
+          "fi_summary": null,
+          "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]"
+        }
+      ],
+      "event_id": "57d3b00ce101900f97e3"
+    },
+    {
+      "image": null,
       "id": "eeab27be4cddfd99f244",
       "title": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026 - Council, European Union",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDRIekFjSjNWd2RINkl0SmN5ZG0zYkQ2X043UVVfLXlpWEdROFVLTnhoRGt6anRJU0JpUkJzdXBWem5nQzFEaTc1OGFMZVFjYkdyVHo0d3BRczZJblBiM096dXJFS3Fpekd0empHOW5DdkNOcERNLW9GMWE2R1hUTTVHZjJ3QjdlUlUweGJwRUt0U1Noa2pLRE0tYWd5RUlNcnNraVhycjMyZ1VRcUFXandZQXp6ZjgwX29LQjY0d2Q3aDNJQkVrZXUtTUVDeXZuT2c?oc=5",
@@ -426,13 +487,13 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWU3QWVId1FuLWVMazdTbzJhTGFKVVp3dGhWcm1TcmNpMEl3MHFBUERmekNtN2F1Yk00Y2Rkb3FJNFBobjAxMGNLcmdJMjdhdUdZalZrOGMwNzJvOUpNVU83eUp0SEJTeDIyYjFUNkVwdDRKNm5GS2p0SU9SbHpMVjJlVDdFdmlDYVRIeC1LRUxEU1JPNjZ2ZWszdDNkWHdDUzdTS3Nta2NnRkN6?oc=5",
       "summary": "'Largest exchange of this war': 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts The Kyiv Independent",
       "published": "2026-12-15T20:30:49+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -474,13 +535,13 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQmtLVWpvanpheGQzSWZwQ2F6c2ZxdjAtR1pGUEt6RWlZWmlCQzVSbF82Uk1ncU9nVW9OODl2RTA1WkxvQ2hmRUljaWUtQnQ1dDlhT1FETnRlTXE4VjhMclk5d0FQMWRvV1ZQYXo5TGZTYTRsRU1TTVlkMXJKQ1J5bl9XSFlPZ0pMVERtT2FSOXVSRmhOMjFpcUFaN0ZPQThuZVE?oc=5",
       "summary": "Explainer: Why is Putin even talking about Ukraine's Constitutional Court? The Kyiv Independent",
       "published": "2026-12-15T20:22:47+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -874,13 +935,13 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjJySlVRR085UDdBZ2dZV29NRjFEN2ZwTU9vYWFpb2RVVXFFOW1wX0xDN0dsTVg0QTFaU3VKcmVPcDRzdUNreVhiTktpYW1vU0xXTkdOOFNobGZzamhBODdqMUE3R0lOQWxlTDRQYTFtV1VGN04yck1yOXhXelBKemdUOUItRVNSdFNLVk5tV2hpaWdvMnZVYmRzTmJPRXNiWGFOTUc1Njd6ZGszV0hQN05fXzRLQQ?oc=5",
       "summary": "Exclusive: Trump's envoys expected to attend major Ukraine-Russia POW exchange on Dec. 16 The Kyiv Independent",
       "published": "2026-12-15T18:25:37+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -913,7 +974,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "57d3b00ce101900f97e3",
+          "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnNKc1Z0UXFmVHZHeGkyamtpbEhnS3psYU1ZdU1qX1I4OTEtWDM0YmRnSncwR3oyZzV6U0ppcGRvYldUWFFkYTFMX0lRX2ltSEpMbElObFJzOEptOW1PV25zVE9BUkt2Z1NWVGVoLXlNNG9vM1dVN3ZFOGNlMzN5WjdMYTdLY1pOU1VRRnFYNktzdWtiVk9LM1Y5cjNVQQ?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-15T21:26:50+00:00",
+          "fi_summary": null,
+          "summary": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation NASA (.gov)"
+        }
+      ],
+      "event_id": "57d3b00ce101900f97e3"
     },
     {
       "image": null,
@@ -1114,13 +1188,13 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnJGUVZwRlh0cWFUYXlMSmpVRHJodUdXbkV6cjdmR1hJRkEzcXdPRHdicUoxWTNpWnpDVFltVF9uYUNpTG1PUU5MZUJ4T2VmSmdpTFluYTBuQXM5TWtRN1ptaEhWYzdYYzVuT2Y5eUtLTERBQ1pySWJiV1lkMmJJenVQTkM5bXBXdll0Y1JJTGdoMC0zUHpUek9iSkZWYmZueU0ybU84OWVOdDBwdzNobA?oc=5",
       "summary": "Russian neo-Nazi unit Rusich says it has suspended combat operations due to losses The Kyiv Independent",
       "published": "2026-12-15T17:52:32+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1306,13 +1380,13 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDV5aDExNzVlVXFHYmp6cmJxazJkcGp5WEtYUXFaaU5FQ0FodHkxeFdweTFQUy1hWnpBekVuN29YZzFtR3ZER2JzUG1Db0NwM1otcXlQSGd1TkxnTng4WjZPUXJtcE5sNEt6T3AzUGZfYjdRWnVkNGNsTDI1dVdiR09vcERFcWdXNkRCODZScnM?oc=5",
       "summary": "Seven tests to spot bad analysis of Russia's war on Ukraine The Kyiv Independent",
       "published": "2026-12-15T17:11:17+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1330,6 +1404,35 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
+    },
+    {
+      "image": null,
+      "id": "1aefdb1b1e42c134f7fe",
+      "title": "Great Egret at NASA Kennedy - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oekNHUE40ZVBBcE9mcTB6a21hY3I3eVlWMDBVN2pDWjRsaVpBSzAzeFkwWjlwNXhoVE1Uc0doWWdPSlExNml2bngxSVU4OHgzRlZUcDRvNlMxams0RVNZYlpPOVp5NU0tc0VYc0NVemg?oc=5",
+      "summary": "Great Egret at NASA Kennedy NASA (.gov)",
+      "published": "2026-12-15T17:04:13+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "6fda7b351f3c12d2de0d",
+          "title": "Great Egret at NASA Kennedy",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-15T16:32:13+00:00",
+          "fi_summary": null,
+          "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]"
+        }
+      ],
+      "event_id": "1aefdb1b1e42c134f7fe"
     },
     {
       "image": null,
@@ -1386,13 +1489,13 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkgyenBKNjJ3dFJ2dC0wVkhYbjRFTEVjcnpaalRXSTM0UDhUajA5alFGaGFoaXRlLXd2eEVjZTVRWF9OQW1GVEVnS29UN2lhZzNyTmhrRkZYSWxEUkRrS1RIemxZcnlXa2FwcWxxdlJfYll1ZUtTdl9fbUp5YnVqNGdORE9yWlVZNkswTG9VX3dZc3V1a19pQklzQzN6V2JrY05MVjkwcV9rdzducDBmWHNMZEQ4dmJ3ajNwdTR6U1FCVmlL?oc=5",
       "summary": "Ukraine, Moldova EU bids held up as Slovakia seeks to link accession to Serbia, Montenegro disputes The Kyiv Independent",
       "published": "2026-12-15T16:57:27+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1505,7 +1608,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "1aefdb1b1e42c134f7fe",
+          "title": "Great Egret at NASA Kennedy - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oekNHUE40ZVBBcE9mcTB6a21hY3I3eVlWMDBVN2pDWjRsaVpBSzAzeFkwWjlwNXhoVE1Uc0doWWdPSlExNml2bngxSVU4OHgzRlZUcDRvNlMxams0RVNZYlpPOVp5NU0tc0VYc0NVemg?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-15T17:04:13+00:00",
+          "fi_summary": null,
+          "summary": "Great Egret at NASA Kennedy NASA (.gov)"
+        }
+      ],
+      "event_id": "1aefdb1b1e42c134f7fe"
     },
     {
       "image": null,
@@ -1578,13 +1694,13 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUk1pdkJ2Uk5pSTU1MHFUVk1wTDF4ZjlENHY4bDhJdG9vUTc1eVc2cElsdXdLeWZydWFPWGZDdTB3MlZSYi0yUEI5YlpxR2YzN0pKQkZsLThwbHY4c3dCVEx1ZnJQTFdsYVJXZHE1SXN3b2NDT0I0b1JaWUZmdm9YY1VRZ0NHbUlXUmlKYWZHOHd5UlJjNG14bWltLTNJSWNQX2I4MXQ2bWI?oc=5",
       "summary": "Komyshuvakha, where Russian strike killed 72, among 11 settlements under new mandatory evacuation order The Kyiv Independent",
       "published": "2026-12-15T16:08:16+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1658,13 +1774,13 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU9pbUIwTC12NXNrU2RhakRBR1FjMjVGUl8wSUZRS1FnOHE2NkhZVndnallVOHloRU1ha055cVRCS0MwcEVtNWRxZXhQeFpJaUdPZW5lLWhmdUlnWWRCN2NpSk5BQ2gxV2E3cUVxd0tHRHpWa2FsQ1pkaHltT2hRZTNkY2g1QW9qRXBQakRyZEctMTM1bW40eVM2X2xXdXBOc1dYYWV6TFk1ZjIwbFk4dW1xQWpQUUR5Tlh0YzZvd2k3NlpM?oc=5",
       "summary": "Russia's indoctrination of Ukrainian children classifies as crime against humanity, UN report finds The Kyiv Independent",
       "published": "2026-12-15T15:55:51+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -1985,7 +2101,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "39776a93360005a3df9b",
+          "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFFyTm1IeTdWOERqRGo4VTlaY1BydWJmOFdzZmRra1BvTVM2Q01xVmMxdzBEc2VZSXBTWS1ha05PMk5qdDJRN2h4cFBZRHVTbXAtQ01iendMQk1pSV9LR0taT1N4Nm5DTUFWZ2I5cmxXa0xPcjh5OWRPMm8xX1l5TVBxTkFwSjhtelVMZHZZbW5tQQ?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-15T14:49:30+00:00",
+          "fi_summary": null,
+          "summary": "Multimedia: NASA Finds New Structures at Solar System’s Edge NASA Science (.gov)"
+        }
+      ],
+      "event_id": "39776a93360005a3df9b"
+    },
+    {
+      "image": null,
+      "id": "39776a93360005a3df9b",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFFyTm1IeTdWOERqRGo4VTlaY1BydWJmOFdzZmRra1BvTVM2Q01xVmMxdzBEc2VZSXBTWS1ha05PMk5qdDJRN2h4cFBZRHVTbXAtQ01iendMQk1pSV9LR0taT1N4Nm5DTUFWZ2I5cmxXa0xPcjh5OWRPMm8xX1l5TVBxTkFwSjhtelVMZHZZbW5tQQ?oc=5",
+      "summary": "Multimedia: NASA Finds New Structures at Solar System’s Edge NASA Science (.gov)",
+      "published": "2026-12-15T14:49:30+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "86dc4ead3a785c19d868",
+          "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-15T14:49:30+00:00",
+          "fi_summary": null,
+          "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]"
+        }
+      ],
+      "event_id": "39776a93360005a3df9b"
     },
     {
       "image": null,
@@ -2314,13 +2472,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ2E2SmEza054RmJtWVRwZDRCcDg0T3I0TW5tMlM4aWloM3JWb1doSjJjLTZpcWp6V21PbmsxTkdFQmwxUElKLU4zb3RYbmtGb0FIWm1xdVJzU1dOQWNSd01NNHh1Y1NMbmo2bkN6cUZmUXRZMG9zX0tsWWl6MU44Y2I5b0podkpYdkRRd1NFMmxLbXNQcmxFdFNsM1JpcXFfUDNwanlSM0VnWkljUGs3RUw4Q1NEanR3SFd3NTZRTmxHdw?oc=5",
       "summary": "Ukraine strikes oil facility in Russia's Tambov Oblast, other military targets, General Staff says The Kyiv Independent",
       "published": "2026-12-15T13:42:11+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -2362,13 +2520,13 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOXB2YWdSa0FZaVlzdEFIVzdrZmxsdlJLd3FlNllpQl9zWXE4RE45YjI2UGZFbUdjZHZIaVVDUVQ2dTNncEEyZ1B4dEVpQXN6ZzkxQXU3ZnJINnowYldZUWR0UWg2d3NXNWVWZWZvcUZaTUpLWmRoOXVHdlFfQ0NLSk5qUWpwWHFXUnhlcDBwN0h1OXlkMVZUSEF2Yl9RVnNvM3doblk5MFd3dGU3NFRFakF5QQ?oc=5",
       "summary": "Zelensky to be debriefed by Macron in France on G20 summit, Ukrainian official says The Kyiv Independent",
       "published": "2026-12-15T13:29:31+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -2417,6 +2575,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "b66968c02a0c0e321e79",
+      "title": "Hubble Reveals the Darker Side of Star Formation - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM3J0ZUlVX2JVUnlMaXFWSlo4UTd1Q0xHcFpKSVByN0JmTGxCY1hPb3htM3JkRHM1amhiZDJrMDRlNVBrNF9TUy1lYVYybXFDUE9kamk1ajdoaEJRQUp5U1h1dnhfZlNySU5iRHczYzZPYUdIYzYtRG55X1Y4TVhlZ0MwMmwtNGdPTmg3T1ZiNFgxUXRD?oc=5",
+      "summary": "Hubble Reveals the Darker Side of Star Formation NASA Science (.gov)",
+      "published": "2026-12-15T13:25:33+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -2954,13 +3128,13 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalRuTGhjYmNMeV9wUkpFLTVpSFN6SGpHZkg0X0o4Q1Bfa0NhNjF2RjB0UDV3QlJLX3pVdWo5amJyZ3Z3bWxyWWp4akphVmFxUXdBNjU5TlJvNWJ3azhKN2xDTV9XQ3VwVFdSdk5waXd3dWRfcjI1QXpkZy16VWMybGQzeDVaNmFpWmdEdHJ2NjJlSEZ1YmluRk1YYVRaX1U?oc=5",
       "summary": "Ukrainian forces capture Russian GRU special forces near Zaporizhzhia The Kyiv Independent",
       "published": "2026-12-15T11:14:46+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3034,13 +3208,13 @@
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTUg4OFRiM1VTREdYbl9ZZ0tsUHVIVGswbzNCSFo5bG94T1MzS0FSVE5QTS16WkEtWGMzTEx6TXA2OWg0aWNlcTdlb1lXOGRsLWJDTnFIZl9VbV9CMWdGQkZwZDZMTUNPUGFmUEp5TDVjXzRuRHRFNDkxNzVHTnJZV1k5cWtPckM2UnhFM3ZiNTF4TzQ3WGpkcUQ1TEJDNkR1Z01rR2xQVnJTRk9RTDM0cEVudUx2QldSajRPcEFHZ0ljc2tibjYzTXlJRXB3VUFadVRJaFhuQlJ5aEZmNXI0S2xEeVdZSXlkWTB2ejNPNm5VN2hUaERmZg?oc=5",
       "summary": "Russian attacks kill 5, injure 46 across Ukraine over past day as Russian forces launch deadly strike on railway infrastructure in Dnipro The Kyiv Independent",
       "published": "2026-12-15T11:00:16+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3674,13 +3848,13 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWk4TGhUekNuTlgweUE2YmQ1RGFCak9yd3NKX0M0WlU3MTg4eldqQ2V4WEdFbkJscl8wdW5Yb1d1cUVrUmhKNkRlbmxZLVVGcFZBQmNBZWhrS0dYbnN1bXpIZ01zeUJZajZQaXFlamlXZEhzOFFjVUt2N1UtbUZ5cm5xTExrNUgyLW1ZWXhqclBOdW10Vk51aDZxYzFuR1RPV2VfWm1lUQ?oc=5",
       "summary": "General Staff: Russia has lost 1,688,177 troops in Ukraine since Feb. 24, 2022 The Kyiv Independent",
       "published": "2026-12-15T07:37:15+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3866,13 +4040,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSG9hUWZVeGZzWFBETHRvand0dW1VWlh6TlFvWEtlbVJmOXZpanQ5N3hOWFdQTDJGRDFlWDJHbllLMVdKQmVRZXpwdnBvQTItZExreC05NVcwWlNtTEp6ZWYxaW5memlvRzhtZnZxYWZ2WUNWZXdMbHJXZW43ejBsYUZZbU9qeXVEMXNwV1JacXBaSzFRS1JnZXljSzdSWjVQdTA3Z0c5SmZYaWpidVRncWlMUlNJTmNlbFphRC05a3dBb0hJckt3em9RaTcxR3c2Vmc?oc=5",
       "summary": "Court sentences man to 15 years in prison for coordinating Russian strikes on energy infrastructure in Kyiv The Kyiv Independent",
       "published": "2026-12-15T05:45:36+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -3905,6 +4079,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "55e1278e738f3eae0b3c",
+      "title": "Many Shades of Lake Magadi - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUE1neFlYWnRyWnY4UnVHSnBseVhrNDhMSlhwTFlNZGstWWxVRHJFLXJ6NEtpZlhHYVliOWxVNTJHZ1FPNUI4dGRZdWtUQkFza29IV0lzUTdQWkt5SVlkR0NQWEVYR1ljSUh5eTU4SlgxV3d6eWF0WUhuNzJEcGd3cGZR?oc=5",
+      "summary": "Many Shades of Lake Magadi NASA Science (.gov)",
+      "published": "2026-12-15T05:01:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -4453,22 +4643,6 @@
     },
     {
       "image": null,
-      "id": "7d414907a4a84a2302a7",
-      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWg0UGhMN2RHTVFfbGlYVDlXTkhRaFRYTUMwYUNyUnJYdzFNQTJpQm1JRFhxSkk2Q3F6bHR2dW1jX1F0MFdQalpYbTBwYmZlNExQQmFDZV9NemRaN2t0bVlrUmQ4eU1aU0hkSWdMN1NIaGM5bkVIUHBHTnBlNDktVDkzOEZMZnB4SGhzejl0ZDFYYkVXZlVRUkViY3phMm1Wd05CMFZRVlBBWjdn?oc=5",
-      "summary": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida Reuters",
-      "published": "2026-12-15T02:01:04+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "8e8c9ed7f5d2607eb10f",
       "title": "Dual US-Russian citizen indicted for conspiring to violate sanctions",
       "url": "https://tass.com/society/2235053",
@@ -4586,13 +4760,13 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUc0YkpacjdOR1p3NFBPUDlTSzgzMlRVNG9oTy0yd2sxWXNCclpEVFVKZTlOXzJJQlY5Q0hsSmNmcmFPaWRHOFNCVlk1enpHck5ha1ExUVJIckRJMHZDSjhSU2tIVHF4ZHpUVE5NbENkb1NWRG8xOHo2ZGUwbDJvMEk2V0xOdlpWVjJqdmNhQ0VBOXdwMExta0JCTjIydHY3dHlTNmxTS3ZOZHY3WjZOaFBKR0N3U0pLY1h5TXVmc1d0OXZ5?oc=5",
       "summary": "G20 summit exposes divisions among world leaders on everything from Russia's war to global economy The Kyiv Independent",
       "published": "2026-12-14T23:27:21+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -4609,6 +4783,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "d4df1b7445f4ee674048",
+      "title": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75 - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOHhfcE1zUjhZYmc5c0FlMVNuNkQ3Q01XM1kwem5fRGVzMUZHMTlucjM3UHFEV1ZLQUxIbGkwQk5FUDdaeHRfNEIxeno1RVVSS3Rlbl9UakF4QWhjS1laN1FIRlRKNjctOHZuM1A1TWZ6NWxBaTZ2dHBQbzBfTHJJTVBRWmh3VVBtOEZLWDJpcmxranlVOGxKUzh1d0ZhcVpubW42RjFhTS1SX0ZfYzFnYzlscw?oc=5",
+      "summary": "Biotechnology, Spacewalk Gear Start the Week for Expedition 75 NASA (.gov)",
+      "published": "2026-12-14T23:12:29+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -4677,6 +4867,35 @@
     },
     {
       "image": null,
+      "id": "dcff363b5a7135753c9e",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZW14YkNydjdQVVRNcmg4TzNEbzZiWUVKYWRDc1NoUS0zdlFtLXV5bXRaSVJZZjcxU0ZCOGY2YWhZVk9DczI4endWMHZsemowNlFYNDBucngtbEZuNmZTdVgyQlpzY0d6bG03T2JVU2VOdXRYVDNDVHRpQmdhbmNram5WWTZEbmdq?oc=5",
+      "summary": "NASA Invites Media to Boeing’s Starliner Launch NASA (.gov)",
+      "published": "2026-12-14T21:57:31+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "f713cad26e4481b829f0",
+          "title": "NASA Invites Media to Boeing’s Starliner Launch",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-14T21:57:22+00:00",
+          "fi_summary": null,
+          "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]"
+        }
+      ],
+      "event_id": "dcff363b5a7135753c9e"
+    },
+    {
+      "image": null,
       "id": "f713cad26e4481b829f0",
       "title": "NASA Invites Media to Boeing’s Starliner Launch",
       "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
@@ -4689,7 +4908,20 @@
       "score": 70,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "dcff363b5a7135753c9e",
+          "title": "NASA Invites Media to Boeing’s Starliner Launch - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZW14YkNydjdQVVRNcmg4TzNEbzZiWUVKYWRDc1NoUS0zdlFtLXV5bXRaSVJZZjcxU0ZCOGY2YWhZVk9DczI4endWMHZsemowNlFYNDBucngtbEZuNmZTdVgyQlpzY0d6bG03T2JVU2VOdXRYVDNDVHRpQmdhbmNram5WWTZEbmdq?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-14T21:57:31+00:00",
+          "fi_summary": null,
+          "summary": "NASA Invites Media to Boeing’s Starliner Launch NASA (.gov)"
+        }
+      ],
+      "event_id": "dcff363b5a7135753c9e"
     },
     {
       "image": null,
@@ -4885,6 +5117,38 @@
     },
     {
       "image": null,
+      "id": "7d414907a4a84a2302a7",
+      "title": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWg0UGhMN2RHTVFfbGlYVDlXTkhRaFRYTUMwYUNyUnJYdzFNQTJpQm1JRFhxSkk2Q3F6bHR2dW1jX1F0MFdQalpYbTBwYmZlNExQQmFDZV9NemRaN2t0bVlrUmQ4eU1aU0hkSWdMN1NIaGM5bkVIUHBHTnBlNDktVDkzOEZMZnB4SGhzejl0ZDFYYkVXZlVRUkViY3phMm1Wd05CMFZRVlBBWjdn?oc=5",
+      "summary": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida Reuters",
+      "published": "2026-12-14T20:30:00+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "e4ba62033df1ab4b78dc",
+      "title": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1 - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYXg0cXRDaGlmRDgxUXlXUEFuNHN4b1Yxbzk5TlNfZHJpb2NsVTlJRDVveDZDbnVyYmRZQVdyaDVlMnJ5RUxWZmtBM1NqeERyUjhPRWEzS2FCeVFSa2tReE1NbU9wMXM5ckpISkZnY0JWbm5HOXhnQ2dfN1JfRjd2RW1pcFAxdE4zZTJMbzFJTHlMTmYyOW9jNnI0SmEwckFfbzlnSGxTZ2l0WFVWQVQ4VjV1RVdjdXgzTVE?oc=5",
+      "summary": "ULA Team Begins Early Atlas V Preps for NASA’s Boeing Starliner-1 NASA (.gov)",
+      "published": "2026-12-14T20:26:18+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "dcbef6ade5d6895517ce",
       "title": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council - Council, European Union",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdms2dXpfT1dISDR6X1pDM29GekhPOVJoY0NrY0pVZDhuelF5TUplMDNsUXh2SG9waUJLcUJuZGFoeFZfQmtEVXZVUXdTaFMxcHNvUXJ1UGtYMWxGZDhKa2tfMExKbnhrSEhoZGYtX0FOaGhXc25FNFZLQnRxWEZDSndFNEwzZDdwY2M3WmR0MHNJdDRKN3A0aHVMWXZaZ2FmbkcxTS1wcDBaMFVxdS1XSU82U2hLU3BFUFBoZnRiSEhVNE02dEU4LTZqY0wxMnZPWTNIenJNaTZWc2tIX0hEOGptVzIzMGUxMXR5UXBoQjl4ZEo4N3VDa1pfd19PNnIyZ3BkWWpsRjI5eUhZdjhIU3JLNmFKTkE?oc=5",
@@ -5045,6 +5309,35 @@
     },
     {
       "image": null,
+      "id": "cb2279e3beb62e27f18b",
+      "title": "Cyclones Spinning in Opposite Directions - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdGxKcDllSmwxN2JCZzZxWHJXb242cjl0bmwtNDRSdkJtREMtZjdEV0piWnFtYzVwV1YteFhkTVV5Ml9fUEhEY2JjQmswV0QtSl84ODRKRVdhUVRkUjZsYlFOSElCMFZWTTFNWGpDMXpBNHFQUzB1MTBqN2RXZm14cnJn?oc=5",
+      "summary": "Cyclones Spinning in Opposite Directions NASA (.gov)",
+      "published": "2026-12-14T19:18:26+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "f66937d94665667496ae",
+          "title": "Cyclones Spinning in Opposite Directions",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-14T19:08:48+00:00",
+          "fi_summary": null,
+          "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]"
+        }
+      ],
+      "event_id": "cb2279e3beb62e27f18b"
+    },
+    {
+      "image": null,
       "id": "f66937d94665667496ae",
       "title": "Cyclones Spinning in Opposite Directions",
       "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
@@ -5057,7 +5350,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "cb2279e3beb62e27f18b",
+          "title": "Cyclones Spinning in Opposite Directions - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdGxKcDllSmwxN2JCZzZxWHJXb242cjl0bmwtNDRSdkJtREMtZjdEV0piWnFtYzVwV1YteFhkTVV5Ml9fUEhEY2JjQmswV0QtSl84ODRKRVdhUVRkUjZsYlFOSElCMFZWTTFNWGpDMXpBNHFQUzB1MTBqN2RXZm14cnJn?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-14T19:18:26+00:00",
+          "fi_summary": null,
+          "summary": "Cyclones Spinning in Opposite Directions NASA (.gov)"
+        }
+      ],
+      "event_id": "cb2279e3beb62e27f18b"
     },
     {
       "image": "https://meduza.io/imgly/share/1797275226/en/news/2026/12/14/montenegro-has-refused-to-hand-former-moscow-market-owner-telman-ismailov-over-to-russia-now-local-police-are-searching-his-villas",
@@ -5237,38 +5543,6 @@
     },
     {
       "image": null,
-      "id": "98a222f3d256ac48f07e",
-      "title": "Ukrainian attacks on Russian civilian transport become particularly brutal — UN envoy",
-      "url": "https://tass.com/politics/2234989",
-      "summary": "Systematic attacks on civilian transport by the Ukrainian military have been reported in several Russian regions",
-      "published": "2026-12-14T18:34:30+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "6ca8cab408e2b02165f9",
-      "title": "Stubb uutiskanava Foxille: Venäjä kärsii pahoja tappioita - Yle",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12cldpbkNYelFkMndueFYtcWd4a1M2T0tzelVvLWVOVFZob1QzcXNpUVpuVHo0bDNRbXEwZ0d6NnlZRFZvak5kdExWS0VIMFQxc2hOb3Vn?oc=5",
-      "summary": "Stubb uutiskanava Foxille: Venäjä kärsii pahoja tappioita Yle",
-      "published": "2026-12-14T18:30:01+00:00",
-      "source": "Yle – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": "fi",
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "13c687123e33893b6efe",
       "title": "We might be easier to clone than we think",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
@@ -5349,6 +5623,22 @@
     },
     {
       "image": null,
+      "id": "7b312d452df9d49d9a22",
+      "title": "NASA’s Mission to Study Ice Clouds Undergoes Integration - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZHo2OEN6T0NKbkVqS1lTTzJUbXBBYURURFNyN2hXdU9fU2pySzVLWkNWcDczZXBrWWM2dVBkM09Vcnd5aVhjY3RiUDBuWDJQaWZRQmhzZXQ1dHdRdzlwQjlZajhmMUFRY2pXVXZ6b1dyVWszNlh0akZ1TlRaamdrNVRnM0ZnN1dBNzhyZmJmTTlYRkxnYmg0bzd6YldEYU9EdEdoeTBPZGk?oc=5",
+      "summary": "NASA’s Mission to Study Ice Clouds Undergoes Integration NASA Science (.gov)",
+      "published": "2026-12-14T16:00:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "3bc6db398811c499b47d",
       "title": "NASA Data to Discovery Challenge",
       "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
@@ -5361,7 +5651,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "702500bb1a16edb91f5d",
+          "title": "NASA Data to Discovery Challenge - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ25KUm9tNXJXWUdiMFBxY3hEVm1PT2oxbzRLTFZsVkhkRkppU3QxeFJxYzRKNGZSZHRhTzFMRVpKalF1NC1qUFBlNzIyZ2oxOElkQU51Rmp4NTA3MUxUSDFFMVNuaEpfb09fbzNrQzhnWmN6M0VVdHhnR00tTW8xRmx2NEFObnJEX3pJdHN5eDNvaFVYNXhZUi1DRjhfdkZ5NUZfVkY4WmNmVTkwNnZIS0ZB?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-14T14:44:48+00:00",
+          "fi_summary": null,
+          "summary": "NASA Data to Discovery Challenge NASA (.gov)"
+        }
+      ],
+      "event_id": "3bc6db398811c499b47d"
+    },
+    {
+      "image": null,
+      "id": "702500bb1a16edb91f5d",
+      "title": "NASA Data to Discovery Challenge - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ25KUm9tNXJXWUdiMFBxY3hEVm1PT2oxbzRLTFZsVkhkRkppU3QxeFJxYzRKNGZSZHRhTzFMRVpKalF1NC1qUFBlNzIyZ2oxOElkQU51Rmp4NTA3MUxUSDFFMVNuaEpfb09fbzNrQzhnWmN6M0VVdHhnR00tTW8xRmx2NEFObnJEX3pJdHN5eDNvaFVYNXhZUi1DRjhfdkZ5NUZfVkY4WmNmVTkwNnZIS0ZB?oc=5",
+      "summary": "NASA Data to Discovery Challenge NASA (.gov)",
+      "published": "2026-12-14T14:44:48+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "3bc6db398811c499b47d",
+          "title": "NASA Data to Discovery Challenge",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-14T14:44:48+00:00",
+          "fi_summary": null,
+          "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions."
+        }
+      ],
+      "event_id": "3bc6db398811c499b47d"
     },
     {
       "image": null,
@@ -7319,190 +7651,6 @@
       "related": [],
       "fi_title": "Stabilator-interaktiivinen simulaattori",
       "fi_summary": "Ilmailun perusoppaaseen kuuluva interaktiivinen simulaattori esittelee lentokoneen peräsimen vakaimen ja korkeusperäsimen toimintaa koneen ohjaamisessa."
-    },
-    {
-      "image": null,
-      "id": "56435951fb95d79762bb",
-      "title": "Rudder Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rudder-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Rudder Interactive Vertical Stabilizer At the rear of the fuselage of most aircraft one finds a vertical stabilizer and a rudder. The stabilizer is a fixed wing section whose job is to provide stability for the aircraft, to keep it flying straight. The vertical stabilizer prevents side-to-side, or yawing, motion of the aircraft nose. The rudder is […]",
-      "published": "2026-12-11T16:34:20+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 20,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Sivuperäsimen interaktiivinen malli",
-      "fi_summary": "Ilmailun aloitusopas esittelee lentokoneen pyrstössä sijaitsevan pystysuuntaisen vakaimen ja sivuperäsimen toimintaa koneen suorassa lentämisessä."
-    },
-    {
-      "image": null,
-      "id": "4c5872fe2bc4a5f565bf",
-      "title": "Gas Lab Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-lab-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Gas Lab Interactive Gas Law The Animated Gas Lab is a series of computer animations that demonstrate all the possible combinations of the ideal gas law or equation of state. Gases have various properties which we can observe with our senses, including the gas pressure, temperature, mass, and volume which contains the […]",
-      "published": "2026-12-11T16:32:01+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 20,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Kaasulaboratorion interaktiivinen simulaattori",
-      "fi_summary": "Ilmailun aloitusoppaan animaatiot esittelevät ihanteellisen kaasun lain ja tilanyhtälön periaatteita sekä kaasujen eri ominaisuuksia."
-    },
-    {
-      "image": null,
-      "id": "4934396f03ed80350ab7",
-      "title": "Ideal Lift of Spinning Ball Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-lift-spinning-ball-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Ideal Lift of Spinning Ball Interactive All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, and so does a rotating cylinder. A spinning ball also turns a flow and generates an aerodynamic lift force. Spinning Ball The details of how a spinning ball creates lift are […]",
-      "published": "2026-12-11T16:31:29+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 20,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Pyörivän pallon ihanteellisen nostovoiman simulaattori",
-      "fi_summary": "Ilmailun aloitusopas havainnollistaa, kuinka ilmavirtaa kääntävä pyörivä pallo tai siipi synnyttää aerodynaamista nostetta."
-    },
-    {
-      "image": null,
-      "id": "bc716eea521d3d311f7d",
-      "title": "Drop Interactive Simulator",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drop-interactive-simulator/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Drop Interactive Simulator With this simulator you can investigate how an object falls through the air by changing the values of different design variables. Gravity and Aerodynamic Drag DropSim considers the single problem of an object falling under the influence of gravity and aerodynamic drag. The user specifies a value for […]",
-      "published": "2026-12-11T16:31:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 20,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Putoamisen interaktiivinen simulaattori",
-      "fi_summary": "Ilmailun perusoppaaseen kuuluvalla simulaattorilla voi tutkia kappaleen putoamista ilmassa painovoiman ja ilmanvastuksen muuttujia säätämällä."
-    },
-    {
-      "image": null,
-      "id": "fc5ed2826df1bc7afa2c",
-      "title": "Lift of Rotating Cylinder Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/lift-of-rotating-cylinder-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Lift of Rotating Cylinder Interactive Rotating Cylinder The details of how a rotating cylinder creates lift are still pretty complex. Next to any surface, the molecules of the air will stick to the surface as discussed in the properties of air slide. This thin layer of molecules will entrain or pull the surrounding flow in the […]",
-      "published": "2026-12-11T16:30:43+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "316fe04abca9f95ed16f",
-      "title": "Jet Engine Interactive Simulator",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/jet-engine-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Jet Engine Interactive Simulator With this simulation you can investigate how a jet (or turbine) engine produces thrust by interactively changing the values of different engine parameters. General Instructions This program is designed to be interactive, so you have to work with the program. There are several different types of widgets that you use […]",
-      "published": "2026-12-11T16:29:29+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "b82484e74713d45710a4",
-      "title": "Wind Tunnel Wing Test Interactive",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/wind-tunnel-wing-test-interactive/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Wind Tunnel Wing Test Interactive With this simulation you can investigate the design of a wind tunnel model by changing the geometry of a representative wing model. General Instructions This program is designed to be interactive, so you have to work with the program. There are a variety of choices which […]",
-      "published": "2026-12-11T16:27:33+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "a6108fd1994f94fad4c0",
-      "title": "Propeller Propulsion",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/propeller-propulsion/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Propeller Propulsion Figure 1 showcases the use of propellers on the P-51 Mustang, a World War II-era fighter-bomber that gained a reputation as an incredibly effective aircraft in combat. An internal combustion engine powers the propeller that moves the Mustang through the air, although later aircraft would use jet engines to […]",
-      "published": "2026-12-11T16:24:53+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "5b0c8798615701074753",
-      "title": "General Thrust Equation",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gen-thrust-equation/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS General Thrust Equation How is Thrust Generated? Thrust is a mechanical force which is generated through the reaction of accelerating a mass of gas, as explained by Newton’s third law of motion. A gas or working fluid is accelerated to the rear and the engine and rocket are accelerated in the opposite direction. To accelerate the gas, we need […]",
-      "published": "2026-12-11T16:24:02+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "184408abf97b1a4f9a50",
-      "title": "Turbofan Thrust",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turbofan-thrust/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turbofan Thrust A turbofan engine is the most modern variation of the basic gas turbine engine. As with other gas turbines, there is a core engine, whose parts and operation are discussed on a separate page. In the turbofan engine, the core engine is surrounded by a fan in the front […]",
-      "published": "2026-12-11T16:23:25+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "95af03f446562ad06b06",
-      "title": "Turboprop Thrust",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/turboprop-thrust/",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Turboprop Thrust There are two main parts to a turboprop propulsion system, the core engine and the propeller. The core is very similar to a basic turbojet having a compressor, burner, and turbine. However, at the exit of the main turbine the hot exhaust gas is passed through an additional turbine, […]",
-      "published": "2026-12-11T16:23:10+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7510,22 +7658,23 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:01:10.094033+00:00",
-      "failures": 2
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "SpaceNews",
@@ -7534,8 +7683,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7545,8 +7694,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7556,8 +7705,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7567,8 +7716,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7578,8 +7727,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7589,8 +7738,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7600,30 +7749,31 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 21,
+      "count": 22,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
@@ -7632,19 +7782,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "OpenAI",
@@ -7653,19 +7804,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7674,8 +7826,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7685,19 +7837,20 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7706,8 +7859,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7717,8 +7870,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7728,8 +7881,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7739,8 +7892,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7750,8 +7903,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7761,59 +7914,64 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T22:31:06.918507+00:00",
-      "failures": 3
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -7822,8 +7980,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7832,9 +7990,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
       "last_success": "2026-12-15T00:01:43.925919+00:00",
-      "failures": 48
+      "failures": 49
     },
     {
       "name": "arXiv – tekoäly",
@@ -7843,8 +8001,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
@@ -7854,59 +8012,64 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     },
     {
       "name": "SpaceX – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:01:10.094033+00:00",
-      "failures": 2
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "JPL – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-15T23:31:16.742231+00:00",
-      "failures": 1
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
+      "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -7915,28 +8078,13 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-16T00:01:47.474859+00:00",
-      "last_success": "2026-12-16T00:01:47.474859+00:00",
+      "checked": "2026-12-16T00:30:53.915934+00:00",
+      "last_success": "2026-12-16T00:30:53.915934+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "ESA",
-    "Yle – uutishaku",
-    "ISW – uutishaku",
-    "Google DeepMind",
-    "Anthropic – uutishaku",
-    "Kyiv Independent – uutishaku",
-    "Mistral AI – uutishaku",
-    "Microsoft AI – uutishaku",
-    "NVIDIA – uutishaku",
-    "Meta AI – uutishaku",
-    "The Robot Report",
-    "SpaceX – uutishaku",
-    "JPL – uutishaku",
-    "Blue Origin – uutishaku",
-    "Arianespace – uutishaku",
-    "Euroopan avaruusteollisuus – uutishaku"
+    "The Robot Report"
   ],
   "ai_usage": {
     "day": "2026-12-16",
@@ -8149,6 +8297,6 @@
   "digest_attempt": {
     "day": "2026-12-16",
     "calls": 1,
-    "status": "http_503"
+    "status": "scheduled_pause"
   }
 }
