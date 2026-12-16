@@ -1,7 +1,10 @@
 {
   "updated": "2026-12-16T20:31:11.320237+00:00",
-  "last_attempt": "2026-12-16T20:31:11.320237+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-16T21:00:57.283281+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "Andoya: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -2035,13 +2038,13 @@
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
       "name": "HASTE | Blizzard",
-      "net": "2026-12-16T20:30:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
+      "net": "2026-12-16T20:40:00Z",
+      "precision": "Minute",
+      "status": 6,
+      "status_name": "Launch in Flight",
       "window_start": "2026-12-16T17:30:00Z",
       "window_end": "2026-12-16T23:15:00Z",
-      "updated": "2026-12-16T20:06:14Z",
+      "updated": "2026-12-16T20:47:20Z",
       "provider": "Rocket Lab",
       "rocket": "Electron",
       "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
@@ -2051,11 +2054,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json",
       "change": {
-        "previous_net": "2026-12-16T20:00:00Z",
+        "previous_net": "2026-12-16T20:30:00Z",
         "previous_precision": "Hour",
         "previous_window_start": "2026-12-16T17:30:00Z",
         "previous_window_end": "2026-12-16T23:15:00Z",
-        "detected": "2026-12-16T20:31:11.320237+00:00"
+        "detected": "2026-12-16T21:00:57.283281+00:00"
       }
     },
     {
@@ -4390,13 +4393,13 @@
       {
         "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
         "name": "HASTE | Blizzard",
-        "net": "2026-12-16T20:30:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "net": "2026-12-16T20:40:00Z",
+        "precision": "Minute",
+        "status": 6,
+        "status_name": "Launch in Flight",
         "window_start": "2026-12-16T17:30:00Z",
         "window_end": "2026-12-16T23:15:00Z",
-        "updated": "2026-12-16T20:06:14Z",
+        "updated": "2026-12-16T20:47:20Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
