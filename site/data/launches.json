@@ -1,13 +1,8 @@
 {
-  "updated": "2026-12-17T13:30:59.314946+00:00",
-  "last_attempt": "2026-12-17T14:01:10.598858+00:00",
+  "updated": "2026-12-17T14:31:04.052469+00:00",
+  "last_attempt": "2026-12-17T14:31:04.052469+00:00",
   "errors": [
-    "world: TimeoutError",
-    "history: TimeoutError",
-    "Andoya: TimeoutError",
-    "SaxaVord: TimeoutError",
-    "Esrange: TimeoutError",
-    "Santa Maria: TimeoutError"
+    "history: TimeoutError"
   ],
   "upcoming": [
     {
@@ -224,25 +219,6 @@
       }
     },
     {
-      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Quarter 4",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-08-27T16:01:25Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json"
-    },
-    {
       "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
       "name": "Nebula-1 | Demo Flight",
       "net": "2026-12-31T00:00:00Z",
@@ -260,6 +236,25 @@
       "mission": "First test launch of Deep Blue Aerospace’s Nebula-1 rocket.\r\n\r\nThe test flight profile is reported to be sub-orbital.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a8d8d683-3ab0-40ab-beb0-e66bb55afd91/?format=json"
+    },
+    {
+      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+      "net": "2026-12-31T00:00:00Z",
+      "precision": "Quarter 4",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2026-12-31T00:00:00Z",
+      "window_end": "2026-12-31T00:00:00Z",
+      "updated": "2026-08-27T16:01:25Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "europe": false,
+      "mission": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json"
     },
     {
       "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
@@ -1207,25 +1202,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/?format=json"
     },
     {
-      "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-      "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-      "net": "2027-03-31T00:00:00Z",
-      "precision": "Quarter 1",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-03-31T00:00:00Z",
-      "window_end": "2027-03-31T00:00:00Z",
-      "updated": "2026-12-02T03:01:06Z",
-      "provider": "Isar Aerospace",
-      "rocket": "Spectrum",
-      "pad": "Orbital Launch Pad",
-      "location": "Andøya Spaceport",
-      "europe": true,
-      "mission": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json"
-    },
-    {
       "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
       "name": "Ariane 62 Block 2 | PLATO",
       "net": "2027-03-31T00:00:00Z",
@@ -1243,6 +1219,25 @@
       "mission": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/?format=json"
+    },
+    {
+      "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
+      "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+      "net": "2027-03-31T00:00:00Z",
+      "precision": "Quarter 1",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "updated": "2026-12-02T03:01:06Z",
+      "provider": "Isar Aerospace",
+      "rocket": "Spectrum",
+      "pad": "Orbital Launch Pad",
+      "location": "Andøya Spaceport",
+      "europe": true,
+      "mission": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json"
     },
     {
       "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
@@ -1530,6 +1525,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
     },
     {
+      "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
+      "name": "Falcon 9 Block 5 | KOMPSAT-7A",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2026-07-08T00:28:01Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Unknown Pad",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "KOMPSAT-7 and 7A are the follow-up satellites of KOMPSAT-3A, whose mission is to provide high-resolution satellite images to satisfy South-Korea's governmental and institutional needs.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json"
+    },
+    {
       "id": "c6cd904e-9770-474d-912a-e7bdfd6ca953",
       "name": "Vulcan VC4S | NROL-88",
       "net": "2027-06-30T00:00:00Z",
@@ -1566,25 +1580,6 @@
       "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
-    },
-    {
-      "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
-      "name": "Falcon 9 Block 5 | KOMPSAT-7A",
-      "net": "2027-06-30T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-06-30T00:00:00Z",
-      "window_end": "2027-06-30T00:00:00Z",
-      "updated": "2026-07-08T00:28:01Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "KOMPSAT-7 and 7A are the follow-up satellites of KOMPSAT-3A, whose mission is to provide high-resolution satellite images to satisfy South-Korea's governmental and institutional needs.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json"
     },
     {
       "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
@@ -2041,7 +2036,7 @@
       "status_name": "Launch Successful",
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
-      "updated": "2026-12-17T07:56:44Z",
+      "updated": "2026-12-17T13:42:21Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -2520,7 +2515,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-12-17T02:21:00Z",
         "window_end": "2026-12-17T06:21:00Z",
-        "updated": "2026-12-17T07:56:44Z",
+        "updated": "2026-12-17T13:42:21Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -2702,25 +2697,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
       },
       {
-        "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-        "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Quarter 4",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-08-27T16:01:25Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json"
-      },
-      {
         "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
         "name": "Nebula-1 | Demo Flight",
         "net": "2026-12-31T00:00:00Z",
@@ -2738,6 +2714,25 @@
         "mission": "First test launch of Deep Blue Aerospace’s Nebula-1 rocket.\r\n\r\nThe test flight profile is reported to be sub-orbital.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/a8d8d683-3ab0-40ab-beb0-e66bb55afd91/?format=json"
+      },
+      {
+        "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+        "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Quarter 4",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2026-12-31T00:00:00Z",
+        "window_end": "2026-12-31T00:00:00Z",
+        "updated": "2026-08-27T16:01:25Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "europe": false,
+        "mission": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json"
       },
       {
         "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
@@ -3671,25 +3666,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/11b218b1-5e40-4b9d-854e-50320299239d/?format=json"
       },
       {
-        "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
-        "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
-        "net": "2027-03-31T00:00:00Z",
-        "precision": "Quarter 1",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-03-31T00:00:00Z",
-        "window_end": "2027-03-31T00:00:00Z",
-        "updated": "2026-12-02T03:01:06Z",
-        "provider": "Isar Aerospace",
-        "rocket": "Spectrum",
-        "pad": "Orbital Launch Pad",
-        "location": "Andøya Spaceport",
-        "europe": true,
-        "mission": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json"
-      },
-      {
         "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
         "name": "Ariane 62 Block 2 | PLATO",
         "net": "2027-03-31T00:00:00Z",
@@ -3707,6 +3683,25 @@
         "mission": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/?format=json"
+      },
+      {
+        "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
+        "name": "Spectrum | AT-Astra and Others (Spectrum Flight 3)",
+        "net": "2027-03-31T00:00:00Z",
+        "precision": "Quarter 1",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-03-31T00:00:00Z",
+        "window_end": "2027-03-31T00:00:00Z",
+        "updated": "2026-12-02T03:01:06Z",
+        "provider": "Isar Aerospace",
+        "rocket": "Spectrum",
+        "pad": "Orbital Launch Pad",
+        "location": "Andøya Spaceport",
+        "europe": true,
+        "mission": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json"
       },
       {
         "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
@@ -3994,6 +3989,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
       },
       {
+        "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
+        "name": "Falcon 9 Block 5 | KOMPSAT-7A",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2026-07-08T00:28:01Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Unknown Pad",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "KOMPSAT-7 and 7A are the follow-up satellites of KOMPSAT-3A, whose mission is to provide high-resolution satellite images to satisfy South-Korea's governmental and institutional needs.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json"
+      },
+      {
         "id": "c6cd904e-9770-474d-912a-e7bdfd6ca953",
         "name": "Vulcan VC4S | NROL-88",
         "net": "2027-06-30T00:00:00Z",
@@ -4030,25 +4044,6 @@
         "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
-      },
-      {
-        "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
-        "name": "Falcon 9 Block 5 | KOMPSAT-7A",
-        "net": "2027-06-30T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-06-30T00:00:00Z",
-        "window_end": "2027-06-30T00:00:00Z",
-        "updated": "2026-07-08T00:28:01Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "KOMPSAT-7 and 7A are the follow-up satellites of KOMPSAT-3A, whose mission is to provide high-resolution satellite images to satisfy South-Korea's governmental and institutional needs.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json"
       },
       {
         "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
