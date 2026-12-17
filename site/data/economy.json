@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-16T00:01:03.814730+00:00",
+  "last_attempt": "2026-12-17T00:01:31.149602+00:00",
   "series": {
     "gdp": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -49,7 +49,7 @@
           "value": 1.0
         }
       ],
-      "updated": "2026-12-15T00:00:59.041880+00:00"
+      "updated": "2026-12-17T00:01:31.153987+00:00"
     },
     "inflation": {
       "indicator": "FP.CPI.TOTL.ZG",
@@ -99,7 +99,7 @@
           "value": 8.72
         }
       ],
-      "updated": "2026-12-15T00:00:59.042448+00:00"
+      "updated": "2026-12-17T00:01:31.154546+00:00"
     },
     "unemployment": {
       "indicator": "SL.UEM.TOTL.ZS",
@@ -149,12 +149,8 @@
           "value": 2.13
         }
       ],
-      "updated": "2026-12-15T00:00:59.042848+00:00"
+      "updated": "2026-12-17T00:01:31.154879+00:00"
     }
   },
-  "errors": [
-    "gdp",
-    "inflation",
-    "unemployment"
-  ]
+  "errors": []
 }
