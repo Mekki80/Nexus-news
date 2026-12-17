@@ -1,7 +1,10 @@
 {
-  "updated": "2026-12-17T03:30:49.156797+00:00",
-  "last_attempt": "2026-12-17T03:30:49.156797+00:00",
-  "errors": [],
+  "updated": "2026-12-17T04:01:05.090775+00:00",
+  "last_attempt": "2026-12-17T04:01:05.090775+00:00",
+  "errors": [
+    "Andoya: TimeoutError",
+    "SaxaVord: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -12,7 +15,7 @@
       "status_name": "Go for Launch",
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
-      "updated": "2026-12-17T03:14:34Z",
+      "updated": "2026-12-17T03:50:21Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -2532,7 +2535,7 @@
         "status_name": "Go for Launch",
         "window_start": "2026-12-17T02:21:00Z",
         "window_end": "2026-12-17T06:21:00Z",
-        "updated": "2026-12-17T03:14:34Z",
+        "updated": "2026-12-17T03:50:21Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
