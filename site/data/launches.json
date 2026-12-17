@@ -1,23 +1,18 @@
 {
-  "updated": "2026-12-17T02:30:54.470565+00:00",
-  "last_attempt": "2026-12-17T03:01:07.382247+00:00",
-  "errors": [
-    "world: TimeoutError",
-    "Andoya: TimeoutError",
-    "SaxaVord: TimeoutError",
-    "Santa Maria: TimeoutError"
-  ],
+  "updated": "2026-12-17T03:30:49.156797+00:00",
+  "last_attempt": "2026-12-17T03:30:49.156797+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-491",
-      "net": "2026-12-17T04:16:56Z",
+      "net": "2026-12-17T06:19:16Z",
       "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-17T02:21:00Z",
       "window_end": "2026-12-17T06:21:00Z",
-      "updated": "2026-12-16T22:22:23Z",
+      "updated": "2026-12-17T03:14:34Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -27,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
       "change": {
-        "previous_net": "2026-12-17T02:25:37Z",
+        "previous_net": "2026-12-17T04:16:56Z",
         "previous_precision": "Second",
         "previous_window_start": "2026-12-17T02:21:00Z",
         "previous_window_end": "2026-12-17T06:21:00Z",
-        "detected": "2026-12-16T19:31:03.549607+00:00"
+        "detected": "2026-12-17T03:30:49.156797+00:00"
       }
     },
     {
@@ -1934,6 +1929,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/?format=json"
     },
     {
+      "id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
+      "name": "Electron | PolSIR-1",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2026-06-26T04:57:12Z",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Unknown Pad",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "europe": false,
+      "mission": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats w",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2491,25 +2505,6 @@
   "snapshots": {
     "world": [
       {
-        "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-        "name": "Kinetica 1 | 2 satellites",
-        "net": "2026-12-16T03:21:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-16T03:11:00Z",
-        "window_end": "2026-12-16T04:26:00Z",
-        "updated": "2026-12-16T17:42:20Z",
-        "provider": "CAS Space",
-        "rocket": "Kinetica 1",
-        "pad": "Yellow Sea (launch location 6)",
-        "location": "Haiyang Oriental Spaceport",
-        "europe": false,
-        "mission": "2 satellites launched on ride-share to 530 km, 55° LEO:\r\n\r\n* Taijing-6 SAR Earth observation satellite\r\n* China Mobile 03 prototype LEO communications satellite",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
-      },
-      {
         "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
         "name": "HASTE | Blizzard",
         "net": "2026-12-16T20:39:00Z",
@@ -2531,13 +2526,13 @@
       {
         "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
         "name": "Falcon 9 Block 5 | USSF-491",
-        "net": "2026-12-17T04:16:56Z",
+        "net": "2026-12-17T06:19:16Z",
         "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-17T02:21:00Z",
         "window_end": "2026-12-17T06:21:00Z",
-        "updated": "2026-12-16T22:22:23Z",
+        "updated": "2026-12-17T03:14:34Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -4389,6 +4384,25 @@
         "mission": "Classified payload for the US Space Force.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/?format=json"
+      },
+      {
+        "id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
+        "name": "Electron | PolSIR-1",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2026-06-26T04:57:12Z",
+        "provider": "Rocket Lab",
+        "rocket": "Electron",
+        "pad": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "europe": false,
+        "mission": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats w",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/?format=json"
       }
     ],
     "history": [
