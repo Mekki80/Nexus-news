@@ -1,8 +1,53 @@
 {
-  "updated": "2026-12-18T02:01:42.399844+00:00",
-  "last_attempt": "2026-12-18T02:01:42.399844+00:00",
+  "updated": "2026-12-18T02:30:56.076498+00:00",
+  "last_attempt": "2026-12-18T02:30:56.076498+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "1baf024de28e8499f8bd",
+      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+      "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+      "published": "2026-12-18T02:17:01+00:00",
+      "source": "Spaceflight Now",
+      "category": "space",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "3101bf385120ccf27c71",
+      "title": "Hera closes in on worldlet in motion - ESA",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzN6ank3a1hhZFlEM0dCb25YQ3YzbUIxN0F6V0hOOVZfUzdiWllHVGlvZ0oxWDZRZGhLMDlMVFdBVE1fT3lqOFhlcEpDOFBod0VKNFpkd01aNk1VNk45RXBPTlpRRGVmM2gyOGFtZUVPWEQ4M3IwcW12ZGQxZU5KWUlnMzM0bzQxcVp2QklrLXNaUmV0U0R4SkRoZ25ac3RveXJsUkNDeEJHODVReF9jSzhDeURLTkZQRUo0?oc=5",
+      "summary": "Hera closes in on worldlet in motion ESA",
+      "published": "2026-12-18T02:16:11+00:00",
+      "source": "ESA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "6981ad5dae5a566d2d7f",
+          "title": "Hera closes in on worldlet in motion - ESA",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWERvMGtRbU1nNFJjanBRdWptN2NjRlFvWFh2bUcyNEJYVEhYNTlfTER6RUU2VHNBRHZ0Y2VnbF9IU2lleUgtZ1dCdEU1Q0pEbk1RM09oZjhqSmdobW5BaVN1WnE0RjN0Vms0cE5EZXVBX3pSQ1AzelRTSHAzUk8zbjBTWDVWNXhtQlBFVUgxUVF1QkR1cEdSVThCU3Q0VTM1bkNSbWRybHZqV2xPUE41TEE2d1RZRFU?oc=5",
+          "source": "ESA",
+          "kind": "official",
+          "published": "2026-12-17T10:50:25+00:00",
+          "fi_summary": null,
+          "summary": "Hera closes in on worldlet in motion ESA"
+        }
+      ],
+      "event_id": "3101bf385120ccf27c71"
+    },
     {
       "image": null,
       "id": "d1139f190f24e8c70267",
@@ -133,6 +178,22 @@
     },
     {
       "image": null,
+      "id": "c41d86ee81b3d26ec5fb",
+      "title": "Ukraine's Zelenskiy says European response this week was like first day of the war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
+      "summary": "Ukraine's Zelenskiy says European response this week was like first day of the war Reuters",
+      "published": "2026-12-17T23:02:38+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "bd55d3a0d94339072105",
       "title": "Bank of Russia to decide on key rate",
       "url": "https://tass.com/economy/2237445",
@@ -166,9 +227,9 @@
     {
       "image": null,
       "id": "c8174764028e3b67c400",
-      "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
       "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
-      "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC).",
+      "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
       "published": "2026-12-17T22:42:01+00:00",
       "source": "Spaceflight Now",
       "category": "space",
@@ -3121,7 +3182,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "fallback",
-      "related": []
+      "related": [
+        {
+          "id": "3101bf385120ccf27c71",
+          "title": "Hera closes in on worldlet in motion - ESA",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzN6ank3a1hhZFlEM0dCb25YQ3YzbUIxN0F6V0hOOVZfUzdiWllHVGlvZ0oxWDZRZGhLMDlMVFdBVE1fT3lqOFhlcEpDOFBod0VKNFpkd01aNk1VNk45RXBPTlpRRGVmM2gyOGFtZUVPWEQ4M3IwcW12ZGQxZU5KWUlnMzM0bzQxcVp2QklrLXNaUmV0U0R4SkRoZ25ac3RveXJsUkNDeEJHODVReF9jSzhDeURLTkZQRUo0?oc=5",
+          "source": "ESA",
+          "kind": "official",
+          "published": "2026-12-18T02:16:11+00:00",
+          "fi_summary": null,
+          "summary": "Hera closes in on worldlet in motion ESA"
+        }
+      ],
+      "event_id": "3101bf385120ccf27c71"
     },
     {
       "image": null,
@@ -5782,22 +5856,6 @@
       "related": []
     },
     {
-      "image": "https://meduza.io/imgly/share/1797446466/en/news/2026/12/16/russia-to-set-up-a-cadet-class-in-every-school-says-education-minister-sergey-kravtsov",
-      "id": "c4dfdd8a31612066156f",
-      "title": "Russia to set up a ‘cadet class’ in every school, says Education Minister Sergey Kravtsov",
-      "url": "https://meduza.io/en/news/2026/12/16/russia-to-set-up-a-cadet-class-in-every-school-says-education-minister-sergey-kravtsov",
-      "summary": "Russia’s Education Ministry aims to establish at least one cadet class in every school nationwide, Education Minister Sergey Kravtsov said.",
-      "published": "2026-12-16T18:41:06+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
       "image": null,
       "id": "cf427f988965fe4f79ce",
       "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -7694,38 +7752,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "63b4e4150a09054b20f9",
-      "title": "Halo Mass Prediction Across Multi-Scale Cosmological Simulations with Domain-Adaptive GNNs",
-      "url": "https://arxiv.org/abs/2612.21029",
-      "summary": "arXiv:2612.21029v1 Announce Type: new Abstract: Understanding the nature and distribution of dark matter is central to modern cosmology, with increasingly sophisticated simulations providing new opportunities to probe its structure across scales using deep learning. However, differences between them (due to different physical assumptions and code implementations) can lead to domain shift problems, severely limiting generalization of deep learning",
-      "published": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "4630b67754634ff90cba",
-      "title": "Validation of the CRPropa plugin for magnetic monopole and dyon propagation",
-      "url": "https://arxiv.org/abs/2612.21256",
-      "summary": "arXiv:2612.21256v1 Announce Type: new Abstract: The propagation of magnetic monopoles through Galactic magnetic fields is central to modeling their expected signatures at Earth -- arrival directions, energies, and fluxes. This work presents the validation of a purpose-built extension to the CRPropa framework that provides two propagators -- a Boris-push and a Cash-Karp integrator -- together with a dedicated radiation-loss module adapted to the s",
-      "published": "2026-12-15T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7736,19 +7762,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T01:31:01.760406+00:00",
-      "failures": 1
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
+      "failures": 0
     },
     {
       "name": "SpaceNews",
@@ -7757,8 +7784,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7768,8 +7795,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7779,8 +7806,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7790,8 +7817,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7801,8 +7828,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7812,8 +7839,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7823,19 +7850,19 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 25,
+      "count": 24,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7845,8 +7872,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7856,20 +7883,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-18T02:01:42.399844+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "OpenAI",
@@ -7878,8 +7904,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7889,8 +7915,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7900,8 +7926,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7911,20 +7937,19 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-18T02:01:42.399844+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7933,8 +7958,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7944,20 +7969,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-18T02:01:42.399844+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NATO – uutishaku",
@@ -7966,8 +7990,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -7977,20 +8001,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-18T02:01:42.399844+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -7999,20 +8022,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-18T02:01:42.399844+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Microsoft AI – uutishaku",
@@ -8021,8 +8043,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -8032,20 +8054,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-18T02:01:42.399844+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8054,8 +8075,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -8064,9 +8085,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-17T17:31:20.120355+00:00",
-      "failures": 17
+      "failures": 18
     },
     {
       "name": "arXiv – tekoäly",
@@ -8075,8 +8096,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -8086,20 +8107,19 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
       "name": "SpaceX – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
       "last_success": "2026-12-18T02:01:42.399844+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "JPL – uutishaku",
@@ -8108,8 +8128,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -8119,8 +8139,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -8130,8 +8150,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -8141,8 +8161,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     },
     {
@@ -8152,14 +8172,20 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-18T02:01:42.399844+00:00",
-      "last_success": "2026-12-18T02:01:42.399844+00:00",
+      "checked": "2026-12-18T02:30:56.076498+00:00",
+      "last_success": "2026-12-18T02:30:56.076498+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "ESA",
-    "The Robot Report"
+    "ISW – uutishaku",
+    "Anthropic – uutishaku",
+    "Suomen viranomaiset – uutishaku",
+    "Yhdysvaltain hallinto – uutishaku",
+    "Mistral AI – uutishaku",
+    "Meta AI – uutishaku",
+    "The Robot Report",
+    "SpaceX – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-18",
