@@ -1,10 +1,9 @@
 {
-  "updated": "2026-12-18T14:30:52.360520+00:00",
-  "last_attempt": "2026-12-18T15:01:04.754797+00:00",
+  "updated": "2026-12-18T15:31:10.947610+00:00",
+  "last_attempt": "2026-12-18T15:31:10.947610+00:00",
   "errors": [
-    "world: TimeoutError",
     "history: TimeoutError",
-    "Santa Maria: TimeoutError"
+    "SaxaVord: TimeoutError"
   ],
   "upcoming": [
     {
@@ -323,25 +322,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
     },
     {
-      "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
-      "name": "Vikram-I | NILA III & SCOPE",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Year",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-12-07T18:11:59Z",
-      "provider": "Skyroot Aerospace",
-      "rocket": "Vikram-I",
-      "pad": "Satish Dhawan Space Centre First Launch Pad",
-      "location": "Satish Dhawan Space Centre, India",
-      "europe": false,
-      "mission": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json"
-    },
-    {
       "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
       "name": "Mir | Demo Flight",
       "net": "2026-12-31T00:00:00Z",
@@ -433,7 +413,7 @@
       "status_name": "To Be Confirmed",
       "window_start": "2027-01-03T08:50:00Z",
       "window_end": "2027-01-03T12:50:00Z",
-      "updated": "2026-12-18T14:15:06Z",
+      "updated": "2026-12-18T14:49:18Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -471,7 +451,7 @@
       "status_name": "To Be Confirmed",
       "window_start": "2027-01-19T19:35:00Z",
       "window_end": "2027-01-19T19:35:00Z",
-      "updated": "2026-12-17T18:23:38Z",
+      "updated": "2026-12-18T14:58:50Z",
       "provider": "United Launch Alliance",
       "rocket": "Atlas V N22",
       "pad": "Space Launch Complex 41",
@@ -888,6 +868,32 @@
       "mission": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json"
+    },
+    {
+      "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
+      "name": "Vikram-I | NILA III & SCOPE",
+      "net": "2027-03-31T00:00:00Z",
+      "precision": "Quarter 1",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-03-31T00:00:00Z",
+      "window_end": "2027-03-31T00:00:00Z",
+      "updated": "2026-12-18T14:34:02Z",
+      "provider": "Skyroot Aerospace",
+      "rocket": "Vikram-I",
+      "pad": "Satish Dhawan Space Centre First Launch Pad",
+      "location": "Satish Dhawan Space Centre, India",
+      "europe": false,
+      "mission": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Year",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-18T15:31:10.947610+00:00"
+      }
     },
     {
       "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
@@ -2864,25 +2870,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
       },
       {
-        "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
-        "name": "Vikram-I | NILA III & SCOPE",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Year",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-12-07T18:11:59Z",
-        "provider": "Skyroot Aerospace",
-        "rocket": "Vikram-I",
-        "pad": "Satish Dhawan Space Centre First Launch Pad",
-        "location": "Satish Dhawan Space Centre, India",
-        "europe": false,
-        "mission": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json"
-      },
-      {
         "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
         "name": "Mir | Demo Flight",
         "net": "2026-12-31T00:00:00Z",
@@ -2967,7 +2954,7 @@
         "status_name": "To Be Confirmed",
         "window_start": "2027-01-03T08:50:00Z",
         "window_end": "2027-01-03T12:50:00Z",
-        "updated": "2026-12-18T14:15:06Z",
+        "updated": "2026-12-18T14:49:18Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -3005,7 +2992,7 @@
         "status_name": "To Be Confirmed",
         "window_start": "2027-01-19T19:35:00Z",
         "window_end": "2027-01-19T19:35:00Z",
-        "updated": "2026-12-17T18:23:38Z",
+        "updated": "2026-12-18T14:58:50Z",
         "provider": "United Launch Alliance",
         "rocket": "Atlas V N22",
         "pad": "Space Launch Complex 41",
@@ -3394,6 +3381,25 @@
         "mission": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json"
+      },
+      {
+        "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
+        "name": "Vikram-I | NILA III & SCOPE",
+        "net": "2027-03-31T00:00:00Z",
+        "precision": "Quarter 1",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-03-31T00:00:00Z",
+        "window_end": "2027-03-31T00:00:00Z",
+        "updated": "2026-12-18T14:34:02Z",
+        "provider": "Skyroot Aerospace",
+        "rocket": "Vikram-I",
+        "pad": "Satish Dhawan Space Centre First Launch Pad",
+        "location": "Satish Dhawan Space Centre, India",
+        "europe": false,
+        "mission": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json"
       },
       {
         "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
