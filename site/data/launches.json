@@ -1,10 +1,8 @@
 {
-  "updated": "2026-12-18T17:30:56.514491+00:00",
-  "last_attempt": "2026-12-18T18:01:03.130036+00:00",
+  "updated": "2026-12-18T18:30:59.048380+00:00",
+  "last_attempt": "2026-12-18T18:30:59.048380+00:00",
   "errors": [
-    "world: TimeoutError",
-    "history: TimeoutError",
-    "SaxaVord: TimeoutError"
+    "Esrange: TimeoutError"
   ],
   "upcoming": [
     {
@@ -157,32 +155,6 @@
       }
     },
     {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-22T20:16:00Z",
-      "precision": "Minute",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-22T20:16:00Z",
-      "window_end": "2026-12-23T00:16:00Z",
-      "updated": "2026-12-13T22:29:37Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
-      "change": {
-        "previous_net": "2026-12-22T00:00:00Z",
-        "previous_precision": "Day",
-        "previous_window_start": "2026-12-22T00:00:00Z",
-        "previous_window_end": "2026-12-22T00:00:00Z",
-        "detected": "2026-12-11T03:01:09.033239+00:00"
-      }
-    },
-    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "net": "2026-12-23T09:44:25Z",
@@ -206,6 +178,32 @@
         "previous_window_start": "2026-12-23T09:44:00Z",
         "previous_window_end": "2026-12-23T09:44:00Z",
         "detected": "2026-12-15T14:30:50.689618+00:00"
+      }
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2026-12-23T20:02:00Z",
+      "precision": "Minute",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-23T20:02:00Z",
+      "window_end": "2026-12-24T00:02:00Z",
+      "updated": "2026-12-18T18:27:28Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "europe": false,
+      "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
+      "change": {
+        "previous_net": "2026-12-22T20:16:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2026-12-22T20:16:00Z",
+        "previous_window_end": "2026-12-23T00:16:00Z",
+        "detected": "2026-12-18T18:30:59.048380+00:00"
       }
     },
     {
@@ -2127,22 +2125,29 @@
   "previous": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
-      "name": "Long March 6A | Unknown Payload",
-      "net": "2026-12-18T17:10:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
+      "name": "Long March 6A | Yaogan 50-05",
+      "net": "2026-12-18T17:12:00Z",
+      "precision": "Minute",
+      "status": 3,
+      "status_name": "Launch Successful",
       "window_start": "2026-12-18T17:04:00Z",
       "window_end": "2026-12-18T17:25:00Z",
-      "updated": "2026-12-14T07:36:06Z",
+      "updated": "2026-12-18T18:11:20Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 6A",
       "pad": "Launch Complex 9A",
       "location": "Taiyuan Satellite Launch Center, People's Republic of China",
       "europe": false,
-      "mission": "Details TBD.",
+      "mission": "The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json",
+      "change": {
+        "previous_net": "2026-12-18T17:10:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-18T17:04:00Z",
+        "previous_window_end": "2026-12-18T17:25:00Z",
+        "detected": "2026-12-18T18:30:59.048380+00:00"
+      }
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -2587,20 +2592,20 @@
     "world": [
       {
         "id": "71b49ac5-941f-4804-9943-e9346877914a",
-        "name": "Long March 6A | Unknown Payload",
-        "net": "2026-12-18T17:10:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "name": "Long March 6A | Yaogan 50-05",
+        "net": "2026-12-18T17:12:00Z",
+        "precision": "Minute",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-18T17:04:00Z",
         "window_end": "2026-12-18T17:25:00Z",
-        "updated": "2026-12-14T07:36:06Z",
+        "updated": "2026-12-18T18:11:20Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 6A",
         "pad": "Launch Complex 9A",
         "location": "Taiyuan Satellite Launch Center, People's Republic of China",
         "europe": false,
-        "mission": "Details TBD.",
+        "mission": "The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
       },
@@ -2719,25 +2724,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
       },
       {
-        "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-        "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-        "net": "2026-12-22T20:16:00Z",
-        "precision": "Minute",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-22T20:16:00Z",
-        "window_end": "2026-12-23T00:16:00Z",
-        "updated": "2026-12-13T22:29:37Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
-      },
-      {
         "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
         "name": "Vega-C | IRIDE 1",
         "net": "2026-12-23T09:44:25Z",
@@ -2755,6 +2741,25 @@
         "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+      },
+      {
+        "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+        "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+        "net": "2026-12-23T20:02:00Z",
+        "precision": "Minute",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-23T20:02:00Z",
+        "window_end": "2026-12-24T00:02:00Z",
+        "updated": "2026-12-18T18:27:28Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "europe": false,
+        "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
       },
       {
         "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -4489,20 +4494,20 @@
     "history": [
       {
         "id": "71b49ac5-941f-4804-9943-e9346877914a",
-        "name": "Long March 6A | Unknown Payload",
-        "net": "2026-12-18T17:10:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "name": "Long March 6A | Yaogan 50-05",
+        "net": "2026-12-18T17:12:00Z",
+        "precision": "Minute",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-18T17:04:00Z",
         "window_end": "2026-12-18T17:25:00Z",
-        "updated": "2026-12-14T07:36:06Z",
+        "updated": "2026-12-18T18:11:20Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 6A",
         "pad": "Launch Complex 9A",
         "location": "Taiyuan Satellite Launch Center, People's Republic of China",
         "europe": false,
-        "mission": "Details TBD.",
+        "mission": "The Yaogan 50-05 is a Chinese military “remote sensing” satellite of unknown purposes.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/71b49ac5-941f-4804-9943-e9346877914a/?format=json"
       },
