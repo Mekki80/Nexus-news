@@ -1,7 +1,11 @@
 {
   "updated": "2026-12-18T14:30:52.360520+00:00",
-  "last_attempt": "2026-12-18T14:30:52.360520+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-18T15:01:04.754797+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "history: TimeoutError",
+    "Santa Maria: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
