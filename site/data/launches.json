@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T05:31:01.332469+00:00",
-  "last_attempt": "2026-12-18T06:00:56.131722+00:00",
+  "updated": "2026-12-18T06:30:53.065428+00:00",
+  "last_attempt": "2026-12-18T06:30:53.065428+00:00",
   "errors": [
-    "world: TimeoutError",
     "Andoya: TimeoutError",
-    "Esrange: TimeoutError"
+    "Esrange: TimeoutError",
+    "Santa Maria: TimeoutError"
   ],
   "upcoming": [
     {
@@ -1973,6 +1973,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/?format=json"
     },
     {
+      "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
+      "name": "Falcon 9 Block 5 | Vast-PAM-1 (Vast ISS Mission 1)",
+      "net": "2027-07-13T00:00:00Z",
+      "precision": "Day",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-07-13T00:00:00Z",
+      "window_end": "2027-07-13T00:00:00Z",
+      "updated": "2026-11-24T19:49:08Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 40",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "Vast’s first private crew rotation to the International Space Station aboard a SpaceX Crew Dragon spacecraft, and NASA's 6th Private Astronaut Mission to the ISS.\r\n\r\nThe crew includes ESA/CNES astronaut Thomas Pesquet, who will serve as Commander for the mission, Czech astronaut Aleš Svoboda, and Greek astronaut Adrianos Golemis. The mission will carry 4 astronauts to and from the International Space Station for up to 2 weeks.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3a1a032-5cca-4733-9ca8-04a5a1dba222/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2536,25 +2555,6 @@
   ],
   "snapshots": {
     "world": [
-      {
-        "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-        "name": "Falcon 9 Block 5 | USSF-491",
-        "net": "2026-12-17T06:19:16Z",
-        "precision": "Second",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-17T02:21:00Z",
-        "window_end": "2026-12-17T06:21:00Z",
-        "updated": "2026-12-17T13:42:21Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json"
-      },
       {
         "id": "71b49ac5-941f-4804-9943-e9346877914a",
         "name": "Long March 6A | Unknown Payload",
@@ -4435,6 +4435,25 @@
         "mission": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats w",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/?format=json"
+      },
+      {
+        "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
+        "name": "Falcon 9 Block 5 | Vast-PAM-1 (Vast ISS Mission 1)",
+        "net": "2027-07-13T00:00:00Z",
+        "precision": "Day",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-07-13T00:00:00Z",
+        "window_end": "2027-07-13T00:00:00Z",
+        "updated": "2026-11-24T19:49:08Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "Vast’s first private crew rotation to the International Space Station aboard a SpaceX Crew Dragon spacecraft, and NASA's 6th Private Astronaut Mission to the ISS.\r\n\r\nThe crew includes ESA/CNES astronaut Thomas Pesquet, who will serve as Commander for the mission, Czech astronaut Aleš Svoboda, and Greek astronaut Adrianos Golemis. The mission will carry 4 astronauts to and from the International Space Station for up to 2 weeks.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/f3a1a032-5cca-4733-9ca8-04a5a1dba222/?format=json"
       }
     ],
     "history": [
