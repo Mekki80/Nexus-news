@@ -1,5 +1,5 @@
 {
-  "last_attempt": "2026-12-17T00:01:31.149602+00:00",
+  "last_attempt": "2026-12-18T00:30:49.182832+00:00",
   "series": {
     "gdp": {
       "indicator": "NY.GDP.MKTP.KD.ZG",
@@ -152,5 +152,9 @@
       "updated": "2026-12-17T00:01:31.154879+00:00"
     }
   },
-  "errors": []
+  "errors": [
+    "gdp",
+    "inflation",
+    "unemployment"
+  ]
 }
