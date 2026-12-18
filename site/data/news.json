@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-18T07:01:10.377614+00:00",
-  "last_attempt": "2026-12-18T07:01:10.377614+00:00",
+  "updated": "2026-12-18T07:31:05.840338+00:00",
+  "last_attempt": "2026-12-18T07:31:05.840338+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "efe8fdac0ce16554613e",
+      "title": "Ukrainian forces attack Crimean Bridge, traffic suspended",
+      "url": "https://tass.com/emergencies/2237511",
+      "summary": "All relevant emergency services are at the scene, Crimea head Sergey Aksyonov said",
+      "published": "2026-12-18T07:16:28+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "cfb3e6171947b2566e74",
+      "title": "Russian stock indices edge down as main trading session opens on Moscow Exchange",
+      "url": "https://tass.com/economy/2237509",
+      "summary": "By 9:16 a.m. Moscow time, losses had narrowed, with the MOEX Index down 0.21% at 2,194.25 points and the RTS Index down 0.21% at 829.96 points",
+      "published": "2026-12-18T07:10:41+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "7573458f0cee8af815cf",
@@ -549,6 +581,22 @@
     },
     {
       "image": null,
+      "id": "f2b63d826c4c0b7d98ab",
+      "title": "Russian Offensive Campaign Assessment, December 17, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5",
+      "summary": "Russian Offensive Campaign Assessment, December 17, 2026 Institute for the Study of War",
+      "published": "2026-12-18T03:30:36+00:00",
+      "source": "ISW – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "fe3556b0d5b8f3b20d93",
       "title": "Romania sanoo estäneensä viime kuukausina useita Venäjän sabotaasiyrityksiä - Yle",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3eFFXSmVIb1hRNlpxeFR0QWQzQ0FMc2p3aFY0NW9mWmFmOWJXTXpZUzZjUFV2dTBiTkpVLWw5eWRXQQ?oc=5",
@@ -634,6 +682,22 @@
       "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "d83cb3c9a84eab16c26e",
+      "title": "5th Accession Conference with Ukraine, 18 December 2026 - Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ2JtekV0ek8wSlhGb1phSjdPTmlLNjFOVnh0WldHeHlPUnZBTDlpN09tOEdqb1pXMjJxYUFmLUs0azZjWEptbVlFT3o5dVhzcVI5MU1PRFBTSGJXWmxIeWRUUEttSnJDdWZxMEVraEJWaVM5STBtQVZpbGhpZERZN1Y4RDdKTklTYzZhbjdjeHVWSWpDZ3JiNy1UNDZPclk?oc=5",
+      "summary": "5th Accession Conference with Ukraine, 18 December 2026 Council, European Union",
+      "published": "2026-12-18T01:38:42+00:00",
+      "source": "EU – uutishaku",
+      "category": "ukraine",
+      "kind": "official",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -750,6 +814,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "421bb8f5761c004e0894",
+      "title": "Claimed Russian Advances in Eastern Ukraine, Dec. 17, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZm13OHh6bTRMNXhZVDB0Q0p3T0JCWmJ5Ul93MEhBUXZZVDNPa09SQXJ5SDlQRUQweXhaTmdjSXJRVERJNjNHYzU1Z0tXOF9saGVzc1NNQnBTUzVKdUEtRGNsNGcwWDFHWjlvbmpYZWRFX0J4YUtfNWk0WUJDRHJtZzhleFBoNVRKaWhEX1FSWUxXNDlzVDZXY1E4OVlnbXRzaFhBOGdUbEFNRnB6MUZQYWpYdGtYZjZ0dUYxWlFaMzhBc3NMWjZUZDh4M0VvN1dRTnNPeEJ0S2p1Mkp6NnZPR0NmdEhacDA3MzdTYTF5Uk5MVngwdlE?oc=5",
+      "summary": "Claimed Russian Advances in Eastern Ukraine, Dec. 17, 2026 Institute for the Study of War",
+      "published": "2026-12-17T23:44:42+00:00",
+      "source": "ISW – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -6118,86 +6198,6 @@
       "related": []
     },
     {
-      "image": "https://meduza.io/image/attachments/images/013/108/424/small/ycHWTjkkrafGI_vvwZJ-Bw",
-      "id": "7bd12faaf2995379def1",
-      "title": "Russian rock legends DDT release new album ‘Kher’ (‘Crap’), with songs by war critic Yuri Shevchuk about the war, nuclear fallout, and emigration",
-      "url": "https://meduza.io/en/feature/2026/12/16/russian-rock-legends-ddt-release-new-album-kher-crap-with-songs-by-war-critic-yuri-shevchuk-about-the-war-nuclear-fallout-and-emigration",
-      "summary": "The band DDT has released a new album, “Kher” (“Crap”), featuring 12 songs that Yuri Shevchuk wrote from 2024 through 2026.",
-      "published": "2026-12-16T20:37:10+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "5c020d0a5dd6b96c82a2",
-      "title": "UN General Assembly passes Russian resolution on combating glorification of Nazism",
-      "url": "https://tass.com/politics/2236529",
-      "summary": "The document was supported by 123 states",
-      "published": "2026-12-16T20:34:39+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "450bc49e13726b42b363",
-      "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami - The White House (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX19PbmRWbzJVWUNfNDl2aUQ1RUgyLXp0T2NwOVJuUVFWTGtFT2pMRUN4Mlhtei1Pd3p2TUZNWFc5TW9iazVtNDJFOTVYTFVRRjR6RF9md1BYZmxJVVN6cUloY2E2VVV6ckdNZ2RPeUxnN1ZZczg4NVBLcl9XbFh1OHI4c3gwUFJWVTQtNXFXRHl3SHlncm15cHg3cnZLbmtBZ1VuS1UtcjU4NWQ3NFp4dS1ZT09IWHc0YmkxRmRyRU1jTkdFa1d4c2RTT3c2QnBGeFE?oc=5",
-      "summary": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami The White House (.gov)",
-      "published": "2026-12-16T20:30:00+00:00",
-      "source": "Yhdysvaltain hallinto – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/image/attachments/images/013/110/872/original/1ridFl8Efpi1CVhSB6jVog",
-      "id": "cd0e62ee9c7fd7c1a8e4",
-      "title": "Latvia’s leaders say they will look into revoked residence permits for exiled Russian journalists",
-      "url": "https://meduza.io/en/news/2026/12/16/latvia-s-leaders-say-they-will-look-into-revoked-residence-permits-for-exiled-russian-journalists",
-      "summary": "Latvian President Edgars Rinkēvičs and Prime Minister Andris Kulbergs have commented on reports that several independent Russian journalists were unable to renew their temporary residence permits in the country. Meduza was among the outlets that reported on the situation.",
-      "published": "2026-12-16T20:26:35+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/image/attachments/images/013/102/784/small/hsfqImBEF221_6lx6kYfjA",
-      "id": "c4835aa641638ee15333",
-      "title": "Putin’s deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn’t want peace.",
-      "url": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
-      "summary": "Donald Trump believes that Vladimir Putin wants to make a peace deal and stop the war, and that Volodymyr Zelensky does not.",
-      "published": "2026-12-16T20:20:55+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
       "image": null,
       "id": "f2fa605e58ec3ccf4577",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -7758,8 +7758,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7769,8 +7769,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7780,8 +7780,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7791,8 +7791,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7802,8 +7802,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7813,8 +7813,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7823,9 +7823,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
       "last_success": "2026-12-18T06:31:19.519169+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Meduza (EN)",
@@ -7834,8 +7834,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7845,8 +7845,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7856,8 +7856,8 @@
       "count": 25,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7866,30 +7866,30 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
       "last_success": "2026-12-18T05:31:13.757774+00:00",
-      "failures": 3
+      "failures": 4
     },
     {
       "name": "Reuters – uutishaku",
+      "category": "ukraine",
+      "ok": false,
+      "error": "HTTPError 429",
+      "kind": "media",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "failures": 1
+    },
+    {
+      "name": "ISW – uutishaku",
       "category": "ukraine",
       "ok": true,
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
-    },
-    {
-      "name": "ISW – uutishaku",
-      "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
-      "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T05:31:13.757774+00:00",
-      "failures": 3
     },
     {
       "name": "OpenAI",
@@ -7898,8 +7898,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7909,8 +7909,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7920,8 +7920,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7931,20 +7931,19 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
       "last_success": "2026-12-18T07:01:10.377614+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7953,8 +7952,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7963,9 +7962,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
       "last_success": "2026-12-18T06:01:40.376260+00:00",
-      "failures": 2
+      "failures": 3
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
@@ -7974,8 +7973,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -7984,9 +7983,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
       "last_success": "2026-12-18T06:31:19.519169+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "EU – uutishaku",
@@ -7995,29 +7994,31 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T06:31:19.519169+00:00",
-      "failures": 1
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
+      "failures": 0
     },
     {
       "name": "Kyiv Independent – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T06:31:19.519169+00:00",
-      "failures": 1
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
+      "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
@@ -8026,8 +8027,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8037,8 +8038,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8048,8 +8049,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8059,8 +8060,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8070,8 +8071,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8080,9 +8081,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
       "last_success": "2026-12-17T17:31:20.120355+00:00",
-      "failures": 27
+      "failures": 28
     },
     {
       "name": "arXiv – tekoäly",
@@ -8091,8 +8092,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8102,8 +8103,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8113,8 +8114,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8124,8 +8125,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8135,8 +8136,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8146,8 +8147,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8157,8 +8158,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     },
     {
@@ -8168,26 +8169,25 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-18T07:01:10.377614+00:00",
-      "last_success": "2026-12-18T07:01:10.377614+00:00",
+      "checked": "2026-12-18T07:31:05.840338+00:00",
+      "last_success": "2026-12-18T07:31:05.840338+00:00",
       "failures": 0
     }
   ],
   "errors": [
     "Kyiv Independent",
     "Yle – uutishaku",
-    "ISW – uutishaku",
+    "Reuters – uutishaku",
+    "Anthropic – uutishaku",
     "BOFIT – uutishaku",
     "NATO – uutishaku",
-    "Yhdysvaltain hallinto – uutishaku",
-    "Kyiv Independent – uutishaku",
     "The Robot Report"
   ],
   "ai_usage": {
     "day": "2026-12-18",
-    "calls": 2,
-    "last_call": "2026-12-18T04:01:28.831793+00:00",
-    "status": "scheduled_pause"
+    "calls": 3,
+    "last_call": "2026-12-18T07:31:05.840338+00:00",
+    "status": "http_503"
   },
   "digest": {
     "day": "2026-12-18",
