@@ -1,20 +1,18 @@
 {
-  "updated": "2026-12-19T08:01:02.858364+00:00",
-  "last_attempt": "2026-12-19T08:01:02.858364+00:00",
-  "errors": [
-    "Santa Maria: TimeoutError"
-  ],
+  "updated": "2026-12-19T08:31:17.530436+00:00",
+  "last_attempt": "2026-12-19T08:31:17.530436+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T08:54:00Z",
+      "net": "2026-12-19T09:19:00Z",
       "precision": "Minute",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-19T08:54:00Z",
       "window_end": "2026-12-19T11:18:00Z",
-      "updated": "2026-12-19T08:00:34Z",
+      "updated": "2026-12-19T08:22:23Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 40",
@@ -24,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
       "change": {
-        "previous_net": "2026-12-19T08:53:00Z",
+        "previous_net": "2026-12-19T08:54:00Z",
         "previous_precision": "Minute",
-        "previous_window_start": "2026-12-19T08:53:00Z",
+        "previous_window_start": "2026-12-19T08:54:00Z",
         "previous_window_end": "2026-12-19T11:18:00Z",
-        "detected": "2026-12-19T07:31:16.691048+00:00"
+        "detected": "2026-12-19T08:31:17.530436+00:00"
       }
     },
     {
@@ -2612,13 +2610,13 @@
       {
         "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
         "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-        "net": "2026-12-19T08:54:00Z",
+        "net": "2026-12-19T09:19:00Z",
         "precision": "Minute",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-19T08:54:00Z",
         "window_end": "2026-12-19T11:18:00Z",
-        "updated": "2026-12-19T08:00:34Z",
+        "updated": "2026-12-19T08:22:23Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 40",

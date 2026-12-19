@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T08:01:31.905988+00:00",
-  "last_attempt": "2026-12-19T08:01:31.905988+00:00",
+  "updated": "2026-12-19T08:31:22.602556+00:00",
+  "last_attempt": "2026-12-19T08:31:22.602556+00:00",
   "trigger": "workflow_dispatch",
   "items": [
     {
@@ -594,7 +594,7 @@
       "id": "e8df26e6d6495658aa6d",
       "title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
       "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-      "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:54 a.m. EST (0854 UTC).",
+      "summary": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for 4:19 a.m. EST (0919 UTC).",
       "published": "2026-12-18T22:46:37+00:00",
       "source": "Spaceflight Now",
       "category": "space",
@@ -7765,20 +7765,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "SpaceNews",
@@ -7787,31 +7786,29 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "ok": false,
+      "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "European Spaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "ok": false,
+      "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Spaceflight Now",
@@ -7820,20 +7817,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meduza (EN)",
@@ -7842,8 +7838,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
@@ -7853,8 +7849,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
@@ -7864,41 +7860,39 @@
       "count": 19,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
       "ok": false,
-      "error": "HTTPError 429",
+      "error": "HTTPError 503",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:31:22.380755+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "OpenAI",
@@ -7907,20 +7901,19 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Hugging Face",
@@ -7929,8 +7922,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
@@ -7940,8 +7933,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
@@ -7950,9 +7943,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:31:22.380755+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7961,30 +7954,29 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
       "ok": false,
-      "error": "HTTPError 429",
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:02:00.393223+00:00",
-      "failures": 2
+      "failures": 3
     },
     {
       "name": "NATO – uutishaku",
@@ -7992,84 +7984,79 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:31:22.380755+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
       "ok": false,
-      "error": "HTTPError 429",
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:31:22.380755+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "ok": false,
-      "error": "HTTPError 429",
+      "error": "HTTPError 503",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:31:22.380755+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8078,8 +8065,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
@@ -8089,8 +8076,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
-      "last_success": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
+      "last_success": "2026-12-19T08:31:22.602556+00:00",
       "failures": 0
     },
     {
@@ -8099,9 +8086,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 7
+      "failures": 8
     },
     {
       "name": "arXiv – robotiikka",
@@ -8109,52 +8096,49 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 7
+      "failures": 8
     },
     {
       "name": "SpaceX – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "JPL – uutishaku",
       "category": "space",
       "ok": false,
-      "error": "HTTPError 429",
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:31:22.380755+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 503",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T08:01:31.905988+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -8162,9 +8146,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T07:31:22.380755+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -8172,21 +8156,37 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-19T08:01:31.905988+00:00",
+      "checked": "2026-12-19T08:31:22.602556+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 7
+      "failures": 8
     }
   ],
   "errors": [
+    "ESA",
+    "NASASpaceflight",
+    "European Spaceflight",
+    "Kyiv Independent",
+    "Yle – uutishaku",
+    "Reuters – uutishaku",
     "ISW – uutishaku",
+    "Google DeepMind",
     "Anthropic – uutishaku",
+    "BOFIT – uutishaku",
     "Suomen viranomaiset – uutishaku",
     "NATO – uutishaku",
+    "EU – uutishaku",
     "Yhdysvaltain hallinto – uutishaku",
     "Kyiv Independent – uutishaku",
+    "Mistral AI – uutishaku",
+    "Microsoft AI – uutishaku",
+    "NVIDIA – uutishaku",
+    "Meta AI – uutishaku",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
+    "SpaceX – uutishaku",
     "JPL – uutishaku",
+    "Blue Origin – uutishaku",
+    "Arianespace – uutishaku",
     "Euroopan avaruusteollisuus – uutishaku",
     "arXiv – astrofysiikka"
   ],
