@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T14:30:54.227052+00:00",
-  "last_attempt": "2026-12-19T14:30:54.227052+00:00",
+  "updated": "2026-12-19T15:00:59.942651+00:00",
+  "last_attempt": "2026-12-19T15:00:59.942651+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -1280,6 +1280,32 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/?format=json"
     },
     {
+      "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
+      "net": "2027-06-30T00:00:00Z",
+      "precision": "Year Half 1",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-06-30T00:00:00Z",
+      "window_end": "2027-06-30T00:00:00Z",
+      "updated": "2026-12-18T14:17:09Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "europe": false,
+      "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Quarter 4",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-18T14:30:52.360520+00:00"
+      }
+    },
+    {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
       "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
       "net": "2027-06-30T00:00:00Z",
@@ -1660,32 +1686,6 @@
       "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
-    },
-    {
-      "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-      "net": "2027-06-30T00:00:00Z",
-      "precision": "Year Half 1",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-06-30T00:00:00Z",
-      "window_end": "2027-06-30T00:00:00Z",
-      "updated": "2026-12-18T14:17:09Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json",
-      "change": {
-        "previous_net": "2026-12-31T00:00:00Z",
-        "previous_precision": "Quarter 4",
-        "previous_window_start": "2026-12-31T00:00:00Z",
-        "previous_window_end": "2026-12-31T00:00:00Z",
-        "detected": "2026-12-18T14:30:52.360520+00:00"
-      }
     },
     {
       "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
@@ -2563,7 +2563,7 @@
       "status_name": "Launch Successful",
       "window_start": "2026-11-29T15:47:23Z",
       "window_end": "2026-11-29T15:47:23Z",
-      "updated": "2026-12-18T14:59:44Z",
+      "updated": "2026-12-19T14:57:35Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 40",
@@ -3793,6 +3793,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/?format=json"
       },
       {
+        "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
+        "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
+        "net": "2027-06-30T00:00:00Z",
+        "precision": "Year Half 1",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-06-30T00:00:00Z",
+        "window_end": "2027-06-30T00:00:00Z",
+        "updated": "2026-12-18T14:17:09Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "europe": false,
+        "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json"
+      },
+      {
         "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
         "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A",
         "net": "2027-06-30T00:00:00Z",
@@ -4152,25 +4171,6 @@
         "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
-      },
-      {
-        "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
-        "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer C",
-        "net": "2027-06-30T00:00:00Z",
-        "precision": "Year Half 1",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-06-30T00:00:00Z",
-        "window_end": "2027-06-30T00:00:00Z",
-        "updated": "2026-12-18T14:17:09Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json"
       },
       {
         "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
@@ -4848,7 +4848,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-11-29T15:47:23Z",
         "window_end": "2026-11-29T15:47:23Z",
-        "updated": "2026-12-18T14:59:44Z",
+        "updated": "2026-12-19T14:57:35Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 40",
