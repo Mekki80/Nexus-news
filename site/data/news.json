@@ -1,8 +1,101 @@
 {
-  "updated": "2026-12-19T06:01:28.286504+00:00",
-  "last_attempt": "2026-12-19T06:01:28.286504+00:00",
+  "updated": "2026-12-19T06:31:05.993906+00:00",
+  "last_attempt": "2026-12-19T06:31:05.993906+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "8b77a9f9678acc912930",
+      "title": "Air defenses intercept 180 Ukrainian UAVs over Russian regions overnight",
+      "url": "https://tass.com/defense/2238249",
+      "summary": "UAVs also destroyed over the Republic of Crimea and the waters of the Sea of Azov and the Black Sea, Defense Ministry reported",
+      "published": "2026-12-19T06:08:42+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 65,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Venäjä väittää torjuneensa yön aikana 180 ukrainalaista lennokkia",
+      "fi_summary": "Venäjän puolustusministeriö väittää torjuneensa 180 lennokkia eri alueilla sekä tuhonneensa niitä Krimin, Asovanmeren ja Mustanmeren yllä.",
+      "ai_caution": "Valtiollisen median vahvistamaton sotaväite."
+    },
+    {
+      "image": null,
+      "id": "73c31d5f804c509fe6fe",
+      "title": "Russian forces strike Eskhar heat and power plant in Kharkov Region",
+      "url": "https://tass.com/defense/2238245",
+      "summary": "Also struck an electrical substation in the Vinnitsa Region, Russia’s Defense Ministry reported",
+      "published": "2026-12-19T06:06:31+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 65,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Venäjä väittää iskeneensä Eskharin lämpövoimalaan Harkovan alueella",
+      "fi_summary": "Venäjän puolustusministeriö väittää iskeneensä Eskharin lämpövoimalaitokseen Harkovan alueella sekä sähköasemaan Vinnitsan alueella.",
+      "ai_caution": "Valtiollisen median vahvistamaton sotaväite."
+    },
+    {
+      "image": null,
+      "id": "35a747673ffeb9b666c9",
+      "title": "Russian forces hit Preobrazhensky rail-and-road bridge in Zaporozhye",
+      "url": "https://tass.com/defense/2238243",
+      "summary": "It used to deliver weapons to Ukrainian battlegroups in Donbass, Russia’s Defense Ministry reported",
+      "published": "2026-12-19T06:04:52+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 65,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Venäjä väittää iskeneensä Preobraženskin siltaan Zaporižžjassa",
+      "fi_summary": "Venäjän puolustusministeriö väittää iskeneensä siltaan, jota se sanoo käytetyn aseiden toimittamiseen Donbassiin.",
+      "ai_caution": "Valtiollisen median vahvistamaton sotaväite."
+    },
+    {
+      "image": null,
+      "id": "16ca6f56de42dba0339a",
+      "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+      "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+      "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster… The post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+      "published": "2026-12-19T06:01:22+00:00",
+      "source": "NASASpaceflight",
+      "category": "space",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 60,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Starship Flight 16 siirtyy alustalle 2 Booster 24:n suoritettua tankkaustestin 39A:lla",
+      "fi_summary": "SpaceX:llä on kaksi Super Heavy -kantorakettia laukaisualustoilla kahdella eri rannikolla, samalla kun testaukset etenevät."
+    },
+    {
+      "image": null,
+      "id": "b3c3366d612a7b7ffc7c",
+      "title": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
+      "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/",
+      "summary": "The extent of the UK Government’s ownership of SaxaVord Spaceport has been revealed for the first time, almost two months after it completed a £30 million equity investment in the facility. Speaking before the Scottish Affairs Committee on 9 December, Secretary of State for Scotland Douglas Alexander revealed the approximate size of the government’s stake […] The post UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35% appeared ",
+      "published": "2026-12-19T06:00:22+00:00",
+      "source": "European Spaceflight",
+      "category": "space",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 50,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Britannian valtion osuuden SaxaVord-avaruuskeskuksesta kerrotaan olevan noin 35 prosenttia",
+      "fi_summary": "Britannian valtion omistusosuudeksi SaxaVord-avaruuskeskuksesta on paljastunut noin 35 prosenttia 30 miljoonan punnan sijoituksen jälkeen."
+    },
     {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
       "id": "3040a44c85de53a00293",
@@ -14,10 +107,12 @@
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 75,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäjän mukaan Ukraina iski Krimille vievään siltaan",
+      "fi_summary": "Venäjän liikenneministeriön mukaan junaliikenne keskeytettiin tilapäisesti iskun jälkeen, mutta tuhojen laajuus on toistaiseksi epäselvä."
     },
     {
       "image": null,
@@ -30,10 +125,13 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "APOD: 19. joulukuuta 2026 – Neulanreikäpanoraamasolargrafi",
+      "fi_summary": "NASAn Astronomy Picture of the Day esittelee päivittäin avaruuskuvan; aineistossa esiintyvä päiväys on joulukuulta 2026.",
+      "ai_caution": "Aineistossa esiintyy tulevaisuuden päivämäärä (2026)."
     },
     {
       "image": null,
@@ -46,10 +144,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 70,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäläisdiplomaatti väittää joidenkin naapurimaiden olevan valmiita vastaanottamaan ydinaseita",
+      "fi_summary": "Varaulkoministeri Mihail Galuzin väittää joidenkin Venäjän naapureiden olevan valmiita sijoittamaan ydinaseita ja Naton tekevän Itämerestä sisämertaan.",
+      "ai_caution": "Venäjän valtiollisen edustajan esittämä väite."
     },
     {
       "image": null,
@@ -62,10 +163,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Venäläisdiplomaatti: Venäjä ei salli ”pelejä” Kaliningradin alueen ympärillä",
+      "fi_summary": "Varaulkoministeri Mihail Galuzin väittää Liettuan pyrkivän vaikeuttamaan Kaliningradin huoltoa ja sanoo Moskovan seuraavan tilannetta tarkasti.",
+      "ai_caution": "Venäjän valtiollisen edustajan poliittinen lausunto tai väite."
     },
     {
       "image": null,
@@ -78,10 +182,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 35,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Tilt-Wing Test Rig Test 1 (TWTR1) -suorituskykydata julkaistu",
+      "fi_summary": "Uutta ilmailuteknologiaa varten julkaistiin testidataa, sillä nykyiset suunnittelutyökalut eivät ole täysin validoituja moniroottorisille aluksille."
     },
     {
       "image": null,
@@ -177,7 +283,9 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
-      "related": []
+      "related": [],
+      "fi_title": "Anthropic laajentaa tekoälytutkimuksensa suojatoimia",
+      "fi_summary": "Tekoäly-yhtiö Anthropic ilmoittaa laajentavansa tekoälytutkimukseensa liittyviä suojatoimia."
     },
     {
       "image": null,
@@ -255,6 +363,22 @@
     },
     {
       "image": null,
+      "id": "b7cfd4897dca75a3e6fa",
+      "title": "Russian Advances vs CoT in the Fortress Belt, Dec 18, 2026 - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNckZ6ckhFbnM0WFlGOFJtRGhPX1U0azgwMkhncnpGUHdNaHJaMy15dkN4cGF3NWE4ZVBOT1JuRkdCandHb18wVGpfYmZ4REd3Zm9JMFNCTDEtMHlvZjFNbzd4akRMRjhaTWp0ejRzRllVYzdaS3JJbE1UQy00clNXVjUtaGR3WlJCUDU2ZG4wQmxGTTdRUk9FNzQyc25sZUJhd2FsYTZLVjd4V0paY0hncHBpVDR3aWFocTBCVzlXdVVTX2lpN3ZnTlBKZ1B0eU1yeFlkbFZidUMwWGtxdEx0bU04Yk1kLXN3ZHUyUzFQczNWakVCeTloTg?oc=5",
+      "summary": "Russian Advances vs CoT in the Fortress Belt, Dec 18, 2026 Institute for the Study of War",
+      "published": "2026-12-19T01:12:51+00:00",
+      "source": "ISW – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "8f718cee077d4f1aaf2f",
       "title": "Russian Offensive Campaign Assessment, December 18, 2026 - Institute for the Study of War",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRnI0NWI2dXJzMmw3M1gtUkpHMzBQbm5uMFcyMnF2MlFsZDQyQm45Y2VXc19BSXk2YmhnWU1ldzE1VU4xOVd6enkzVHBYYkwzOXk5VFFLei1iSVhzMTU5a21UMEs5MW5BRVYwSlRuRDBydl85WUFBUTdqQnhyeXNlWkN3VzJ2SElSY291cXBuRjlUUVZHSU5rNUNZcUhBNlh1aTB1MzJ6U2FQVVZx?oc=5",
@@ -312,10 +436,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 40,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "a16z-sijoittaja Martin Casado: Tekoälyn kyberturva-apokalypsia ei tule pelätä",
+      "fi_summary": "Andreessen Horowitzin sijoittaja Martin Casado toteaa, ettei tekoälyyn liittyvä kyberturvallisuus pelota häntä, vaikka muita huolia on."
     },
     {
       "image": null,
@@ -376,10 +502,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 70,
+      "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "NASA julkaisi pienten satelliittien teknologiahankkeiden rahoitushaun",
+      "fi_summary": "NASA on julkaissut varhaisen vaiheen innovaatioita koskevan SmallSat Technology Partnerships -rahoitushaun."
     },
     {
       "image": null,
@@ -408,10 +536,12 @@
       "category": "space",
       "kind": "media",
       "topic_hint": null,
-      "score": 70,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "SpaceX valmistautuu laukaisemaan Amazonin Leo-satelliitteja Floridasta",
+      "fi_summary": "SpaceX laukaisee Amazonin Leo Falcon 4 -lennon satelliitteja Cape Canaveralista osana laajempaa 13 laukaisun sopimusta."
     },
     {
       "image": null,
@@ -498,10 +628,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 70,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "EFF vaatii Googlea sallimaan tekoälyn poiskytkemisen haussa ja julkaisi estolisäosan",
+      "fi_summary": "Digioikeusjärjestö EFF vaatii Googlelta mahdollisuutta kytkeä tekoäly pois ja julkaisi ilmaisen selainlaajennuksen tekoälytiivistelmien poistoon."
     },
     {
       "image": null,
@@ -530,10 +662,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Anthropic haluaa hidastaa tekoälykehitystä – Wall Street veikkaa kiihtymistä",
+      "fi_summary": "Wall Street ennustaa Anthropicille jättituloja, vaikka yhtiö, turvallisuustutkijat ja päättäjät ajavat kehityksen hidastamista."
     },
     {
       "image": null,
@@ -562,10 +696,12 @@
       "category": "ai",
       "kind": "media",
       "topic_hint": "robots",
-      "score": 55,
+      "score": 60,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Boston Dynamics tavoittelee Atlas-robotin nopeuden tuplaamista pilottihankkeen jälkeen",
+      "fi_summary": "Atlas-robotti suoritti 98 % osien lajittelusta Hyundain tehtaalla, mutta toimi puolet liian hitaasti ja vaati ihmisapua."
     },
     {
       "image": null,
@@ -756,10 +892,13 @@
       "category": "ai",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 30,
       "language": null,
       "feed_mode": "search",
-      "related": []
+      "related": [],
+      "fi_title": "Metan kohokohdat 2026: Muse, tekoälylasit ja positiivisen tekoälytulevaisuuden rakentaminen",
+      "fi_summary": "Facebookissa julkaistussa tiedotteessa listataan Metan kohokohtia, kuten Muse ja tekoälylasit, tulevaisuuden vuosiluvulla 2026.",
+      "ai_caution": "Aineistossa viitataan tulevaisuuteen (vuosi 2026)."
     },
     {
       "image": null,
@@ -1700,13 +1839,13 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcE1mWDBfMHgxNFNZQlJMVHhUOG1WRTdaZWVtSWgzY253SFNJS3M3Y1NuOUxVT1dLN0tTN2Q4cV9QdTZZaWJSQURqS1dzSUtyc1gtUkR1VE51anJCRzZxQ0hvdlRIb0Z2b01KdDlYenNYdEw4MkxWUWdKaEZHalBISjgzTVVvMlk0VWZ4U3F3ZUxGaTlwa2NGZndzYXpFS3NPbEpoVHFQMmlyanhZ?oc=5",
       "summary": "Two Ukrainian soldiers evacuated from front line positions after over 14 months The Kyiv Independent",
       "published": "2026-12-18T16:13:22+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -2760,13 +2899,13 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeWYzM01qTXAyM0N2eWlnVjZNRjBpM0lfNHBqbVRITEVwbFRxVDVwZFpfZDZYTXI2bVFuc0pGOGZ4cXpHeGxSYUo1QUJMSEFXbjA2c29yWkdqX0FOOHVHa3FFRkZudFhWWTlRQWlvYlNaX0pSTVdDVHVoRF9oN0lPWFVYblpNMkllejQ5N1JSNHh0dmFKbFZIVTVqQ1hCRkNPZl9JOVhNUjhXM292SFJzTnN3cGt6WnRueU9rSzlvSGNEVUJpMmMxb1NybzdEdXNWVlRRdWZMTEM?oc=5",
       "summary": "Dobropillia in Donetsk Oblast cleared of Russian troops despite being outnumbered 4 to 1, Ukrainian military says The Kyiv Independent",
       "published": "2026-12-18T12:48:52+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -5831,13 +5970,13 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcnJweU5aSG5YejRfTVZhZS1FWlFoQXlqWFVxMDktV2xhWE5wb1VFSW5lNndEanpxT2FSd0ZhQUxnRVhGa1U4OURpNnFFYW15YlU4ekZsSGkxNFBFUEhnREEwWEZ3V3ZlOVhnMEM5M2hpV3d3eEhScFNGZGVSQ1h5RThJV183Sy1yTUt0UTVtTE1jTTBLNUcwS3RkVGo2alh1WG5ZTklRNFUtNGNDMEdJ?oc=5",
       "summary": "'Hope dies at the end' — Triumph and heartbreak meet at Ukraine's largest POW exchange The Kyiv Independent",
       "published": "2026-12-17T18:59:32+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -6114,22 +6253,6 @@
     },
     {
       "image": null,
-      "id": "45b6ba8a8faac0def57f",
-      "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFY5TG1Ha1BsOXVHMjdBX0xBTFdNWWlqS1V6cjZiMHF4SThHY1dKY3E1M3RlSGZLZWwtckZYaDlINVhEZHl0cW9yUXpMVF90b0VETWdRaU9KSUVhUjdUMzZ1aWRTVmpreWRWMVlRUXBSVDhnSnZZSW5oVFhlalo3MllqdWRlMzU4REw2bU11dkRqeXB2WTRfUkNjNGE0Q0l2b3BsQ2VDUGp1Q1FXYjRxcUthVFBXZzRjalRjcl9MMHdCMjJ2aXc?oc=5",
-      "summary": "Peacemakers turned preppers, Nordics unite air power to deter Russia Reuters",
-      "published": "2026-12-17T18:04:35+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "96e93181cf895db75f24",
       "title": "Meta’s Muse wants to be the voice of your app",
       "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
@@ -6158,54 +6281,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "14bb5253312e0fe74c47",
-      "title": "Russian defense chief says army needs to expedite 'digital transformation'",
-      "url": "https://tass.com/defense/2237379",
-      "summary": "The ministry have outlined the framework for the armed forces’ digital architecture in 2026",
-      "published": "2026-12-17T17:57:25+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "ad260a5952a31513654a",
-      "title": "Russia’s latest Sarmat ICBM system assumes combat duty — Putin",
-      "url": "https://tass.com/politics/2237377",
-      "summary": "The first regiment has gone on combat duty rather than on experimental combat duty, the head of state stressed",
-      "published": "2026-12-17T17:55:57+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "70eb13e9ed3485b97ef6",
-      "title": "At the G20, Putin echoed Hitler to justify Russia’s war on Ukraine - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Dd3p0Tlh2N0hKV3VQUlpZR2J4WEhDUzBFMlcxenRKZlNGelE4Z0tFSUpuc0I5anZVVjBvMjFUR1ZzVHRicG02MlZRcW01OFlSdjNkZGpRZlpEV0JsT1BNY1RURnZScDdFRi1kQW94RVpMME5lWWNn?oc=5",
-      "summary": "At the G20, Putin echoed Hitler to justify Russia’s war on Ukraine The Kyiv Independent",
-      "published": "2026-12-17T17:55:20+00:00",
-      "source": "Kyiv Independent – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -7519,38 +7594,6 @@
     },
     {
       "image": null,
-      "id": "93de2c2354de060418d9",
-      "title": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing - NASA Jet Propulsion Laboratory (JPL) (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblNIWVpQeDU1N29HN0gwbzZSQTVSTXhZUVlpZkEtbUVybGQ1OWo1X1NBWmdUVjNtY2dIOGc0TFNrQlZuVzRnU2RiMXlPTWdVclhrM1U5MENLTTRsWnJBODFfNVI1aE5rNTViOUJYNFZVSUdLMmZnVUtFUnhaWk1VS0k5a3VJeXVYSjNuYV92cjJjU2E3WVpKZ1g1SGE?oc=5",
-      "summary": "NASA’s SkyFall Mission Completes Initial Wind Tunnel Rotor Testing NASA Jet Propulsion Laboratory (JPL) (.gov)",
-      "published": "2026-12-16T19:53:30+00:00",
-      "source": "JPL – uutishaku",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "b85a19092755a25fc508",
-      "title": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZHUxZFVjdWNybFVOZDgxMUs3eENRa3pQN0tiZ3dtZmFRWXVoajA0NXptZzE0d0kyazMyRUZWY1NRZGRudHI4eVZjU0ttcWJrUEhJeWxHSGdybVZGdWJ0ZmpqTVk0LV9NU0U2YXREa2VpazdZRDNsSE5YU2xlZ1NNZjZXOUJxLW5lMzBhTFRrQ2oyWGtlNVpFbTZpOXprRjhBRW1oUzNyd2JwZGJuM0xuMW5KQ1pyYnlh?oc=5",
-      "summary": "X-ray Telescope Ends Operations, Crew Works Science and Spacesuits NASA (.gov)",
-      "published": "2026-12-16T19:49:42+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "c0a2bc366fa1e4fb4196",
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
@@ -7750,8 +7793,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7761,8 +7804,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7772,29 +7815,31 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 403",
+      "ok": true,
+      "count": 10,
+      "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:01:28.111084+00:00",
-      "failures": 2
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
+      "failures": 0
     },
     {
       "name": "European Spaceflight",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 403",
+      "ok": true,
+      "count": 10,
+      "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:01:28.111084+00:00",
-      "failures": 2
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
+      "failures": 0
     },
     {
       "name": "Spaceflight Now",
@@ -7803,8 +7848,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7814,8 +7859,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7825,8 +7870,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7836,8 +7881,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7847,8 +7892,8 @@
       "count": 17,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7857,9 +7902,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
       "last_success": "2026-12-19T03:01:53.764116+00:00",
-      "failures": 6
+      "failures": 7
     },
     {
       "name": "Reuters – uutishaku",
@@ -7868,8 +7913,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7879,8 +7924,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7890,8 +7935,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7900,9 +7945,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
       "last_success": "2026-12-19T05:01:28.111084+00:00",
-      "failures": 2
+      "failures": 3
     },
     {
       "name": "Hugging Face",
@@ -7911,8 +7956,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7922,8 +7967,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7933,8 +7978,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7944,8 +7989,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7955,8 +8000,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -7965,9 +8010,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
       "last_success": "2026-12-19T05:31:14.264641+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "NATO – uutishaku",
@@ -7975,30 +8020,30 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
       "last_success": "2026-12-19T05:31:14.264641+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "EU – uutishaku",
+      "category": "ukraine",
+      "ok": false,
+      "error": "HTTPError 429",
+      "kind": "official",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "failures": 1
+    },
+    {
+      "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
       "ok": true,
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
-    },
-    {
-      "name": "Yhdysvaltain hallinto – uutishaku",
-      "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
-      "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:31:14.264641+00:00",
-      "failures": 1
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -8007,8 +8052,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -8018,8 +8063,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -8029,29 +8074,31 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:31:14.264641+00:00",
-      "failures": 1
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
+      "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:31:14.264641+00:00",
-      "failures": 1
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
+      "failures": 0
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8060,8 +8107,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -8071,8 +8118,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -8081,9 +8128,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 3
+      "failures": 4
     },
     {
       "name": "arXiv – robotiikka",
@@ -8091,19 +8138,20 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 3
+      "failures": 4
     },
     {
       "name": "SpaceX – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:31:14.264641+00:00",
-      "failures": 1
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
+      "failures": 0
     },
     {
       "name": "JPL – uutishaku",
@@ -8112,8 +8160,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
@@ -8123,29 +8171,31 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
       "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:01:28.111084+00:00",
-      "failures": 2
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
+      "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
-      "last_success": "2026-12-19T05:31:14.264641+00:00",
-      "failures": 1
+      "checked": "2026-12-19T06:31:05.993906+00:00",
+      "last_success": "2026-12-19T06:31:05.993906+00:00",
+      "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -8153,33 +8203,27 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-19T06:01:28.286504+00:00",
+      "checked": "2026-12-19T06:31:05.993906+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 3
+      "failures": 4
     }
   ],
   "errors": [
-    "NASASpaceflight",
-    "European Spaceflight",
     "Yle – uutishaku",
     "Google DeepMind",
     "Suomen viranomaiset – uutishaku",
     "NATO – uutishaku",
-    "Yhdysvaltain hallinto – uutishaku",
-    "NVIDIA – uutishaku",
-    "Meta AI – uutishaku",
+    "EU – uutishaku",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
-    "SpaceX – uutishaku",
-    "Arianespace – uutishaku",
-    "Euroopan avaruusteollisuus – uutishaku",
     "arXiv – astrofysiikka"
   ],
   "ai_usage": {
     "day": "2026-12-19",
-    "calls": 2,
-    "last_call": "2026-12-19T03:01:53.764116+00:00",
-    "status": "scheduled_pause"
+    "calls": 3,
+    "last_call": "2026-12-19T06:31:05.993906+00:00",
+    "status": "ok",
+    "last_translated": 18
   },
   "digest": {
     "day": "2026-12-18",
