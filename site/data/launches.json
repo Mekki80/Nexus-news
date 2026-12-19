@@ -1,21 +1,18 @@
 {
-  "updated": "2026-12-19T06:30:51.717593+00:00",
-  "last_attempt": "2026-12-19T07:01:23.761879+00:00",
-  "errors": [
-    "world: TimeoutError",
-    "Andoya: TimeoutError"
-  ],
+  "updated": "2026-12-19T07:31:16.691048+00:00",
+  "last_attempt": "2026-12-19T07:31:16.691048+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-      "net": "2026-12-19T08:53:00Z",
+      "net": "2026-12-19T08:54:00Z",
       "precision": "Minute",
       "status": 1,
       "status_name": "Go for Launch",
-      "window_start": "2026-12-19T08:53:00Z",
+      "window_start": "2026-12-19T08:54:00Z",
       "window_end": "2026-12-19T11:18:00Z",
-      "updated": "2026-12-18T22:55:09Z",
+      "updated": "2026-12-19T07:27:27Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 40",
@@ -25,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
       "change": {
-        "previous_net": "2026-12-31T00:00:00Z",
-        "previous_precision": "Month",
-        "previous_window_start": "2026-12-31T00:00:00Z",
-        "previous_window_end": "2026-12-31T00:00:00Z",
-        "detected": "2026-12-09T20:31:03.468398+00:00"
+        "previous_net": "2026-12-19T08:53:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2026-12-19T08:53:00Z",
+        "previous_window_end": "2026-12-19T11:18:00Z",
+        "detected": "2026-12-19T07:31:16.691048+00:00"
       }
     },
     {
@@ -2613,13 +2610,13 @@
       {
         "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
         "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-        "net": "2026-12-19T08:53:00Z",
+        "net": "2026-12-19T08:54:00Z",
         "precision": "Minute",
         "status": 1,
         "status_name": "Go for Launch",
-        "window_start": "2026-12-19T08:53:00Z",
+        "window_start": "2026-12-19T08:54:00Z",
         "window_end": "2026-12-19T11:18:00Z",
-        "updated": "2026-12-18T22:55:09Z",
+        "updated": "2026-12-19T07:27:27Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 40",
