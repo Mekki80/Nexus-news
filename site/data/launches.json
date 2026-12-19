@@ -1,7 +1,9 @@
 {
   "updated": "2026-12-19T11:31:09.471463+00:00",
-  "last_attempt": "2026-12-19T11:31:09.471463+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-19T12:01:04.244999+00:00",
+  "errors": [
+    "world: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -2111,7 +2113,7 @@
       "status_name": "Launch in Flight",
       "window_start": "2026-12-19T08:54:00Z",
       "window_end": "2026-12-19T11:18:00Z",
-      "updated": "2026-12-19T11:31:07Z",
+      "updated": "2026-12-19T11:40:12Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 40",
@@ -4487,7 +4489,7 @@
         "status_name": "Launch in Flight",
         "window_start": "2026-12-19T08:54:00Z",
         "window_end": "2026-12-19T11:18:00Z",
-        "updated": "2026-12-19T11:31:07Z",
+        "updated": "2026-12-19T11:40:12Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 40",
