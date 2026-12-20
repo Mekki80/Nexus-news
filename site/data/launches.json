@@ -1,7 +1,12 @@
 {
   "updated": "2026-12-20T11:30:53.124124+00:00",
-  "last_attempt": "2026-12-20T11:30:53.124124+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-20T12:01:07.219480+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "history: TimeoutError",
+    "SaxaVord: TimeoutError",
+    "Esrange: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
