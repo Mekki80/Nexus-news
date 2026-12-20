@@ -1,7 +1,9 @@
 {
-  "updated": "2026-12-20T22:36:25.157921+00:00",
-  "last_attempt": "2026-12-20T22:36:25.157921+00:00",
-  "errors": [],
+  "updated": "2026-12-20T23:01:05.109870+00:00",
+  "last_attempt": "2026-12-20T23:01:05.109870+00:00",
+  "errors": [
+    "Santa Maria: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -12,7 +14,7 @@
       "status_name": "Go for Launch",
       "window_start": "2026-12-21T00:35:00Z",
       "window_end": "2026-12-21T01:00:00Z",
-      "updated": "2026-12-17T18:46:28Z",
+      "updated": "2026-12-20T22:51:09Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 8A",
       "pad": "Commercial LC-1",
@@ -2623,7 +2625,7 @@
         "status_name": "Go for Launch",
         "window_start": "2026-12-21T00:35:00Z",
         "window_end": "2026-12-21T01:00:00Z",
-        "updated": "2026-12-17T18:46:28Z",
+        "updated": "2026-12-20T22:51:09Z",
         "provider": "China Aerospace Science and Technology Corporation",
         "rocket": "Long March 8A",
         "pad": "Commercial LC-1",
