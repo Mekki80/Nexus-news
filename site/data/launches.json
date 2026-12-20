@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-20T19:30:53.570791+00:00",
-  "last_attempt": "2026-12-20T19:30:53.570791+00:00",
+  "updated": "2026-12-20T20:01:13.742760+00:00",
+  "last_attempt": "2026-12-20T20:01:13.742760+00:00",
   "errors": [],
   "upcoming": [
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-20T21:01:29Z",
+      "net": "2026-12-20T21:10:45Z",
       "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-20T21:00:00Z",
       "window_end": "2026-12-20T22:15:00Z",
-      "updated": "2026-12-20T19:02:29Z",
+      "updated": "2026-12-20T20:01:10Z",
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "pad": "Orbital Launch Pad 2",
@@ -22,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
       "change": {
-        "previous_net": "2026-12-20T21:00:00Z",
-        "previous_precision": "Minute",
+        "previous_net": "2026-12-20T21:01:29Z",
+        "previous_precision": "Second",
         "previous_window_start": "2026-12-20T21:00:00Z",
         "previous_window_end": "2026-12-20T22:15:00Z",
-        "detected": "2026-12-20T17:01:04.530231+00:00"
+        "detected": "2026-12-20T20:01:13.742760+00:00"
       }
     },
     {
@@ -2617,13 +2617,13 @@
       {
         "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-20T21:01:29Z",
+        "net": "2026-12-20T21:10:45Z",
         "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-20T21:00:00Z",
         "window_end": "2026-12-20T22:15:00Z",
-        "updated": "2026-12-20T19:02:29Z",
+        "updated": "2026-12-20T20:01:10Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
