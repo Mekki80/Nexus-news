@@ -1,44 +1,20 @@
 {
-  "updated": "2026-12-20T16:30:56.912250+00:00",
-  "last_attempt": "2026-12-20T16:30:56.912250+00:00",
-  "errors": [],
+  "updated": "2026-12-20T17:01:04.530231+00:00",
+  "last_attempt": "2026-12-20T17:01:04.530231+00:00",
+  "errors": [
+    "Esrange: TimeoutError"
+  ],
   "upcoming": [
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-20T20:59:29Z",
-      "precision": "Second",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-20T20:45:00Z",
-      "window_end": "2026-12-21T00:45:00Z",
-      "updated": "2026-12-20T08:22:21Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
-      "change": {
-        "previous_net": "2026-12-20T20:45:00Z",
-        "previous_precision": "Minute",
-        "previous_window_start": "2026-12-20T20:45:00Z",
-        "previous_window_end": "2026-12-21T00:45:00Z",
-        "detected": "2026-12-20T02:31:26.524095+00:00"
-      }
-    },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-20T21:00:00Z",
-      "precision": "Minute",
+      "net": "2026-12-20T21:01:29Z",
+      "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-20T21:00:00Z",
       "window_end": "2026-12-20T22:15:00Z",
-      "updated": "2026-12-20T16:24:24Z",
+      "updated": "2026-12-20T16:45:28Z",
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "pad": "Orbital Launch Pad 2",
@@ -48,11 +24,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
       "change": {
-        "previous_net": "2026-12-31T00:00:00Z",
-        "previous_precision": "Month",
-        "previous_window_start": "2026-12-31T00:00:00Z",
-        "previous_window_end": "2026-12-31T00:00:00Z",
-        "detected": "2026-12-14T20:00:57.624470+00:00"
+        "previous_net": "2026-12-20T21:00:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2026-12-20T21:00:00Z",
+        "previous_window_end": "2026-12-20T22:15:00Z",
+        "detected": "2026-12-20T17:01:04.530231+00:00"
       }
     },
     {
@@ -179,15 +155,15 @@
       }
     },
     {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "net": "2026-12-23T20:02:00Z",
       "precision": "Minute",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-23T20:02:00Z",
       "window_end": "2026-12-24T00:02:00Z",
-      "updated": "2026-12-18T21:47:31Z",
+      "updated": "2026-12-20T16:57:20Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -195,13 +171,13 @@
       "europe": false,
       "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
       "change": {
-        "previous_net": "2026-12-22T20:16:00Z",
-        "previous_precision": "Minute",
-        "previous_window_start": "2026-12-22T20:16:00Z",
-        "previous_window_end": "2026-12-23T00:16:00Z",
-        "detected": "2026-12-18T18:30:59.048380+00:00"
+        "previous_net": "2026-12-20T20:59:29Z",
+        "previous_precision": "Second",
+        "previous_window_start": "2026-12-20T20:45:00Z",
+        "previous_window_end": "2026-12-21T00:45:00Z",
+        "detected": "2026-12-20T17:01:04.530231+00:00"
       }
     },
     {
@@ -305,6 +281,32 @@
       "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2026-12-30T00:00:00Z",
+      "precision": "Day",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-30T00:00:00Z",
+      "window_end": "2026-12-30T00:00:00Z",
+      "updated": "2026-12-20T16:57:20Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "europe": false,
+      "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
+      "change": {
+        "previous_net": "2026-12-23T20:02:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2026-12-23T20:02:00Z",
+        "previous_window_end": "2026-12-24T00:02:00Z",
+        "detected": "2026-12-20T17:01:04.530231+00:00"
+      }
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
@@ -2615,34 +2617,15 @@
   "snapshots": {
     "world": [
       {
-        "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-        "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-        "net": "2026-12-20T20:59:29Z",
-        "precision": "Second",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-20T20:45:00Z",
-        "window_end": "2026-12-21T00:45:00Z",
-        "updated": "2026-12-20T08:22:21Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
-      },
-      {
         "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-20T21:00:00Z",
-        "precision": "Minute",
+        "net": "2026-12-20T21:01:29Z",
+        "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-20T21:00:00Z",
         "window_end": "2026-12-20T22:15:00Z",
-        "updated": "2026-12-20T16:24:24Z",
+        "updated": "2026-12-20T16:45:28Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
@@ -2748,15 +2731,15 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
       },
       {
-        "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-        "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+        "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+        "name": "Falcon 9 Block 5 | Starlink Group 15-21",
         "net": "2026-12-23T20:02:00Z",
         "precision": "Minute",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-23T20:02:00Z",
         "window_end": "2026-12-24T00:02:00Z",
-        "updated": "2026-12-18T21:47:31Z",
+        "updated": "2026-12-20T16:57:20Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -2764,7 +2747,7 @@
         "europe": false,
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
       },
       {
         "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -2860,6 +2843,25 @@
         "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
+      },
+      {
+        "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+        "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+        "net": "2026-12-30T00:00:00Z",
+        "precision": "Day",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-30T00:00:00Z",
+        "window_end": "2026-12-30T00:00:00Z",
+        "updated": "2026-12-20T16:57:20Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "europe": false,
+        "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
       },
       {
         "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
