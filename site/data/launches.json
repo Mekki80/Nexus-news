@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-20T01:54:47.295882+00:00",
-  "last_attempt": "2026-12-20T01:54:47.295882+00:00",
+  "updated": "2026-12-20T02:31:26.524095+00:00",
+  "last_attempt": "2026-12-20T02:31:26.524095+00:00",
   "errors": [],
   "upcoming": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-20T20:45:00Z",
-      "precision": "Minute",
+      "net": "2026-12-20T20:59:29Z",
+      "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-20T20:45:00Z",
       "window_end": "2026-12-21T00:45:00Z",
-      "updated": "2026-12-19T23:18:32Z",
+      "updated": "2026-12-20T02:21:35Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -22,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
       "change": {
-        "previous_net": "2026-12-19T16:35:00Z",
+        "previous_net": "2026-12-20T20:45:00Z",
         "previous_precision": "Minute",
-        "previous_window_start": "2026-12-19T16:35:00Z",
-        "previous_window_end": "2026-12-19T20:35:00Z",
-        "detected": "2026-12-18T01:30:46.689337+00:00"
+        "previous_window_start": "2026-12-20T20:45:00Z",
+        "previous_window_end": "2026-12-21T00:45:00Z",
+        "detected": "2026-12-20T02:31:26.524095+00:00"
       }
     },
     {
@@ -2617,13 +2617,13 @@
       {
         "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-        "net": "2026-12-20T20:45:00Z",
-        "precision": "Minute",
+        "net": "2026-12-20T20:59:29Z",
+        "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-20T20:45:00Z",
         "window_end": "2026-12-21T00:45:00Z",
-        "updated": "2026-12-19T23:18:32Z",
+        "updated": "2026-12-20T02:21:35Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
