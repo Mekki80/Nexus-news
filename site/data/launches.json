@@ -1,34 +1,11 @@
 {
-  "updated": "2026-12-20T20:30:55.567124+00:00",
-  "last_attempt": "2026-12-20T20:30:55.567124+00:00",
-  "errors": [],
+  "updated": "2026-12-20T21:01:05.822786+00:00",
+  "last_attempt": "2026-12-20T21:01:05.822786+00:00",
+  "errors": [
+    "SaxaVord: TimeoutError",
+    "Esrange: TimeoutError"
+  ],
   "upcoming": [
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-20T21:10:45Z",
-      "precision": "Second",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-20T21:00:00Z",
-      "window_end": "2026-12-20T22:15:00Z",
-      "updated": "2026-12-20T20:29:32Z",
-      "provider": "SpaceX",
-      "rocket": "Starship V3",
-      "pad": "Orbital Launch Pad 2",
-      "location": "SpaceX Starbase, TX, USA",
-      "europe": false,
-      "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
-      "change": {
-        "previous_net": "2026-12-20T21:01:29Z",
-        "previous_precision": "Second",
-        "previous_window_start": "2026-12-20T21:00:00Z",
-        "previous_window_end": "2026-12-20T22:15:00Z",
-        "detected": "2026-12-20T20:01:13.742760+00:00"
-      }
-    },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group TBD?",
@@ -73,6 +50,32 @@
       "mission": "Details TBD.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+    },
+    {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-21T21:00:00Z",
+      "precision": "Minute",
+      "status": 8,
+      "status_name": "To Be Confirmed",
+      "window_start": "2026-12-21T21:00:00Z",
+      "window_end": "2026-12-21T22:15:00Z",
+      "updated": "2026-12-20T20:59:23Z",
+      "provider": "SpaceX",
+      "rocket": "Starship V3",
+      "pad": "Orbital Launch Pad 2",
+      "location": "SpaceX Starbase, TX, USA",
+      "europe": false,
+      "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+      "change": {
+        "previous_net": "2026-12-20T21:10:45Z",
+        "previous_precision": "Second",
+        "previous_window_start": "2026-12-20T21:00:00Z",
+        "previous_window_end": "2026-12-20T22:15:00Z",
+        "detected": "2026-12-20T21:01:05.822786+00:00"
+      }
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -2615,25 +2618,6 @@
   "snapshots": {
     "world": [
       {
-        "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-        "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-20T21:10:45Z",
-        "precision": "Second",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-20T21:00:00Z",
-        "window_end": "2026-12-20T22:15:00Z",
-        "updated": "2026-12-20T20:29:32Z",
-        "provider": "SpaceX",
-        "rocket": "Starship V3",
-        "pad": "Orbital Launch Pad 2",
-        "location": "SpaceX Starbase, TX, USA",
-        "europe": false,
-        "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
-      },
-      {
         "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
         "name": "Long March 8A | SatNet LEO Group TBD?",
         "net": "2026-12-21T00:40:00Z",
@@ -2670,6 +2654,25 @@
         "mission": "Details TBD.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/?format=json"
+      },
+      {
+        "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+        "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+        "net": "2026-12-21T21:00:00Z",
+        "precision": "Minute",
+        "status": 8,
+        "status_name": "To Be Confirmed",
+        "window_start": "2026-12-21T21:00:00Z",
+        "window_end": "2026-12-21T22:15:00Z",
+        "updated": "2026-12-20T20:59:23Z",
+        "provider": "SpaceX",
+        "rocket": "Starship V3",
+        "pad": "Orbital Launch Pad 2",
+        "location": "SpaceX Starbase, TX, USA",
+        "europe": false,
+        "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
       },
       {
         "id": "22e117bf-041c-49d5-9d09-7b180036e143",
