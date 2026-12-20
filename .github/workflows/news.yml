@@ -82,7 +82,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m 'Update news archive'
           git push || (git fetch origin main && git rebase -X theirs origin/main && git push) || (git fetch origin main && git rebase -X theirs origin/main && git push)
-        fi
+          fi
       - uses: actions/configure-pages@v5
         if: steps.gate.outputs.publish == 'true'
       - uses: actions/upload-pages-artifact@v3
