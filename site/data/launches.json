@@ -1,10 +1,7 @@
 {
-  "updated": "2026-12-21T17:30:59.145627+00:00",
-  "last_attempt": "2026-12-21T18:01:08.294589+00:00",
-  "errors": [
-    "world: TimeoutError",
-    "history: TimeoutError"
-  ],
+  "updated": "2026-12-21T18:30:58.673130+00:00",
+  "last_attempt": "2026-12-21T18:30:58.673130+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -28,13 +25,13 @@
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:01:35Z",
+      "net": "2026-12-21T21:10:35Z",
       "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-21T21:00:00Z",
       "window_end": "2026-12-21T22:15:00Z",
-      "updated": "2026-12-21T17:00:08Z",
+      "updated": "2026-12-21T18:18:35Z",
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "pad": "Orbital Launch Pad 2",
@@ -44,11 +41,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
       "change": {
-        "previous_net": "2026-12-21T21:00:00Z",
-        "previous_precision": "Minute",
+        "previous_net": "2026-12-21T21:01:35Z",
+        "previous_precision": "Second",
         "previous_window_start": "2026-12-21T21:00:00Z",
         "previous_window_end": "2026-12-21T22:15:00Z",
-        "detected": "2026-12-21T14:01:12.790653+00:00"
+        "detected": "2026-12-21T18:30:58.673130+00:00"
       }
     },
     {
@@ -2639,13 +2636,13 @@
       {
         "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-21T21:01:35Z",
+        "net": "2026-12-21T21:10:35Z",
         "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-21T21:00:00Z",
         "window_end": "2026-12-21T22:15:00Z",
-        "updated": "2026-12-21T17:00:08Z",
+        "updated": "2026-12-21T18:18:35Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
