@@ -1,8 +1,88 @@
 {
-  "updated": "2026-12-21T09:30:59.738710+00:00",
-  "last_attempt": "2026-12-21T09:30:59.738710+00:00",
+  "updated": "2026-12-21T10:01:10.496395+00:00",
+  "last_attempt": "2026-12-21T10:01:10.496395+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "2c4458497bdde86e4cf5",
+      "title": "Battlegroup Center artillery strikes Ukrainian UAV control post in Dnepropetrovsk area",
+      "url": "https://tass.com/politics/2238699",
+      "summary": "The artillerymen struck the target from a distance of more than 20 km using the Krasnopol-M2 high-precision munition",
+      "published": "2026-12-21T09:48:29+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "433436a51b75635697c2",
+      "title": "Ukrainian foreign minister confirms receiving resignation letter from ambassador to UK",
+      "url": "https://tass.com/world/2238701",
+      "summary": "Andrey Sibiga said that he will report the next steps to Vladimir Zelensky",
+      "published": "2026-12-21T09:47:14+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": "https://meduza.io/imgly/share/1797846231/en/news/2026/12/21/event-planning-company-director-arrested-after-fire-at-moscow-restaurant-injures-nine-including-child",
+      "id": "a79a8529cc0c2180cc31",
+      "title": "Event planning company director arrested after fire at Moscow restaurant injures nine, including child",
+      "url": "https://meduza.io/en/news/2026/12/21/event-planning-company-director-arrested-after-fire-at-moscow-restaurant-injures-nine-including-child",
+      "summary": "Russia’s Investigative Committee said it detained the general director of an events company in connection with a fire at the Butler restaurant on Trekhprudny Lane in Moscow.",
+      "published": "2026-12-21T09:43:51+00:00",
+      "source": "Meduza (EN)",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "74e834eccb04926f1888",
+      "title": "Russia always faces resistance when it stands up for its interests — Lavrov",
+      "url": "https://tass.com/politics/2238691",
+      "summary": "The Russian foreign minister highlighted that diplomacy remained a dangerous profession",
+      "published": "2026-12-21T09:42:40+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "id": "c6dcc552771270a9db49",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "published": "2026-12-21T09:41:29+00:00",
+      "source": "BBC – Europe",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "7de61f09f292e1783b63",
@@ -97,6 +177,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "c63923850cd606088bf4",
+      "title": "Poland foils Russian-ordered arson plot in Gdansk - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGt4MXlIMFJleDFyMndzajROd3AwWWYxNE5YaDFLNk4tRU83Ym9QTmsxa3NndzBMTXJSVzBGNks4MkM4dU1Ndm1YUVhDTUEtTktreEJ5bnVfWl9nd0UxbDFPMTVUNXgxY3Y3SFFYYm9KckhITFpxdlRxemRSdUJWNEVJdlRQWVVKYkhkZG4zZ0Vqdw?oc=5",
+      "summary": "Poland foils Russian-ordered arson plot in Gdansk Reuters",
+      "published": "2026-12-21T08:46:16+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -303,22 +399,6 @@
       "kind": "state",
       "topic_hint": null,
       "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-      "id": "c6dcc552771270a9db49",
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published": "2026-12-21T06:32:34+00:00",
-      "source": "BBC – Europe",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
       "language": null,
       "feed_mode": "direct",
       "related": []
@@ -5622,54 +5702,6 @@
     },
     {
       "image": null,
-      "id": "dbeabee915a8a78bff5f",
-      "title": "Economists expect Ukraine's economy to shrink for second straight year in 2027 - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdm1WZnkwMzFiVW40Y1VFcVVrY2NfUXh0alQtb2htakFNVTl3ZmxYMjItT19LNDE4SlE1UEJzUnlXam52X1ktd1RRV09XSnJJcVRGd19tUWNiMEF6bU4wOVJhYVRmWnJvWVpFUHRCQzRLajN3ZHNJMFF6UkFuRVRHNmZSR2o0U013RVJoSzlwaTh6djA4UlJzRmtDcXNzRk04Qk9Nc2xqZ3dzdw?oc=5",
-      "summary": "Economists expect Ukraine's economy to shrink for second straight year in 2027 The Kyiv Independent",
-      "published": "2026-12-18T15:40:34+00:00",
-      "source": "Kyiv Independent",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "c7f9c851fb48cc4ccc85",
-      "title": "Ever more countries see reasons, goals of Russia’s special operation — General Staff",
-      "url": "https://tass.com/defense/2238057",
-      "summary": "The Chief of Russia’s General Staff, Valery Gerasimov, pointed to the growth in the number and scale of international exercises involving Russia",
-      "published": "2026-12-18T15:34:47+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1797608502/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
-      "id": "dbf496c59821fab5da61",
-      "title": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
-      "url": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
-      "summary": "Ukraine has discussed with U.S. presidential envoy Steve Witkoff the possibility of a continuous ceasefire over the holiday period, from December 24 to January 8, Zelensky told reporters.",
-      "published": "2026-12-18T15:33:35+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "7130fc2768d7a5fb6ee6",
       "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
@@ -5956,22 +5988,6 @@
     },
     {
       "image": null,
-      "id": "255fb9c501220133529c",
-      "title": "Inside the Chornobyl Exclusion Zone, Ukrainian crews hunt Russian drones bound for Kyiv - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSjNGOG90RHozUEhOUWJEdUZaRU1hbXV5c3luelp6MFJaQmRUWk5kWkt5Y0pqLXg4Rmt4MFdWS2NfQU9lRnBjUjVWUjBUU01hTXdTZWI0Ql9kRy1tTThpSjZvNXlGMFc4MkRwUjB5b3FadDdDTEtwZGtoQ3drOEhvckV1dTFEdkdURUEwMmpqbzdyVVlnVjJBRDhJc3pQX2lsWm41cERrZTJsRlduUEQ4VW5ZOWRLQQ?oc=5",
-      "summary": "Inside the Chornobyl Exclusion Zone, Ukrainian crews hunt Russian drones bound for Kyiv The Kyiv Independent",
-      "published": "2026-12-18T15:18:37+00:00",
-      "source": "Kyiv Independent",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "3633a12d97a840947054",
       "title": "Exploring Venus with Electrolysis (EVE)",
       "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
@@ -6038,22 +6054,6 @@
       "source": "NASA",
       "category": "space",
       "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1797607044/en/news/2026/12/18/moscow-court-overturns-jail-sentence-for-russian-israeli-woman-accused-of-hooliganism-while-she-was-already-in-custody",
-      "id": "5c195bbfe9df389ef30a",
-      "title": "Moscow court overturns jail sentence for Russian-Israeli woman convicted of ‘hooliganism’ she allegedly committed while already in custody",
-      "url": "https://meduza.io/en/news/2026/12/18/moscow-court-overturns-jail-sentence-for-russian-israeli-woman-accused-of-hooliganism-while-she-was-already-in-custody",
-      "summary": "A Moscow City Court judge overturned a ruling that had sentenced psychologist Anna Kumets to seven days of administrative detention on a charge of minor hooliganism, the independent Russian news outlet Mediazona reported. She is expected to be released from the special detention center soon.",
-      "published": "2026-12-18T15:16:36+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -7872,11 +7872,11 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "count": 10,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7886,8 +7886,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7897,8 +7897,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7908,8 +7908,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7919,8 +7919,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7930,20 +7930,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
       "last_success": "2026-12-21T09:30:59.738710+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meduza (EN)",
@@ -7952,8 +7951,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7963,8 +7962,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7974,8 +7973,8 @@
       "count": 24,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -7985,29 +7984,31 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:01:13.292873+00:00",
-      "failures": 1
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
+      "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T08:30:59.104713+00:00",
-      "failures": 2
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
+      "failures": 0
     },
     {
       "name": "OpenAI",
@@ -8016,8 +8017,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8027,8 +8028,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8038,8 +8039,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8049,8 +8050,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8060,8 +8061,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8071,8 +8072,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8082,8 +8083,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8093,8 +8094,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8104,8 +8105,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8115,8 +8116,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8126,8 +8127,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8137,20 +8138,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
       "last_success": "2026-12-21T09:30:59.738710+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Microsoft AI – uutishaku",
@@ -8159,8 +8159,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8170,8 +8170,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8181,8 +8181,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8192,8 +8192,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8203,8 +8203,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8214,8 +8214,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8225,8 +8225,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8236,8 +8236,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8247,8 +8247,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8258,8 +8258,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
@@ -8269,20 +8269,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
       "last_success": "2026-12-21T09:30:59.738710+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -8291,14 +8290,15 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-21T09:30:59.738710+00:00",
-      "last_success": "2026-12-21T09:30:59.738710+00:00",
+      "checked": "2026-12-21T10:01:10.496395+00:00",
+      "last_success": "2026-12-21T10:01:10.496395+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Reuters – uutishaku",
-    "ISW – uutishaku"
+    "Kyiv Independent",
+    "Mistral AI – uutishaku",
+    "Euroopan avaruusteollisuus – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-21",
