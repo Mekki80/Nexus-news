@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-20T23:30:58.103353+00:00",
-  "last_attempt": "2026-12-20T23:30:58.103353+00:00",
+  "updated": "2026-12-21T00:30:57.638756+00:00",
+  "last_attempt": "2026-12-21T00:30:57.638756+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "9bfdb6e964f740d9ad31",
+      "title": "West helped Kiev attack Crimean Bridge to prolong conflict — DPR head",
+      "url": "https://tass.com/politics/2238567",
+      "summary": "Denis Pushilin said that Russia’s opponents \"set aside the option of a diplomatic settlement\"",
+      "published": "2026-12-21T00:04:08+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "a1c77ae58d37b6c10e68",
+      "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+      "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+      "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
+      "published": "2026-12-20T23:40:59+00:00",
+      "source": "Spaceflight Now",
+      "category": "space",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "46ea17c57c02ec14f3f8",
@@ -2406,13 +2438,13 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOODZ6U3c0S19pZUZCa1dEZ3JCNGt5YXFOM2hHWHc1cmxwSGpuVVc0RTNPX3U5N0ZPd0g3MjB6SW9URVhEUUJjZnk0dlM5WnVKUXMxcldhanh6UmY5WWRRUlU4dGF5QVNaTmgyVHdlRUY5VHVNWVBOZm1na0M2ekJveTBJZFlRbXJsVXFDSi1Peno4WlIzQmdQaUxRZUxGQVEwM0ZTaUhVdlVjazR5Zy1ic0RnUkFVemxjclR1THQyUFp6cGtsUGpPY1BfYw?oc=5",
       "summary": "UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say The Kyiv Independent",
       "published": "2026-12-19T02:21:24+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -2731,9 +2763,51 @@
       "score": 45,
       "language": null,
       "feed_mode": "direct",
-      "related": [],
+      "related": [
+        {
+          "id": "5f678c343bbcd76382d8",
+          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGtPQWJFeXJlWngtNFNFRTRnVmJXVjF2cXNNRWFocEVRNURkbHFiSVZpQVh4YTdaR1p3Y3QxSEhDdE8wcXRBdUx6X3RJYXNGckF5dzd0QW5rZnhGV2l5V1dZOFZ5YjVPc2NWdzJZejRoM2RVSVVBeFhUUTVERnFpUVkxaGJLZDJ6akU4Und0ODd5RHVkcTRpRlgxQmRjOTBkMVpaeFpDMEUxS3c2QnctVk9uVVg0akVSOGZYaHQzc0tzZWFlVjR0a0lOZjU?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-18T23:22:21+00:00",
+          "fi_summary": null,
+          "summary": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released NASA (.gov)"
+        }
+      ],
       "fi_title": "NASA julkaisi pienten satelliittien teknologiahankkeiden rahoitushaun",
-      "fi_summary": "NASA on julkaissut varhaisen vaiheen innovaatioita koskevan SmallSat Technology Partnerships -rahoitushaun."
+      "fi_summary": "NASA on julkaissut varhaisen vaiheen innovaatioita koskevan SmallSat Technology Partnerships -rahoitushaun.",
+      "event_id": "5f678c343bbcd76382d8"
+    },
+    {
+      "image": null,
+      "id": "5f678c343bbcd76382d8",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGtPQWJFeXJlWngtNFNFRTRnVmJXVjF2cXNNRWFocEVRNURkbHFiSVZpQVh4YTdaR1p3Y3QxSEhDdE8wcXRBdUx6X3RJYXNGckF5dzd0QW5rZnhGV2l5V1dZOFZ5YjVPc2NWdzJZejRoM2RVSVVBeFhUUTVERnFpUVkxaGJLZDJ6akU4Und0ODd5RHVkcTRpRlgxQmRjOTBkMVpaeFpDMEUxS3c2QnctVk9uVVg0akVSOGZYaHQzc0tzZWFlVjR0a0lOZjU?oc=5",
+      "summary": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released NASA (.gov)",
+      "published": "2026-12-18T23:22:21+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "f244e535399f8e030121",
+          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+          "fi_title": "NASA julkaisi pienten satelliittien teknologiahankkeiden rahoitushaun",
+          "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-18T23:22:21+00:00",
+          "fi_summary": "NASA on julkaissut varhaisen vaiheen innovaatioita koskevan SmallSat Technology Partnerships -rahoitushaun.",
+          "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”"
+        }
+      ],
+      "event_id": "5f678c343bbcd76382d8"
     },
     {
       "image": null,
@@ -3250,6 +3324,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "b9e2b52827306f039e0b",
+      "title": "Artemis Geology Training - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0V5SEpHYThlQnlIWFJvRjZJb3hNRFpERDd0NVdNZmZxUnBiNmRINkZHNlRyejlOWllISjd1emZrNEFpdU8zYjdWcXFWOFRXV1psdkp2RDZ3VzdfNE9seWZpa1NwQVAtZlEwQjdFcHdkYUZzWFBQYnIwT3k2YnN2X05YNXphSTV6?oc=5",
+      "summary": "Artemis Geology Training NASA (.gov)",
+      "published": "2026-12-18T19:23:31+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -4227,6 +4317,22 @@
       "related": []
     },
     {
+      "image": null,
+      "id": "33a8868fd183cf31c1c3",
+      "title": "EIC: Earth Science Technology Office - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjYVI2WTJ5aEZGdTBQX3I4LTBBWEdMTzhPVGJXTjBmWWd6ZVV4Sm1RLXFRVWNNZmhONGJCU3N3UlozWEJlQjVMclhJMkNTTnJLLS1RMzBrUHdUalN1dGdMaTZmRzNUSDNYQXhIWXhmUUNUaVU?oc=5",
+      "summary": "EIC: Earth Science Technology Office NASA Science (.gov)",
+      "published": "2026-12-18T16:00:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
       "image": "https://meduza.io/imgly/share/1797609594/en/news/2026/12/18/journalists-identify-more-than-300-000-russian-soldiers-killed-in-the-war-in-ukraine",
       "id": "1ca46c45d49838b1e15f",
       "title": "Journalists identify more than 300,000 Russian soldiers killed in the war in Ukraine",
@@ -4506,7 +4612,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "3189fcfd94a14d22314c",
+          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFZzZ1NyUTF1dEhMME1Bb2V2MXl5cENNOHB6Y0pQUUwwVFJtVmV3SzExZEpaN0N3VHljcUFFZmp3NHdUN1R1ZEpJazBReGtLOWxwb213RFEyajRvWF9oelRjOE1uTGpGTFpsNXF0YW0tSHVJOWNJcnBpRk5aNjlWNE9vaUJyVXZqNUtYTUhHWWhCT2VqWW1WeVFDVDFfMHVEbVJNTw?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-18T15:23:15+00:00",
+          "fi_summary": null,
+          "summary": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) NASA (.gov)"
+        }
+      ],
+      "event_id": "3189fcfd94a14d22314c"
+    },
+    {
+      "image": null,
+      "id": "3189fcfd94a14d22314c",
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFZzZ1NyUTF1dEhMME1Bb2V2MXl5cENNOHB6Y0pQUUwwVFJtVmV3SzExZEpaN0N3VHljcUFFZmp3NHdUN1R1ZEpJazBReGtLOWxwb213RFEyajRvWF9oelRjOE1uTGpGTFpsNXF0YW0tSHVJOWNJcnBpRk5aNjlWNE9vaUJyVXZqNUtYTUhHWWhCT2VqWW1WeVFDVDFfMHVEbVJNTw?oc=5",
+      "summary": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) NASA (.gov)",
+      "published": "2026-12-18T15:23:15+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "eea2c8231eba3bf3da9f",
+          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-18T15:23:15+00:00",
+          "fi_summary": null,
+          "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]"
+        }
+      ],
+      "event_id": "3189fcfd94a14d22314c"
     },
     {
       "image": null,
@@ -4590,6 +4738,22 @@
     },
     {
       "image": null,
+      "id": "e07241e94c8eb13dccac",
+      "title": "ThinkPlatform - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVFg2MlR6YjF6eDR6M29yOVJrcE9wcmJ0TGhhR013aTY0VURlVUZlX3FsZlZQdzlKMEVEVHphZ0xRaUZTdTNiSTFHajZILWtRbXI1VEU1azhQai1OMTRpbGVDRTJWSnJjX0NPTWxzYjQxWjhGemJNMUh5dDF6aUcyVU9lbUUzekJaMVNNeGZJMTAxV002SEtRRnhRVzVOM1VDQ191eEliM1ctUGw4MS1kbjEteUlkU0hIOGdha251bER4ajFkWlR0LTFrSkk5d1hVYmNmM0FRZXFOeVgwbF9YZlRrZl8tTWU1SHVzZHNJY1huYWZITkF0bkhwYkwwemNaX0dwb2xBLVc?oc=5",
+      "summary": "ThinkPlatform NASA (.gov)",
+      "published": "2026-12-18T15:20:37+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "e973c215eb391b62a3bc",
       "title": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
       "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
@@ -4634,7 +4798,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "b7bf52106290101889ab",
+          "title": "Exploring Venus with Electrolysis (EVE) - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPel95M0RNd2l3UGxqRFVRYjNvZEdnLU9Vd0xOX2JNbHFaLXBUSV9ic2tCaEVhLVZmWVdRNjJJV3JJemN2SU1qbjNRdjJlOXdKOEtpY1dDWUdsTjNDQjhsbWpiQVYzQ1U5T3E1emhaZFFiR2lucEZic2lnVEF2SXkwczR5RTNjSkplMVN3ZA?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-18T15:17:31+00:00",
+          "fi_summary": null,
+          "summary": "Exploring Venus with Electrolysis (EVE) NASA (.gov)"
+        }
+      ],
+      "event_id": "3633a12d97a840947054"
+    },
+    {
+      "image": null,
+      "id": "b7bf52106290101889ab",
+      "title": "Exploring Venus with Electrolysis (EVE) - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPel95M0RNd2l3UGxqRFVRYjNvZEdnLU9Vd0xOX2JNbHFaLXBUSV9ic2tCaEVhLVZmWVdRNjJJV3JJemN2SU1qbjNRdjJlOXdKOEtpY1dDWUdsTjNDQjhsbWpiQVYzQ1U5T3E1emhaZFFiR2lucEZic2lnVEF2SXkwczR5RTNjSkplMVN3ZA?oc=5",
+      "summary": "Exploring Venus with Electrolysis (EVE) NASA (.gov)",
+      "published": "2026-12-18T15:17:31+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "3633a12d97a840947054",
+          "title": "Exploring Venus with Electrolysis (EVE)",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-18T15:17:31+00:00",
+          "fi_summary": null,
+          "summary": "Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide nightside power with a solid oxide fuel […]"
+        }
+      ],
+      "event_id": "3633a12d97a840947054"
     },
     {
       "image": null,
@@ -5160,6 +5366,38 @@
     },
     {
       "image": null,
+      "id": "7d412b4b59af6df235c9",
+      "title": "Identifying Massive, Pristine Stars in Hebe (NIRSpec IFU Spectrum) - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGtEZkgyTnY0Sjh3VnVvQ0ljNjRBRTZzWDlVWlZjMDBqQUJjYjMwc0c0SGNOXzNUYzhSRXd5LVgwenRibG9YdDc1WHZFUVVGd0s3aFpNTkszbzJfdUJ0R19yNlRfZHlUb2UtQzlxQnFwN3NEbjFFMDdiLTZBSnoyV2tjWDdwTFd5MkphcUtZdXZrRlY3UGZkUVRYMnZTajd0RXc?oc=5",
+      "summary": "Identifying Massive, Pristine Stars in Hebe (NIRSpec IFU Spectrum) NASA Science (.gov)",
+      "published": "2026-12-18T12:58:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "9a802b07c12feddf789f",
+      "title": "Hebe’s Stars in Context - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOWjhZWDlENGtXdUJBZF9QS1VubUU1YVhHeXkzUkJUM2JmZWFvbEZMWUFHdXZDNFJ3WGU2VlVwUG1tdU9aU2VtWXlaZHhiT1RzNjJ0RnJiZ0tNRThVdjlrVXhEQlVCeG8tN0Uw?oc=5",
+      "summary": "Hebe’s Stars in Context NASA Science (.gov)",
+      "published": "2026-12-18T12:58:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "8fe75856f8ad3af2605a",
       "title": "Remaining Water Polo World Cup matches cancelled due to EU sanctions against Russians",
       "url": "https://tass.com/sports/2237805",
@@ -5312,22 +5550,6 @@
       "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "653fca1693d33f8beaf6",
-      "title": "Enlargement: EU and Albania provisionally close negotiations on trans-European networks - Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPek0wN3FjcmNyY21mRzVGeW1XNFZtSGpBU1QtcW55NWpTNDVlTXBpYnRrdlNNUDB0SVdLWWQwNzdEOGM3S2loZUlnNzNmLUhOVUdmRXJRYXpRZjEtYXVUS3FlY19wOGV2MXdSdjd1WUZGZFF4ZDAwcWdWYWUxVUhYQUNlcWVRWVJJMm40eFdaQjQ4SUJ1RjlPcVFVRGN3cTRHV3NFSlBkQXNRc1Q0NlJrV2I5dFhDZTFyOU40b0dIT1ZOMXJkTk5wdW9jakdHU2szbktlc3pqVGR0STgzaVBFVjNwcXJYTDd2Ync?oc=5",
-      "summary": "Enlargement: EU and Albania provisionally close negotiations on trans-European networks Council, European Union",
-      "published": "2026-12-18T12:26:01+00:00",
-      "source": "EU – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -7014,84 +7236,6 @@
     },
     {
       "image": null,
-      "id": "77dea883e62452ce179c",
-      "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-      "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
-      "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explained that CONSOB had suspended its review for up to 15 calendar days. The company did not […] The post Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeove",
-      "published": "2026-12-17T05:50:01+00:00",
-      "source": "European Spaceflight",
-      "category": "space",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 80,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Italian sääntelyviranomainen keskeytti ICEYEn kahden miljardin euron Avio-ostotarjouksen käsittelyn",
-      "fi_summary": "Italian markkinavalvoja CONSOB on keskeyttänyt suomalaisen ICEYEn 2,05 miljardin euron ostotarjouksen käsittelyn koskien rakettivalmistaja Aviota ja pyytänyt lisätietoja."
-    },
-    {
-      "image": null,
-      "id": "ac6c5b06fb20a371d7f4",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
-      "published": "2026-12-17T05:05:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 25,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "defe785e895e3890f2f5",
-          "title": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees - NASA Science (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE5xU1ZMWEJMYUdjTEVnaFA5MDAwcy1idi00eGFGMWJGNWxMUWplLUVGOFREc1N3dDFZR1RBekVMWE5ieU41QXNNV0haX1lOcUNlLVlKanFJaFJ1bDFtc0pkSlVGeFFnSkdLMEVQOEpyaFVEdDVzbkxvQ0FjYjhOdUtfN0lBUjlPMUN6Vk91OURRMWlEMVY0MVZjMHZoQjg?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-17T05:05:00+00:00",
-          "fi_summary": null,
-          "summary": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees NASA Science (.gov)"
-        }
-      ],
-      "fi_title": "APOD: 17. joulukuuta 2026 – Geminidit talvisten pähkinäpuiden välissä",
-      "fi_summary": "Päivän tähtitiedekuvassa esitellään geminidien meteoriparven tähdenlentoja talvisten pähkinäpuiden välissä.",
-      "event_id": "ac6c5b06fb20a371d7f4"
-    },
-    {
-      "image": null,
-      "id": "defe785e895e3890f2f5",
-      "title": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcE5xU1ZMWEJMYUdjTEVnaFA5MDAwcy1idi00eGFGMWJGNWxMUWplLUVGOFREc1N3dDFZR1RBekVMWE5ieU41QXNNV0haX1lOcUNlLVlKanFJaFJ1bDFtc0pkSlVGeFFnSkdLMEVQOEpyaFVEdDVzbkxvQ0FjYjhOdUtfN0lBUjlPMUN6Vk91OURRMWlEMVY0MVZjMHZoQjg?oc=5",
-      "summary": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees NASA Science (.gov)",
-      "published": "2026-12-17T05:05:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "ac6c5b06fb20a371d7f4",
-          "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-          "fi_title": "APOD: 17. joulukuuta 2026 – Geminidit talvisten pähkinäpuiden välissä",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-17T05:05:00+00:00",
-          "fi_summary": "Päivän tähtitiedekuvassa esitellään geminidien meteoriparven tähdenlentoja talvisten pähkinäpuiden välissä.",
-          "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]"
-        }
-      ],
-      "event_id": "ac6c5b06fb20a371d7f4"
-    },
-    {
-      "image": null,
       "id": "3da19c99a488835cff20",
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
       "url": "https://arxiv.org/abs/2612.25152",
@@ -7358,94 +7502,6 @@
     },
     {
       "image": null,
-      "id": "f71038c5f1c48e0d2e02",
-      "title": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
-      "url": "https://arxiv.org/abs/2612.25370",
-      "summary": "arXiv:2612.25370v1 Announce Type: new Abstract: Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth. A model of their outputs must capture their shared behavior and quantify the uncertainty arising from their differences. We jointly discover compact analytic equations and identify which coefficients must vary across simulators. We use",
-      "published": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 25,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Bayesilainen agenttipohjainen yhtälöiden löytäminen epävarman alihilafysiikan marginalisointiin",
-      "fi_summary": "Tutkimuksessa kehitetään bayesilaista menetelmää simulaattorien pienen mittakaavan fysiikan epävarmuuksien käsittelemiseen ja yhteisen käytöksen mallintamiseen."
-    },
-    {
-      "image": null,
-      "id": "3dc1d6c31113bdda3018",
-      "title": "A GPSDO-Referenced Direct Digital Synthesizer Clock near 65536 Hz for Laboratory Data Acquisition Systems",
-      "url": "https://arxiv.org/abs/2612.25455",
-      "summary": "arXiv:2612.25455v1 Announce Type: new Abstract: We present a direct digital synthesis (DDS) clock source near 65536 Hz for laboratory data acquisition systems that run at power-of-two sample rates, such as test stands of the LIGO Control and Data System (CDS). The synthesizer derives a 200 MHz system clock from the 10 MHz output of a GPS-disciplined oscillator (GPSDO), programs an AD9959 DDS with a fixed frequency tuning word (FTW), and converts ",
-      "published": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 20,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "GPSDO-ohjattu digitaalinen syntetisaattorikello lähellä 65 536 hertsiä laboratorion tiedonkeruujärjestelmiin",
-      "fi_summary": "Tutkijat esittelevät laboratorion tiedonkeruuseen soveltuvan suoran digitaalisen kellolähteen, joka toimii kahden potenssien näytteenottotaajuuksilla."
-    },
-    {
-      "image": null,
-      "id": "074948470c199a05b4a9",
-      "title": "Euclid: Anomalus, a deep learning framework for anomaly detection in Euclid's spectroscopic and photometric data",
-      "url": "https://arxiv.org/abs/2612.25535",
-      "summary": "arXiv:2612.25535v1 Announce Type: new Abstract: The Near-Infrared Spectrometer and Photometer of \\Euclid observes in slitless mode, which means that it is susceptible to technical challenges different from those in ground-based data. Some of the issues are failed decontamination due to neighbouring sources and cosmic-ray residuals. Surveys by \\Euclid will provide millions of spectra per data release, requiring automated validation. We present Ano",
-      "published": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 35,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Euclid: Anomalus, syväoppimiskehys poikkeamien havaitsemiseen Euclidin spektroskooppisesta ja fotometrisestä datasta",
-      "fi_summary": "Tutkijat ovat kehittäneet syväoppimista hyödyntävän kehyksen poikkeamien havaitsemiseen Euclid-avaruusteleskoopin havaintoaineistoista."
-    },
-    {
-      "image": null,
-      "id": "ece04d03ce533ecd6092",
-      "title": "LISA as a continuous early-warning instrument for massive black-hole binary mergers",
-      "url": "https://arxiv.org/abs/2612.25668",
-      "summary": "arXiv:2612.25668v1 Announce Type: new Abstract: The Laser Interferometer Space Antenna will observe massive black-hole binaries for days to weeks before merger, opening a window for early electromagnetic follow-up. We present HERON, a framework that combines machine learning and Bayesian inference for rapid pre-merger detection and sky localization in the presence of overlapping Galactic signals. A blind matched-filter search coupled with a norma",
-      "published": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 40,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "LISA jatkuvana varhaisvaroitusinstrumenttina massiivisten mustien aukkojen kaksoisjärjestelmien sulautumisissa",
-      "fi_summary": "LISA-avaruusobservatorio kykenee havaitsemaan mustien aukkojen sulautumisia ennakkoon, mihin tutkijat esittelevät uuden HERON-koneoppimiskehyksen."
-    },
-    {
-      "image": null,
-      "id": "e5ecf4765e40a174f617",
-      "title": "Calibrating intersection-over-union plausibility scores for explainable artificial intelligence",
-      "url": "https://arxiv.org/abs/2612.26299",
-      "summary": "arXiv:2612.26299v1 Announce Type: new Abstract: Expert-mask plausibility, the intersection-over-union (IoU) between the features an attribution selects and those an expert deems relevant, was one of the five axes of our transient-classification benchmark (Paper I), which introduced chance, ceiling, and rescaled scores for it and noted that projected plausibility is sensitive to the projection. We develop both cautions into a calibration protocol.",
-      "published": "2026-12-17T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "c15a5e33bf07a7d9bd87",
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -7534,22 +7590,6 @@
       "source": "Hugging Face",
       "category": "ai",
       "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "03ae1ea8da648510fe43",
-      "title": "ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware",
-      "url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-      "summary": "The European Space Agency (ESA) has received a political mandate to begin developing independent human… The post ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware appeared first on NASASpaceFlight.com .",
-      "published": "2026-12-16T23:45:12+00:00",
-      "source": "NASASpaceflight",
-      "category": "space",
-      "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -7786,11 +7826,11 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7800,8 +7840,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7811,8 +7851,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7822,8 +7862,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7833,8 +7873,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7844,8 +7884,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7855,8 +7895,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7866,8 +7906,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7877,53 +7917,50 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 18,
+      "count": 16,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "OpenAI",
@@ -7932,20 +7969,19 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Hugging Face",
@@ -7954,8 +7990,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7965,20 +8001,19 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7987,8 +8022,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -7998,31 +8033,29 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NATO – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "EU – uutishaku",
@@ -8030,9 +8063,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:01:35.182023+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -8041,8 +8074,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8052,8 +8085,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8063,31 +8096,29 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meta AI – uutishaku",
@@ -8096,8 +8127,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8107,8 +8138,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8118,8 +8149,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8128,9 +8159,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 84
+      "failures": 85
     },
     {
       "name": "arXiv – robotiikka",
@@ -8138,9 +8169,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 84
+      "failures": 85
     },
     {
       "name": "SpaceX – uutishaku",
@@ -8149,8 +8180,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8160,8 +8191,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8171,8 +8202,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
@@ -8182,20 +8213,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "last_success": "2026-12-21T00:30:57.638756+00:00",
       "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -8203,251 +8233,231 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-20T23:30:58.103353+00:00",
+      "checked": "2026-12-21T00:30:57.638756+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
-      "failures": 84
+      "failures": 85
     }
   ],
   "errors": [
+    "Yle – uutishaku",
+    "Reuters – uutishaku",
+    "ISW – uutishaku",
+    "Google DeepMind",
+    "Anthropic – uutishaku",
+    "Suomen viranomaiset – uutishaku",
+    "NATO – uutishaku",
     "EU – uutishaku",
+    "Microsoft AI – uutishaku",
+    "NVIDIA – uutishaku",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
+    "Euroopan avaruusteollisuus – uutishaku",
     "arXiv – astrofysiikka"
   ],
   "ai_usage": {
-    "day": "2026-12-20",
-    "calls": 6,
-    "last_call": "2026-12-20T16:31:15.628704+00:00",
-    "status": "daily_limit"
+    "day": "2026-12-21",
+    "calls": 1,
+    "last_call": "2026-12-21T00:30:57.638756+00:00",
+    "status": "scheduled_pause"
   },
   "digest": {
-    "day": "2026-12-18",
-    "generated": "2026-12-18T04:01:28.831793+00:00",
-    "period_start": "2026-12-17T04:01:28.831793+00:00",
-    "previous_start": "2026-12-16T04:01:28.831793+00:00",
+    "day": "2026-12-21",
+    "generated": "2026-12-21T00:30:57.638756+00:00",
+    "period_start": "2026-12-20T00:30:57.638756+00:00",
+    "previous_start": "2026-12-19T00:30:57.638756+00:00",
     "sections": {
       "space": [
         {
-          "type": "epävarmuus",
-          "text": "Eurooppalaisen Ariane 6 -kantoraketin MetOp-sääsatelliitin laukaisu Kouroussa keskeytettiin maajärjestelmäongelman vuoksi. Uutta laukaisuajankohtaa ei aineiston mukaan ole vielä määritelty.",
+          "type": "muutos",
+          "text": "Eurooppalaisen MetOp-SG-B1 -sääsatelliitin laukaisu Ariane 6 -raketilla siirtyi aiemmin ilmoitetusta maajärjestelmäongelman vuoksi. Arianespace ja ESA valmistautuivat uuteen laukaisuseurantaan ongelman käsittelyn jälkeen.",
           "sources": [
-            "c8174764028e3b67c400",
-            "c9afd2e9245a0ac336c7"
-          ]
-        },
-        {
-          "type": "havainto",
-          "text": "Italian markkinavalvoja CONSOB on keskeyttänyt tilapäisesti suomalaisen ICEYEn tekemän 2,05 miljardin euron ostotarjouksen arvioinnin italialaisesta rakettivalmistaja Aviosta ja pyytänyt lisätietoja.",
-          "sources": [
-            "77dea883e62452ce179c"
-          ]
-        },
-        {
-          "type": "havainto",
-          "text": "SpaceX on siirtänyt ensimmäisen Floridassa laukaistavaksi valmistetun Starship-boosterin Kennedyn avaruuskeskuksen laukaisualustalle 39A tulevia testejä varten.",
-          "sources": [
-            "1baf024de28e8499f8bd"
+            "730804ae1f4e5011c864",
+            "a1c77ae58d37b6c10e68",
+            "a40433b337901b79f779"
           ]
         }
       ],
       "ukraine": [
         {
-          "type": "havainto",
-          "text": "Euroopan unioni on hyväksynyt 22. pakotepakettinsa Venäjää vastaan, mikä sisältää muun muassa viisumirajoituksia sotatoimiin osallistuneille venäläisille. Venäjän EU-edustusto väittää valtiollisen TASS-uutistoimiston mukaan pakotteiden loukkaavan kolmansien maiden suvereniteettia ja ilmoitti vastaavansa toimiin.",
+          "type": "muutos",
+          "text": "Krimin siltaan kohdistuneista iskuista ja junaliikenteen keskeytymisestä raportoitiin sekä edeltävällä että nykyisellä seurantajaksolla. Edeltävällä jaksolla Venäjä väitti Ukrainan iskeneen siltaan, ja nykyisellä jaksolla Ukrainan mukaan uudet iskut pysäyttivät raideliikenteen vaurioiden tarkastuksen ajaksi.",
           "sources": [
-            "812311ee00dce9049c28",
-            "e9a7c906511fd9732b7c",
-            "b3de02db994738ae4c26"
+            "3040a44c85de53a00293",
+            "c6dcc552771270a9db49"
+          ]
+        },
+        {
+          "type": "propaganda",
+          "text": "Venäjän valtiollinen media TASS väittää paavin tervehtineen Venäjän ja Ukrainan välistä tulitaukoa, kun taas uutistoimisto Reuters raportoi paavin toivottaneen tervetulleeksi joulun tulitauot ja vedonneen rauhan puolesta. Aineiston perusteella ei voida vahvistaa mahdollisen tulitauon todellista laajuutta tai pitävyyttä.",
+          "sources": [
+            "c202a0ece81cc8545416",
+            "d6ac011d5e72425728d5"
           ]
         },
         {
           "type": "havainto",
-          "text": "Reutersin uutisotsikon mukaan Venäjän iskuissa Zaporižžjaan ja Harkovaan on kuollut kahdeksan ja haavoittunut kymmeniä ihmisiä. Lyhyestä aineistosta ei voida päätellä riippumatonta varmennusta iskuja koskeville yksityiskohdille.",
+          "text": "Ukrainan rahoituksen raportoidaan viivästyvän Yhdysvalloissa sen jälkeen, kun maan senaatti ei saanut hyväksyttyä kansallista puolustuslakipakettia.",
           "sources": [
-            "76eda9f4d838ea567f40"
-          ]
-        },
-        {
-          "type": "havainto",
-          "text": "Ylen uutisotsikon mukaan Vladimir Putin on antanut käskyn sotilasinfrastruktuurin laajentamisesta Suomen lähialueella. Toimenpiteiden tarkempaa sisältöä tai toteutusaikataulua ei aineistossa eritellä.",
-          "sources": [
-            "f6f063041247de9564f3"
+            "c8d78b3fd255924dbb44"
           ]
         }
       ],
       "ai": [
         {
           "type": "havainto",
-          "text": "Ranskalainen tekoäly-yhtiö Mistral on julkaissut kaksi uutta avoimen painotuksen tekoälymallia, Nanon ja Flashin. Median mukaan malleilla pyritään haastamaan suorituskyvyssä ja tehokkuudessa kiinalaiset kilpailijat.",
+          "text": "Yhdysvaltain senaatti on hyväksynyt uusia mikrosirujen vientirajoituksia, joiden käsittely voi uutislähteen mukaan siirtyä edustajainhuoneelle. Aineisto ei sisällä yksityiskohtia lakipaketin tarkemmista ehdoista.",
           "sources": [
-            "a7698175fa0aa77818f3",
-            "000b99435d636ebf3e34"
-          ]
-        },
-        {
-          "type": "havainto",
-          "text": "Thinking Machines on tuonut reaaliaikaisen tekoälymallinsa rajoitettuun esikatseluun noin seitsemän kuukautta sen alustavan esittelyn jälkeen.",
-          "sources": [
-            "7746de6878ba81a6a938"
+            "4792c1bb8f4a321ab4a2"
           ]
         },
         {
           "type": "epävarmuus",
-          "text": "Entisten tutkijoiden valaehtoisten lausuntojen mukaan OpenAI ja Anthropic olisivat joustaneet turvallisuusstandardeistaan kilpailupaineiden alla. Aineisto ei sisällä riippumatonta vahvistusta esitetyille väitteille.",
+          "text": "Tekoäly-yhtiö Anthropic ilmoitti laajentavansa tekoälytutkimuksensa suojatoimia, mikä herätti mediassa kysymyksiä toimien turvallisuus- tai kilpailumotiiveista. Julkisuudessa on samalla esitetty uusia vaatimuksia tekoälyn suojakaiteiden puolesta.",
           "sources": [
-            "7fbfe78b4ab79ceb5b32"
+            "804d6958c587a6628166",
+            "dee0a60b25195ed253e2",
+            "3856b089fcb2acaaa86d"
           ]
         }
       ]
     },
     "sources": {
-      "77dea883e62452ce179c": {
-        "id": "77dea883e62452ce179c",
+      "a1c77ae58d37b6c10e68": {
+        "id": "a1c77ae58d37b6c10e68",
         "category": "space",
         "period": "current",
-        "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-        "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explai",
-        "source": "European Spaceflight",
-        "kind": "media",
-        "published": "2026-12-17T05:50:01+00:00",
-        "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/"
-      },
-      "1baf024de28e8499f8bd": {
-        "id": "1baf024de28e8499f8bd",
-        "category": "space",
-        "period": "current",
-        "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-        "summary": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+        "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+        "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
         "source": "Spaceflight Now",
         "kind": "media",
-        "published": "2026-12-18T02:17:01+00:00",
-        "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
+        "published": "2026-12-20T23:40:59+00:00",
+        "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
       },
-      "c8174764028e3b67c400": {
-        "id": "c8174764028e3b67c400",
+      "a40433b337901b79f779": {
+        "id": "a40433b337901b79f779",
         "category": "space",
         "period": "current",
-        "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
-        "summary": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
-        "source": "Spaceflight Now",
-        "kind": "media",
-        "published": "2026-12-17T22:42:01+00:00",
-        "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
+        "title": "Watch live: MetOp-SG-B1 launch on Ariane 6 - ESA",
+        "summary": "Watch live: MetOp-SG-B1 launch on Ariane 6 ESA",
+        "source": "ESA",
+        "kind": "official",
+        "published": "2026-12-20T09:34:12+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdUFUTlVHbnZ3N21sZ1ZHRXM4ZzhTYkpwZkJlUzJ6dWxucWdJVkhDRXBWN1ozeUs1TXJUTjVhYWFnMXltRnlLOTEwdW5GM2FIXzREUEJfOFU5RE55TExxenZiSkZaZHZlTkxDUTkzSlhsSVd6UzVPczFaa3BDM0txSmdKQUVNcmo2cTlOaXpPMHFTWGdpT3NhUkNBOGs0ZGlXRDBpdlNQYUIzWGh3VXItVnR1eExlcjEtVUY0NVhOdlpRTnZvMGxFd1gwLVY2YzlfbUtzYkNzeG1venlkOEVPeGhPU2IwSnZ5bzB6aEtNZGNTVmpSdUd1V2UzNS1NUQ?oc=5"
       },
-      "c9afd2e9245a0ac336c7": {
-        "id": "c9afd2e9245a0ac336c7",
+      "730804ae1f4e5011c864": {
+        "id": "730804ae1f4e5011c864",
         "category": "space",
-        "period": "current",
-        "title": "Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite",
-        "summary": "Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch… The post Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite appeared first on NASASpaceFlight.com .",
-        "source": "NASASpaceflight",
-        "kind": "media",
-        "published": "2026-12-17T22:29:45+00:00",
-        "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"
+        "period": "previous",
+        "title": "Flight VA272: Launch rescheduled - Newsroom Arianespace",
+        "summary": "Flight VA272: Launch rescheduled Newsroom Arianespace",
+        "source": "Arianespace – uutishaku",
+        "kind": "official",
+        "published": "2026-12-19T22:45:45+00:00",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9udmVMY3ZSY0YtM0hKU3RvbXVpUkFPdUJJSFhjU0RiQUp2ZXh0WHY0WDBXdGhieDNWWWNfSEQ4OWZnMjhGaVlQNXBzWnhwY1lWZXd5XzdobTJORVlrQWx0QnZ1Mk5CWkxIeEFERWZLVWJLM0pNczhERVNlb1l5bms?oc=5"
       },
-      "76eda9f4d838ea567f40": {
-        "id": "76eda9f4d838ea567f40",
+      "c6dcc552771270a9db49": {
+        "id": "c6dcc552771270a9db49",
         "category": "ukraine",
         "period": "current",
-        "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv - Reuters",
-        "summary": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv Reuters",
-        "source": "Reuters – uutishaku",
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "source": "BBC – Europe",
         "kind": "media",
-        "published": "2026-12-17T14:44:16+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xiNGpCVzFYZmZ4X1ZQZ012cjZpeXoxbVJqTWdPRHVTMlVaY0lkaG9tWGdQNXR2NUtfTzJXRmpoTTVoMEZNVTFaLXFZaDhNNS1yVVZjV044M2pUVUdOYkh4LW5aN1hXQWNlZmFKVGlIbDdpSE5kME54MEdpT3RtYlhqc1VpYzFVOUN0aWpzUkVxQjNJMGstZzFvcE9YRFVUUnVITjU5V09qZG1nOGFvNlZwQQ?oc=5"
+        "published": "2026-12-20T22:19:15+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
       },
-      "f6f063041247de9564f3": {
-        "id": "f6f063041247de9564f3",
+      "c202a0ece81cc8545416": {
+        "id": "c202a0ece81cc8545416",
         "category": "ukraine",
         "period": "current",
-        "title": "Putin antoi käskyn sotilasinfrastruktuurin laajentamisesta Suomen lähellä - Yle",
-        "summary": "Putin antoi käskyn sotilasinfrastruktuurin laajentamisesta Suomen lähellä Yle",
-        "source": "Yle – uutishaku",
-        "kind": "media",
-        "published": "2026-12-17T22:00:57+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5CUWpUdEFlZ2czdDRWUFVCelBSTEhtaV9Jb3R6bUdQTFhtWm5LWTF3LVlSUHp3SVBscWY1eTJGck02Zw?oc=5"
-      },
-      "b3de02db994738ae4c26": {
-        "id": "b3de02db994738ae4c26",
-        "category": "ukraine",
-        "period": "current",
-        "title": "EU violates third countries’ sovereignty in 22nd sanctions package — Russian mission",
-        "summary": "The Permanent Mission to the EU stressed that Russia would not leave the restrictions without a proper response",
+        "title": "Pope Leo XIV hails ceasefire between Russia, Ukraine",
+        "summary": "The pontiff said he prays this truce may \"open the way to a definitive ceasefire and to dialogue leading to a just and lasting peace\"",
         "source": "TASS",
         "kind": "state",
-        "published": "2026-12-17T21:13:06+00:00",
-        "url": "https://tass.com/politics/2237435"
+        "published": "2026-12-20T14:20:33+00:00",
+        "url": "https://tass.com/world/2238497"
       },
-      "e9a7c906511fd9732b7c": {
-        "id": "e9a7c906511fd9732b7c",
+      "d6ac011d5e72425728d5": {
+        "id": "d6ac011d5e72425728d5",
         "category": "ukraine",
         "period": "current",
-        "title": "Russians who took part in the invasion of Ukraine can no longer get EU tourist visas under the bloc’s new sanctions package",
-        "summary": "The European Union has approved its 22nd package of sanctions against Russia, the Council of the EU said on its website.",
-        "source": "Meduza (EN)",
+        "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
+        "summary": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' Reuters",
+        "source": "Reuters – uutishaku",
         "kind": "media",
-        "published": "2026-12-17T19:06:38+00:00",
-        "url": "https://meduza.io/en/news/2026/12/17/russians-who-took-part-in-the-invasion-of-ukraine-can-no-longer-get-eu-tourist-visas-under-the-bloc-s-new-sanctions-package"
+        "published": "2026-12-20T11:39:44+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5"
       },
-      "812311ee00dce9049c28": {
-        "id": "812311ee00dce9049c28",
+      "c8d78b3fd255924dbb44": {
+        "id": "c8d78b3fd255924dbb44",
         "category": "ukraine",
         "period": "current",
-        "title": "EU laajentaa Venäjä-pakotteita mittavalla 22. pakotepaketilla - Ulkoministeriö",
-        "summary": "EU laajentaa Venäjä-pakotteita mittavalla 22. pakotepaketilla Ulkoministeriö",
-        "source": "Suomen viranomaiset – uutishaku",
-        "kind": "official",
-        "published": "2026-12-17T19:06:05+00:00",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMGNvaEhQRllXTDBSLWRIR1ZXcExTZFJwaHBlc0d5dEsyTm11NHF2QjdqNm1ILUVMc3ItTHVHWFR2bGE2dFg1TkszVU16eUYzbnlzMkJXRVVOTE1xa3dvSE01Z0JWeWFPb2U5UW9Vd2RqekRhT2ZfTkpCZm8tbDhNVTVIT0N1Z0VUR2J5RmZ0R05OdkJtYzc0cGdNMS0wOE50RGRHZld5S3RGTjZFWjFnZHhDNF90MmVPNXBZRVZWNDZlT3U1UXZZ?oc=5"
+        "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding - The Kyiv Independent",
+        "summary": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding The Kyiv Independent",
+        "source": "Kyiv Independent – uutishaku",
+        "kind": "media",
+        "published": "2026-12-20T20:48:04+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0N6VTY4dDB6eUxhMFR6VkJvd19ydG5xLUxGaE9YdDh6cmpzZnpVSU9YYW9pT0FweVhfa0I1ZlY5dzE5ejBBeVZRTHZtZnEtTGI4YlFpZktFSGdKQkI3eVY2RzRBanR3bmh0SkVXSExKWGExTEtDZlhqWXN6ZE1tcjJvRlVVNXdudDUxM242SlNaZVNIVjA4RUVnRC0tMWc3WFE?oc=5"
       },
-      "7746de6878ba81a6a938": {
-        "id": "7746de6878ba81a6a938",
+      "3040a44c85de53a00293": {
+        "id": "3040a44c85de53a00293",
+        "category": "ukraine",
+        "period": "previous",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "source": "BBC – Europe",
+        "kind": "media",
+        "published": "2026-12-19T05:13:33+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      },
+      "4792c1bb8f4a321ab4a2": {
+        "id": "4792c1bb8f4a321ab4a2",
         "category": "ai",
         "period": "current",
-        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+        "title": "US Senate passes new chip export controls",
+        "summary": "The House could take up the bill on Monday.",
         "source": "TechCrunch – AI",
         "kind": "media",
-        "published": "2026-12-18T01:32:25+00:00",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        "published": "2026-12-20T21:05:06+00:00",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
       },
-      "a7698175fa0aa77818f3": {
-        "id": "a7698175fa0aa77818f3",
+      "3856b089fcb2acaaa86d": {
+        "id": "3856b089fcb2acaaa86d",
         "category": "ai",
         "period": "current",
-        "title": "Mistral takes aim at China’s open AI dominance with two new models",
-        "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+        "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
         "source": "TechCrunch – AI",
         "kind": "media",
-        "published": "2026-12-17T18:29:37+00:00",
-        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        "published": "2026-12-20T17:26:34+00:00",
+        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
       },
-      "000b99435d636ebf3e34": {
-        "id": "000b99435d636ebf3e34",
-        "category": "ai",
-        "period": "current",
-        "title": "Mistral 5. Nano and Flash - Mistral AI",
-        "summary": "Mistral 5. Nano and Flash Mistral AI",
-        "source": "Mistral AI – uutishaku",
-        "kind": "official",
-        "published": "2026-12-17T18:27:54+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5"
-      },
-      "7fbfe78b4ab79ceb5b32": {
-        "id": "7fbfe78b4ab79ceb5b32",
+      "dee0a60b25195ed253e2": {
+        "id": "dee0a60b25195ed253e2",
         "category": "ai",
         "period": "previous",
-        "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-        "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
         "source": "TechCrunch – AI",
         "kind": "media",
-        "published": "2026-12-17T00:21:58+00:00",
-        "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        "published": "2026-12-19T20:05:57+00:00",
+        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      },
+      "804d6958c587a6628166": {
+        "id": "804d6958c587a6628166",
+        "category": "ai",
+        "period": "previous",
+        "title": "Expanding our safeguards on AI research - Anthropic",
+        "summary": "Expanding our safeguards on AI research Anthropic",
+        "source": "Anthropic – uutishaku",
+        "kind": "official",
+        "published": "2026-12-19T01:45:19+00:00",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
       }
     },
     "coverage": {
       "space": {
-        "current": 8,
+        "current": 7,
         "previous": 4
       },
       "ukraine": {
@@ -8455,24 +8465,30 @@
         "previous": 4
       },
       "ai": {
-        "current": 8,
-        "previous": 4
+        "current": 3,
+        "previous": 3
       }
     },
     "source_errors": [
-      "TASS",
+      "Yle – uutishaku",
+      "Reuters – uutishaku",
       "ISW – uutishaku",
+      "Google DeepMind",
       "Anthropic – uutishaku",
       "Suomen viranomaiset – uutishaku",
-      "The Robot Report",
-      "JPL – uutishaku",
-      "Arianespace – uutishaku",
-      "Euroopan avaruusteollisuus – uutishaku"
+      "NATO – uutishaku",
+      "EU – uutishaku",
+      "Microsoft AI – uutishaku",
+      "NVIDIA – uutishaku",
+      "arXiv – tekoäly",
+      "arXiv – robotiikka",
+      "Euroopan avaruusteollisuus – uutishaku",
+      "arXiv – astrofysiikka"
     ]
   },
   "digest_attempt": {
     "day": "2026-12-21",
-    "calls": 0,
-    "status": "daily_limit"
+    "calls": 1,
+    "status": "ok"
   }
 }
