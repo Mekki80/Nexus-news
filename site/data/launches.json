@@ -1,34 +1,8 @@
 {
-  "updated": "2026-12-21T21:01:07.157654+00:00",
-  "last_attempt": "2026-12-21T21:01:07.157654+00:00",
+  "updated": "2026-12-21T21:30:58.346840+00:00",
+  "last_attempt": "2026-12-21T21:30:58.346840+00:00",
   "errors": [],
   "upcoming": [
-    {
-      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:10:35Z",
-      "precision": "Second",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-21T21:00:00Z",
-      "window_end": "2026-12-21T22:15:00Z",
-      "updated": "2026-12-21T20:27:18Z",
-      "provider": "SpaceX",
-      "rocket": "Starship V3",
-      "pad": "Orbital Launch Pad 2",
-      "location": "SpaceX Starbase, TX, USA",
-      "europe": false,
-      "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
-      "change": {
-        "previous_net": "2026-12-21T21:01:35Z",
-        "previous_precision": "Second",
-        "previous_window_start": "2026-12-21T21:00:00Z",
-        "previous_window_end": "2026-12-21T22:15:00Z",
-        "detected": "2026-12-21T18:30:58.673130+00:00"
-      }
-    },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
@@ -2096,6 +2070,32 @@
   ],
   "previous": [
     {
+      "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+      "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+      "net": "2026-12-21T21:13:56Z",
+      "precision": "Second",
+      "status": 6,
+      "status_name": "Launch in Flight",
+      "window_start": "2026-12-21T21:00:00Z",
+      "window_end": "2026-12-21T22:15:00Z",
+      "updated": "2026-12-21T21:23:02Z",
+      "provider": "SpaceX",
+      "rocket": "Starship V3",
+      "pad": "Orbital Launch Pad 2",
+      "location": "SpaceX Starbase, TX, USA",
+      "europe": false,
+      "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+      "change": {
+        "previous_net": "2026-12-21T21:10:35Z",
+        "previous_precision": "Second",
+        "previous_window_start": "2026-12-21T21:00:00Z",
+        "previous_window_end": "2026-12-21T22:15:00Z",
+        "detected": "2026-12-21T21:30:58.346840+00:00"
+      }
+    },
+    {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
       "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
       "net": "2026-12-21T18:37:00Z",
@@ -2560,25 +2560,6 @@
       "mission": "2 commercial experiments hoisting spacecraft developed and operated by Chinese company AZSPACE. DEAR-11 carries an additional experiment return capsule for returning payload back to Earth.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
-    },
-    {
-      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-      "name": "Kinetica 1 | Tiangang Group 01",
-      "net": "2026-12-01T01:49:00Z",
-      "precision": "Minute",
-      "status": 3,
-      "status_name": "Launch Successful",
-      "window_start": "2026-12-01T01:38:00Z",
-      "window_end": "2026-12-01T02:03:00Z",
-      "updated": "2026-12-02T01:28:31Z",
-      "provider": "CAS Space",
-      "rocket": "Kinetica 1",
-      "pad": "South China Sea (launch location 4)",
-      "location": "Haiyang Oriental Spaceport",
-      "europe": false,
-      "mission": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json"
     }
   ],
   "snapshots": {
@@ -2624,13 +2605,13 @@
       {
         "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-21T21:10:35Z",
+        "net": "2026-12-21T21:13:56Z",
         "precision": "Second",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "status": 6,
+        "status_name": "Launch in Flight",
         "window_start": "2026-12-21T21:00:00Z",
         "window_end": "2026-12-21T22:15:00Z",
-        "updated": "2026-12-21T20:27:18Z",
+        "updated": "2026-12-21T21:23:02Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
@@ -4486,6 +4467,25 @@
     ],
     "history": [
       {
+        "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+        "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
+        "net": "2026-12-21T21:13:56Z",
+        "precision": "Second",
+        "status": 6,
+        "status_name": "Launch in Flight",
+        "window_start": "2026-12-21T21:00:00Z",
+        "window_end": "2026-12-21T22:15:00Z",
+        "updated": "2026-12-21T21:23:02Z",
+        "provider": "SpaceX",
+        "rocket": "Starship V3",
+        "pad": "Orbital Launch Pad 2",
+        "location": "SpaceX Starbase, TX, USA",
+        "europe": false,
+        "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
+      },
+      {
         "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
         "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
         "net": "2026-12-21T18:37:00Z",
@@ -4845,25 +4845,6 @@
         "mission": "2 commercial experiments hoisting spacecraft developed and operated by Chinese company AZSPACE. DEAR-11 carries an additional experiment return capsule for returning payload back to Earth.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/e2523821-9760-4cb4-ad1f-7ce2e30419bd/?format=json"
-      },
-      {
-        "id": "8b46d360-6b3b-423f-9036-d5568e485624",
-        "name": "Kinetica 1 | Tiangang Group 01",
-        "net": "2026-12-01T01:49:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-01T01:38:00Z",
-        "window_end": "2026-12-01T02:03:00Z",
-        "updated": "2026-12-02T01:28:31Z",
-        "provider": "CAS Space",
-        "rocket": "Kinetica 1",
-        "pad": "South China Sea (launch location 4)",
-        "location": "Haiyang Oriental Spaceport",
-        "europe": false,
-        "mission": "3 navigation signal augmentation satellites by Huoyan Location Digital Intelligence Technology Service Co., Ltd. and MinoSpace using Low Earth orbit Positioning, Navigation and Timing (LEO-PNT) technology.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/8b46d360-6b3b-423f-9036-d5568e485624/?format=json"
       }
     ],
     "Andoya": [],
