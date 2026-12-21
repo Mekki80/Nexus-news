@@ -1,7 +1,10 @@
 {
   "updated": "2026-12-21T17:30:59.145627+00:00",
-  "last_attempt": "2026-12-21T17:30:59.145627+00:00",
-  "errors": [],
+  "last_attempt": "2026-12-21T18:01:08.294589+00:00",
+  "errors": [
+    "world: TimeoutError",
+    "history: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
