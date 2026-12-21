@@ -1,24 +1,8 @@
 {
-  "updated": "2026-12-21T00:30:57.638756+00:00",
-  "last_attempt": "2026-12-21T00:30:57.638756+00:00",
+  "updated": "2026-12-21T00:40:40.750186+00:00",
+  "last_attempt": "2026-12-21T00:40:40.750186+00:00",
   "trigger": "workflow_dispatch",
   "items": [
-    {
-      "image": null,
-      "id": "9bfdb6e964f740d9ad31",
-      "title": "West helped Kiev attack Crimean Bridge to prolong conflict — DPR head",
-      "url": "https://tass.com/politics/2238567",
-      "summary": "Denis Pushilin said that Russia’s opponents \"set aside the option of a diplomatic settlement\"",
-      "published": "2026-12-21T00:04:08+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
     {
       "image": null,
       "id": "a1c77ae58d37b6c10e68",
@@ -7829,8 +7813,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7840,8 +7824,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7851,8 +7835,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7862,8 +7846,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7873,8 +7857,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7884,8 +7868,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7895,8 +7879,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7906,8 +7890,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7917,20 +7901,19 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
-      "ok": true,
-      "count": 16,
-      "mode": "direct",
+      "ok": false,
+      "error": "URLError",
       "kind": "state",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
-      "failures": 0
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-20T23:30:58.103353+00:00",
+      "failures": 1
     },
     {
       "name": "Yle – uutishaku",
@@ -7938,9 +7921,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
@@ -7948,9 +7931,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "ISW – uutishaku",
@@ -7958,9 +7941,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "OpenAI",
@@ -7969,8 +7952,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -7979,9 +7962,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7990,8 +7973,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8001,8 +7984,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8011,9 +7994,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "MIT Technology Review – AI",
@@ -8022,8 +8005,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8033,8 +8016,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8043,9 +8026,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "NATO – uutishaku",
@@ -8053,19 +8036,20 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:01:35.182023+00:00",
-      "failures": 2
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -8074,8 +8058,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8085,8 +8069,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8096,8 +8080,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8106,9 +8090,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
@@ -8116,9 +8100,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
@@ -8127,8 +8111,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8138,8 +8122,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8149,8 +8133,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8159,7 +8143,7 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
       "failures": 85
     },
@@ -8169,7 +8153,7 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
       "failures": 85
     },
@@ -8180,8 +8164,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8191,8 +8175,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8202,8 +8186,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8213,8 +8197,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
       "failures": 0
     },
     {
@@ -8223,9 +8207,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
-      "last_success": "2026-12-20T23:30:58.103353+00:00",
-      "failures": 1
+      "checked": "2026-12-21T00:40:40.750186+00:00",
+      "last_success": "2026-12-21T00:40:40.750186+00:00",
+      "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -8233,22 +8217,13 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-21T00:30:57.638756+00:00",
+      "checked": "2026-12-21T00:40:40.750186+00:00",
       "last_success": "2026-12-19T04:31:16.627978+00:00",
       "failures": 85
     }
   ],
   "errors": [
-    "Yle – uutishaku",
-    "Reuters – uutishaku",
-    "ISW – uutishaku",
-    "Google DeepMind",
-    "Anthropic – uutishaku",
-    "Suomen viranomaiset – uutishaku",
-    "NATO – uutishaku",
-    "EU – uutishaku",
-    "Microsoft AI – uutishaku",
-    "NVIDIA – uutishaku",
+    "TASS",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
     "Euroopan avaruusteollisuus – uutishaku",
@@ -8257,46 +8232,46 @@
   "ai_usage": {
     "day": "2026-12-21",
     "calls": 1,
-    "last_call": "2026-12-21T00:30:57.638756+00:00",
+    "last_call": "2026-12-21T00:40:40.750186+00:00",
     "status": "scheduled_pause"
   },
   "digest": {
     "day": "2026-12-21",
-    "generated": "2026-12-21T00:30:57.638756+00:00",
-    "period_start": "2026-12-20T00:30:57.638756+00:00",
-    "previous_start": "2026-12-19T00:30:57.638756+00:00",
+    "generated": "2026-12-21T00:40:40.750186+00:00",
+    "period_start": "2026-12-20T00:40:40.750186+00:00",
+    "previous_start": "2026-12-19T00:40:40.750186+00:00",
     "sections": {
       "space": [
         {
-          "type": "muutos",
-          "text": "Eurooppalaisen MetOp-SG-B1 -sääsatelliitin laukaisu Ariane 6 -raketilla siirtyi aiemmin ilmoitetusta maajärjestelmäongelman vuoksi. Arianespace ja ESA valmistautuivat uuteen laukaisuseurantaan ongelman käsittelyn jälkeen.",
+          "type": "havainto",
+          "text": "SpaceX:n Starship Flight 16 -lennon laukaisuyritys keskeytettiin. Uutislähteiden mukaan syiksi on ilmoitettu maajärjestelmäongelma ja ponneainejärjestelmän vuoto.",
           "sources": [
-            "730804ae1f4e5011c864",
+            "ea363e6f7142bde09d22",
+            "eaddb5e500717a4c8b15"
+          ]
+        },
+        {
+          "type": "muutos",
+          "text": "Arianespace ja ESA valmistelevat MetOp-SG-B1-sääsatelliitin laukaisua Ariane 6 -raketilla Ranskan Guayanasta. Laukaisuaikataulua oli edeltävällä jaksolla siirretty maajärjestelmässä ilmenneen ongelman vuoksi.",
+          "sources": [
             "a1c77ae58d37b6c10e68",
-            "a40433b337901b79f779"
+            "a40433b337901b79f779",
+            "730804ae1f4e5011c864"
           ]
         }
       ],
       "ukraine": [
         {
           "type": "muutos",
-          "text": "Krimin siltaan kohdistuneista iskuista ja junaliikenteen keskeytymisestä raportoitiin sekä edeltävällä että nykyisellä seurantajaksolla. Edeltävällä jaksolla Venäjä väitti Ukrainan iskeneen siltaan, ja nykyisellä jaksolla Ukrainan mukaan uudet iskut pysäyttivät raideliikenteen vaurioiden tarkastuksen ajaksi.",
+          "text": "Krimin siltaan on raportoitu kohdistuneen iskuja sekä edeltävällä että nykyisellä seurantajaksolla. Iskujen seurauksena junaliikenne sillalla on uutislähteiden mukaan keskeytetty vaurioiden tarkastamiseksi.",
           "sources": [
             "3040a44c85de53a00293",
             "c6dcc552771270a9db49"
           ]
         },
         {
-          "type": "propaganda",
-          "text": "Venäjän valtiollinen media TASS väittää paavin tervehtineen Venäjän ja Ukrainan välistä tulitaukoa, kun taas uutistoimisto Reuters raportoi paavin toivottaneen tervetulleeksi joulun tulitauot ja vedonneen rauhan puolesta. Aineiston perusteella ei voida vahvistaa mahdollisen tulitauon todellista laajuutta tai pitävyyttä.",
-          "sources": [
-            "c202a0ece81cc8545416",
-            "d6ac011d5e72425728d5"
-          ]
-        },
-        {
-          "type": "havainto",
-          "text": "Ukrainan rahoituksen raportoidaan viivästyvän Yhdysvalloissa sen jälkeen, kun maan senaatti ei saanut hyväksyttyä kansallista puolustuslakipakettia.",
+          "type": "merkitys",
+          "text": "Yhdysvaltain senaatti ei ole hyväksynyt kansallista puolustuslakipakettia. Median mukaan tämä viivästyttää Ukrainan lisärahoitusta.",
           "sources": [
             "c8d78b3fd255924dbb44"
           ]
@@ -8304,19 +8279,17 @@
       ],
       "ai": [
         {
-          "type": "havainto",
-          "text": "Yhdysvaltain senaatti on hyväksynyt uusia mikrosirujen vientirajoituksia, joiden käsittely voi uutislähteen mukaan siirtyä edustajainhuoneelle. Aineisto ei sisällä yksityiskohtia lakipaketin tarkemmista ehdoista.",
+          "type": "merkitys",
+          "text": "Yhdysvaltain senaatti on hyväksynyt uusia mikrosirujen vientirajoituksia. Lakiesitys voi siirtyä edustajainhuoneen käsittelyyn.",
           "sources": [
             "4792c1bb8f4a321ab4a2"
           ]
         },
         {
           "type": "epävarmuus",
-          "text": "Tekoäly-yhtiö Anthropic ilmoitti laajentavansa tekoälytutkimuksensa suojatoimia, mikä herätti mediassa kysymyksiä toimien turvallisuus- tai kilpailumotiiveista. Julkisuudessa on samalla esitetty uusia vaatimuksia tekoälyn suojakaiteiden puolesta.",
+          "text": "Tekoälyjärjestelmien käytännön käyttöönottoon liittyy ongelmia ilmailusektorilla. Yhdysvaltain ilmailuhallinnon ilmiantajan mukaan tekoälypohjaisen SMART-järjestelmän nopea käyttöönotto on aiheuttanut lennonjohtajissa hämmennystä ja turhautumista.",
           "sources": [
-            "804d6958c587a6628166",
-            "dee0a60b25195ed253e2",
-            "3856b089fcb2acaaa86d"
+            "eea2e5520836a5ecc388"
           ]
         }
       ]
@@ -8333,6 +8306,17 @@
         "published": "2026-12-20T23:40:59+00:00",
         "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
       },
+      "ea363e6f7142bde09d22": {
+        "id": "ea363e6f7142bde09d22",
+        "category": "space",
+        "period": "current",
+        "title": "Propellant-system leak causes scrub of Starship Flight 16",
+        "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
+        "source": "Spaceflight Now",
+        "kind": "media",
+        "published": "2026-12-20T14:24:25+00:00",
+        "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+      },
       "a40433b337901b79f779": {
         "id": "a40433b337901b79f779",
         "category": "space",
@@ -8343,6 +8327,17 @@
         "kind": "official",
         "published": "2026-12-20T09:34:12+00:00",
         "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPdUFUTlVHbnZ3N21sZ1ZHRXM4ZzhTYkpwZkJlUzJ6dWxucWdJVkhDRXBWN1ozeUs1TXJUTjVhYWFnMXltRnlLOTEwdW5GM2FIXzREUEJfOFU5RE55TExxenZiSkZaZHZlTkxDUTkzSlhsSVd6UzVPczFaa3BDM0txSmdKQUVNcmo2cTlOaXpPMHFTWGdpT3NhUkNBOGs0ZGlXRDBpdlNQYUIzWGh3VXItVnR1eExlcjEtVUY0NVhOdlpRTnZvMGxFd1gwLVY2YzlfbUtzYkNzeG1venlkOEVPeGhPU2IwSnZ5bzB6aEtNZGNTVmpSdUd1V2UzNS1NUQ?oc=5"
+      },
+      "eaddb5e500717a4c8b15": {
+        "id": "eaddb5e500717a4c8b15",
+        "category": "space",
+        "period": "current",
+        "title": "Starship Flight 16 Scrubs First Attempt due to Ground Side Issue",
+        "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 Scrubs First Attempt due to Ground Side Issue appeared first on NASASpaceFlight.com .",
+        "source": "NASASpaceflight",
+        "kind": "media",
+        "published": "2026-12-20T04:17:49+00:00",
+        "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
       },
       "730804ae1f4e5011c864": {
         "id": "730804ae1f4e5011c864",
@@ -8365,28 +8360,6 @@
         "kind": "media",
         "published": "2026-12-20T22:19:15+00:00",
         "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-      },
-      "c202a0ece81cc8545416": {
-        "id": "c202a0ece81cc8545416",
-        "category": "ukraine",
-        "period": "current",
-        "title": "Pope Leo XIV hails ceasefire between Russia, Ukraine",
-        "summary": "The pontiff said he prays this truce may \"open the way to a definitive ceasefire and to dialogue leading to a just and lasting peace\"",
-        "source": "TASS",
-        "kind": "state",
-        "published": "2026-12-20T14:20:33+00:00",
-        "url": "https://tass.com/world/2238497"
-      },
-      "d6ac011d5e72425728d5": {
-        "id": "d6ac011d5e72425728d5",
-        "category": "ukraine",
-        "period": "current",
-        "title": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
-        "summary": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' Reuters",
-        "source": "Reuters – uutishaku",
-        "kind": "media",
-        "published": "2026-12-20T11:39:44+00:00",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5"
       },
       "c8d78b3fd255924dbb44": {
         "id": "c8d78b3fd255924dbb44",
@@ -8421,38 +8394,16 @@
         "published": "2026-12-20T21:05:06+00:00",
         "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
       },
-      "3856b089fcb2acaaa86d": {
-        "id": "3856b089fcb2acaaa86d",
-        "category": "ai",
-        "period": "current",
-        "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-        "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-        "source": "TechCrunch – AI",
-        "kind": "media",
-        "published": "2026-12-20T17:26:34+00:00",
-        "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-      },
-      "dee0a60b25195ed253e2": {
-        "id": "dee0a60b25195ed253e2",
+      "eea2e5520836a5ecc388": {
+        "id": "eea2e5520836a5ecc388",
         "category": "ai",
         "period": "previous",
-        "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-        "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
         "source": "TechCrunch – AI",
         "kind": "media",
-        "published": "2026-12-19T20:05:57+00:00",
-        "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
-      },
-      "804d6958c587a6628166": {
-        "id": "804d6958c587a6628166",
-        "category": "ai",
-        "period": "previous",
-        "title": "Expanding our safeguards on AI research - Anthropic",
-        "summary": "Expanding our safeguards on AI research Anthropic",
-        "source": "Anthropic – uutishaku",
-        "kind": "official",
-        "published": "2026-12-19T01:45:19+00:00",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
+        "published": "2026-12-19T20:43:28+00:00",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
       }
     },
     "coverage": {
@@ -8470,19 +8421,9 @@
       }
     },
     "source_errors": [
-      "Yle – uutishaku",
-      "Reuters – uutishaku",
-      "ISW – uutishaku",
-      "Google DeepMind",
-      "Anthropic – uutishaku",
-      "Suomen viranomaiset – uutishaku",
-      "NATO – uutishaku",
-      "EU – uutishaku",
-      "Microsoft AI – uutishaku",
-      "NVIDIA – uutishaku",
+      "TASS",
       "arXiv – tekoäly",
       "arXiv – robotiikka",
-      "Euroopan avaruusteollisuus – uutishaku",
       "arXiv – astrofysiikka"
     ]
   },
