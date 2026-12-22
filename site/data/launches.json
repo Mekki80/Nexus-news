@@ -1,9 +1,7 @@
 {
-  "updated": "2026-12-22T01:31:19.351857+00:00",
-  "last_attempt": "2026-12-22T02:01:04.680542+00:00",
-  "errors": [
-    "world: TimeoutError"
-  ],
+  "updated": "2026-12-22T02:30:55.460421+00:00",
+  "last_attempt": "2026-12-22T02:30:55.460421+00:00",
+  "errors": [],
   "upcoming": [
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -603,13 +601,13 @@
     {
       "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
       "name": "H3-22 | JSDF SDA satellite",
-      "net": "2027-02-27T00:00:00Z",
-      "precision": "Day",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-02-27T00:00:00Z",
-      "window_end": "2027-02-27T00:00:00Z",
-      "updated": "2026-12-22T00:44:30Z",
+      "net": "2027-02-27T06:50:00Z",
+      "precision": "Minute",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2027-02-27T06:50:00Z",
+      "window_end": "2027-02-27T08:30:00Z",
+      "updated": "2026-12-22T02:04:28Z",
       "provider": "Mitsubishi Heavy Industries",
       "rocket": "H3-22",
       "pad": "Yoshinobu Launch Complex LP-2",
@@ -619,11 +617,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json",
       "change": {
-        "previous_net": "2027-02-28T00:00:00Z",
-        "previous_precision": "Month",
-        "previous_window_start": "2027-02-28T00:00:00Z",
-        "previous_window_end": "2027-02-28T00:00:00Z",
-        "detected": "2026-12-22T01:01:08.400585+00:00"
+        "previous_net": "2027-02-27T00:00:00Z",
+        "previous_precision": "Day",
+        "previous_window_start": "2027-02-27T00:00:00Z",
+        "previous_window_end": "2027-02-27T00:00:00Z",
+        "detected": "2026-12-22T02:30:55.460421+00:00"
       }
     },
     {
@@ -3165,13 +3163,13 @@
       {
         "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
         "name": "H3-22 | JSDF SDA satellite",
-        "net": "2027-02-27T00:00:00Z",
-        "precision": "Day",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-02-27T00:00:00Z",
-        "window_end": "2027-02-27T00:00:00Z",
-        "updated": "2026-12-22T00:44:30Z",
+        "net": "2027-02-27T06:50:00Z",
+        "precision": "Minute",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2027-02-27T06:50:00Z",
+        "window_end": "2027-02-27T08:30:00Z",
+        "updated": "2026-12-22T02:04:28Z",
         "provider": "Mitsubishi Heavy Industries",
         "rocket": "H3-22",
         "pad": "Yoshinobu Launch Complex LP-2",
