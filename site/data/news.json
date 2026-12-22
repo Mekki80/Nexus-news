@@ -1,8 +1,72 @@
 {
-  "updated": "2026-12-22T13:31:06.039203+00:00",
-  "last_attempt": "2026-12-22T13:31:06.039203+00:00",
+  "updated": "2026-12-22T14:01:42.979071+00:00",
+  "last_attempt": "2026-12-22T14:01:42.979071+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "4e5cd4b38345fd865285",
+      "title": "World Fencing relocates Europe events after organizers refuse to drop Russia ban",
+      "url": "https://tass.com/sports/2239417",
+      "summary": "The new host locations were confirmed on 19 December by the FIE Executive Committee",
+      "published": "2026-12-22T13:58:30+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": "https://meduza.io/image/attachments/images/013/132/259/small/rI2Jxj_Hdh_3KmHR2_ZxdA",
+      "id": "ab3ccc779a5850c2d1f3",
+      "title": "As Russia intensifies attacks on Zaporizhzhia, knocking out bridges across the Dnipro, the city prepares to function as two separate halves",
+      "url": "https://meduza.io/en/feature/2026/12/22/as-russia-intensifies-attacks-on-zaporizhzhia-knocking-out-bridges-across-the-dnipro-the-city-prepares-to-function-as-two-separate-halves",
+      "summary": "Russian strikes on critical infrastructure and bridges across the Dnipro River have pushed Zaporizhzhia authorities to consider a scenario in which the city operates as two separate banks with no full connection between them, Zaporizhzhia Regional Administration Head Mykhailo Semikin said. He said the security situation in the city has changed “globally and fundamentally.”",
+      "published": "2026-12-22T13:42:12+00:00",
+      "source": "Meduza (EN)",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "1fb4e0beea06ba689abe",
+      "title": "From underground stores to generators, Polish retailers gain ground in wartime Ukraine - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHVySDhHdTdmaWp1dWtmcTRVYUEtcnZOdmFfRUt1Qm9rOFpwSXd5RnJDdnpTRnJhSXltVjk2bWFpajFnQUs1enpMOGVLb1BJMWVsb01adWxjUXkwa3JDakJwc0JmaEE2cU02bVhzclpyMG5EbmJfSm9zLS1BaXRIWGpHUFV0R0txUFgyQVAxSHZkOEhRcjRfQjBKazJSN1h3dnJSZnVUNkhrRkNIWl8wU3A1Q1hQaTJFNUxGZFQ0S1ZyOTVieVlocHFZY2lZNnkz?oc=5",
+      "summary": "From underground stores to generators, Polish retailers gain ground in wartime Ukraine Reuters",
+      "published": "2026-12-22T13:35:31+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "fd11a2c641581e401db4",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "published": "2026-12-22T13:33:18+00:00",
+      "source": "TechCrunch – AI",
+      "category": "ai",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "79b31cb53abd24bf8d98",
@@ -118,9 +182,9 @@
     {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
       "id": "9c4ed2d272b24054ff1a",
-      "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
       "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "published": "2026-12-22T12:57:35+00:00",
       "source": "BBC – Europe",
       "category": "ukraine",
@@ -129,20 +193,7 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": [
-        {
-          "id": "3a050a8a5a24ee2846b8",
-          "title": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement - Reuters",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
-          "source": "Reuters – uutishaku",
-          "kind": "media",
-          "published": "2026-12-22T10:45:42+00:00",
-          "fi_summary": null,
-          "summary": "Death toll in Serbia explosives blast rises to 20, Russia denies involvement Reuters"
-        }
-      ],
-      "event_id": "3a050a8a5a24ee2846b8"
+      "related": []
     },
     {
       "image": null,
@@ -210,11 +261,11 @@
     },
     {
       "image": null,
-      "id": "1fb4e0beea06ba689abe",
-      "title": "From underground stores to generators, Polish retailers gain ground in wartime Ukraine - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRHVySDhHdTdmaWp1dWtmcTRVYUEtcnZOdmFfRUt1Qm9rOFpwSXd5RnJDdnpTRnJhSXltVjk2bWFpajFnQUs1enpMOGVLb1BJMWVsb01adWxjUXkwa3JDakJwc0JmaEE2cU02bVhzclpyMG5EbmJfSm9zLS1BaXRIWGpHUFV0R0txUFgyQVAxSHZkOEhRcjRfQjBKazJSN1h3dnJSZnVUNkhrRkNIWl8wU3A1Q1hQaTJFNUxGZFQ0S1ZyOTVieVlocHFZY2lZNnkz?oc=5",
-      "summary": "From underground stores to generators, Polish retailers gain ground in wartime Ukraine Reuters",
-      "published": "2026-12-22T12:38:10+00:00",
+      "id": "0dd9409aceb2715cdc88",
+      "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
+      "summary": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi Reuters",
+      "published": "2026-12-22T12:42:34+00:00",
       "source": "Reuters – uutishaku",
       "category": "ukraine",
       "kind": "media",
@@ -574,20 +625,7 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
-      "related": [
-        {
-          "id": "9c4ed2d272b24054ff1a",
-          "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
-          "fi_title": null,
-          "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC – Europe",
-          "kind": "media",
-          "published": "2026-12-22T12:57:35+00:00",
-          "fi_summary": null,
-          "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement."
-        }
-      ],
-      "event_id": "3a050a8a5a24ee2846b8"
+      "related": []
     },
     {
       "image": "https://meduza.io/image/attachments/images/013/131/681/original/Gzemo_ZRbFBbDI4V8uAFfQ",
@@ -1259,22 +1297,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "0dd9409aceb2715cdc88",
-      "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz?oc=5",
-      "summary": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi Reuters",
-      "published": "2026-12-22T05:35:48+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -1979,7 +2001,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
-      "related": []
+      "related": [
+        {
+          "id": "5f25c41b9d8fd2294553",
+          "title": "Assessed Control of Terrain in the Russo-Ukrainian War, December 21, 2026 at 1:30 PM ET - Institute for the Study of War",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmVTMi1nX1ZFeW96MU5nd2d0N2dvRE1MR0lXVGZZaWxhYkhXTDFaVHlfdjZxM0dRbTB4Z0traW9BM3dzdHR0cTRwZG9ZbDEzZU93Z3dMWFB6ZEM1QUVLZmtzcmpEOXl3ZGtfMEVMU1dQeWJ2Y2t0bTJSYVlNQTdBeG1lbmdvcGRTWDJGbnNCMEJYQnlZd19JNVVKa0FEbG5Telh5YmwtNENvalJDbjVQQUhrZHdEeEh3NFE?oc=5",
+          "source": "ISW – uutishaku",
+          "kind": "media",
+          "published": "2026-12-22T00:55:11+00:00",
+          "fi_summary": null,
+          "summary": "Assessed Control of Terrain in the Russo-Ukrainian War, December 21, 2026 at 1:30 PM ET Institute for the Study of War"
+        }
+      ],
+      "event_id": "5f25c41b9d8fd2294553"
     },
     {
       "image": null,
@@ -2028,6 +2063,35 @@
       "language": null,
       "feed_mode": "search",
       "related": []
+    },
+    {
+      "image": null,
+      "id": "5f25c41b9d8fd2294553",
+      "title": "Assessed Control of Terrain in the Russo-Ukrainian War, December 21, 2026 at 1:30 PM ET - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmVTMi1nX1ZFeW96MU5nd2d0N2dvRE1MR0lXVGZZaWxhYkhXTDFaVHlfdjZxM0dRbTB4Z0traW9BM3dzdHR0cTRwZG9ZbDEzZU93Z3dMWFB6ZEM1QUVLZmtzcmpEOXl3ZGtfMEVMU1dQeWJ2Y2t0bTJSYVlNQTdBeG1lbmdvcGRTWDJGbnNCMEJYQnlZd19JNVVKa0FEbG5Telh5YmwtNENvalJDbjVQQUhrZHdEeEh3NFE?oc=5",
+      "summary": "Assessed Control of Terrain in the Russo-Ukrainian War, December 21, 2026 at 1:30 PM ET Institute for the Study of War",
+      "published": "2026-12-22T00:55:11+00:00",
+      "source": "ISW – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": [
+        {
+          "id": "e99b317e3a566d7be2ec",
+          "title": "Assessed Control of Terrain in the Dobropillya Tactical Area, December 21, 2026 at 1:30 PM ET - Institute for the Study of War",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUDdfRjNBdkU1NVVra0U2a3dsdFd4VDVqLUJiV2Z5UGxLckphalI3UFJ1dGlwNXR5RWRPbmNnMWZMRFJZRzFiR05TSjJiWWFPdWE1QzNFNXBrWWVZTDRscTg4YWhsaG5hOUNZSHpFc1EyR2xYYXBZR1I5X1BHYmZZeGt2aW03SlpEenpRdVZodzhad2ZySWc5TWYxOWxRSEY3UVFEYTIyRDFSZHp1NkZldVg2VmVjU3FUSXBQUFFmNFVIZw?oc=5",
+          "source": "ISW – uutishaku",
+          "kind": "media",
+          "published": "2026-12-22T01:38:34+00:00",
+          "fi_summary": null,
+          "summary": "Assessed Control of Terrain in the Dobropillya Tactical Area, December 21, 2026 at 1:30 PM ET Institute for the Study of War"
+        }
+      ],
+      "event_id": "5f25c41b9d8fd2294553"
     },
     {
       "image": null,
@@ -5063,22 +5127,6 @@
     },
     {
       "image": null,
-      "id": "2d298fd2b7e1147eabfe",
-      "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTNxRGJGdW9UMHZma1d5ODZLeVRpTVNsLWpGak9ZQjI0RDkwS3RVREtzaXdfVTMtSFV0dFk4ZDRpY2E5WXBjdmVaUThTdThlN3gwRTN2V3NxbHYwOXpUT2p6Qzc5clFONm9ZeFBZM3duZFVSbUFkLXAya2tfTF94UkMxVi1OOFotNzVSZzkxcnhFUDJzTEI3U2RLV1dFVXVnZHhFN0J5VllYeG1IeHFMTENBSUJOa1NuRGpyc1pKMFVLWWptZmp1c2xpY3ZyeWFiLW5aeVF3?oc=5",
-      "summary": "Bodyguards and burner phones: European defense firms step up security over Russia threat Reuters",
-      "published": "2026-12-21T07:27:43+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "9203a38f78367b6e0bb0",
       "title": "Ukrainian forces stockpile food for combat in Sumy, Kharkov, Zaporozhye — expert",
       "url": "https://tass.com/defense/2238623",
@@ -5123,6 +5171,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "2d298fd2b7e1147eabfe",
+      "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTNxRGJGdW9UMHZma1d5ODZLeVRpTVNsLWpGak9ZQjI0RDkwS3RVREtzaXdfVTMtSFV0dFk4ZDRpY2E5WXBjdmVaUThTdThlN3gwRTN2V3NxbHYwOXpUT2p6Qzc5clFONm9ZeFBZM3duZFVSbUFkLXAya2tfTF94UkMxVi1OOFotNzVSZzkxcnhFUDJzTEI3U2RLV1dFVXVnZHhFN0J5VllYeG1IeHFMTENBSUJOa1NuRGpyc1pKMFVLWWptZmp1c2xpY3ZyeWFiLW5aeVF3?oc=5",
+      "summary": "Bodyguards and burner phones: European defense firms step up security over Russia threat Reuters",
+      "published": "2026-12-21T07:06:00+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -5215,22 +5279,6 @@
       "source": "OpenAI",
       "category": "ai",
       "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "f6b6b92c17dca0771acd",
-      "title": "Kiev loses over 7,000 troops, mercenaries in fighting over past week — military expert",
-      "url": "https://tass.com/politics/2238591",
-      "summary": "Ukrainian forces suffered their heaviest personnel losses in the area of responsibility of Russia's Battlegroup Center",
-      "published": "2026-12-21T05:20:37+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
       "topic_hint": null,
       "score": 55,
       "language": null,
@@ -5677,38 +5725,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "ca05ec902349fc62effb",
-      "title": "Russian Offensive Campaign Assessment, December 20, 2026 - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkpMN1drTmpVT3NyMVJnalliUkJFcXhJNGNQVE5mRzZmU1B0Y2JZLXgyMkd5SUpkOVdVa05fSXRlajMxZmE4VnhLX1R5VGEtSmdsc3dfbk5Ua3AwZVRRaVFjaUZfamlaNXp2VVVjSE5ER2tJS2dDbkhPTjZqSnhpci1TeER3WHpGWFlBWlhzWlM0OHRJazU4V3JuS0hUeHdlSTJYT3hOUEtXWTE3?oc=5",
-      "summary": "Russian Offensive Campaign Assessment, December 20, 2026 Institute for the Study of War",
-      "published": "2026-12-21T03:31:57+00:00",
-      "source": "ISW – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "2ed3f85e92f431879f5d",
-      "title": "Assessed Control of Terrain in the Russo-Ukrainian War, December 20, 2026 at 1:30 PM ET - Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZkppeGlLSFFGMVlSSGhMSGE4Yk9LT1NydlhMczlmS2tud1VxUlo0T19iNy1fbmQ4Z0ttc2RUdXRFODNpQThkUnQ5OEc0SUo4Wl91ZnhfY2ttYjFSSkRKckVfUGJfbUlDdHJfRUZra0dmQ01NTTlLMlc3SThKZWZ1NDdlUWZJYXRSQUdVS0pEUkszQ0NVdlQ5dFo2clJvX1JBc0VZN0U0NGxpQy0wNm5BcDVNNy16Qnh2U2c?oc=5",
-      "summary": "Assessed Control of Terrain in the Russo-Ukrainian War, December 20, 2026 at 1:30 PM ET Institute for the Study of War",
-      "published": "2026-12-21T03:29:47+00:00",
-      "source": "ISW – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -7722,22 +7738,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "2a314de7e8671607f3d5",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "summary": "",
-      "published": "2026-12-17T22:51:03+00:00",
-      "source": "Hugging Face",
-      "category": "ai",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     }
   ],
   "sources": [
@@ -7748,8 +7748,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7759,8 +7759,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7770,8 +7770,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7781,8 +7781,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7792,8 +7792,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7803,30 +7803,29 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
       "last_success": "2026-12-22T13:31:06.039203+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meduza (EN)",
       "category": "ukraine",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7836,19 +7835,19 @@
       "count": 9,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 27,
+      "count": 25,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7857,9 +7856,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
       "last_success": "2026-12-22T13:01:14.971000+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Reuters – uutishaku",
@@ -7868,8 +7867,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7879,8 +7878,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7890,19 +7889,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:01:14.971000+00:00",
-      "failures": 1
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7911,8 +7911,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7922,8 +7922,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7933,8 +7933,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7944,8 +7944,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7955,8 +7955,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -7966,40 +7966,41 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
       "name": "NATO – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:01:14.971000+00:00",
-      "failures": 1
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
+      "failures": 0
     },
     {
       "name": "EU – uutishaku",
+      "category": "ukraine",
+      "ok": false,
+      "error": "HTTPError 429",
+      "kind": "official",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "failures": 1
+    },
+    {
+      "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
       "ok": true,
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
-    },
-    {
-      "name": "Yhdysvaltain hallinto – uutishaku",
-      "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
-      "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:01:14.971000+00:00",
-      "failures": 1
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -8008,20 +8009,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
       "last_success": "2026-12-22T13:31:06.039203+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Microsoft AI – uutishaku",
@@ -8030,30 +8030,30 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
       "last_success": "2026-12-22T13:31:06.039203+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:01:14.971000+00:00",
-      "failures": 1
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
+      "failures": 0
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8062,8 +8062,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -8072,9 +8072,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
       "last_success": "2026-12-21T21:01:20.910933+00:00",
-      "failures": 33
+      "failures": 34
     },
     {
       "name": "arXiv – tekoäly",
@@ -8083,8 +8083,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -8094,8 +8094,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -8105,8 +8105,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -8115,9 +8115,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
       "last_success": "2026-12-22T13:01:14.971000+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Blue Origin – uutishaku",
@@ -8126,8 +8126,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -8137,8 +8137,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -8148,8 +8148,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     },
     {
@@ -8159,17 +8159,17 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-22T13:31:06.039203+00:00",
-      "last_success": "2026-12-22T13:31:06.039203+00:00",
+      "checked": "2026-12-22T14:01:42.979071+00:00",
+      "last_success": "2026-12-22T14:01:42.979071+00:00",
       "failures": 0
     }
   ],
   "errors": [
+    "Kyiv Independent",
     "Yle – uutishaku",
-    "Google DeepMind",
-    "NATO – uutishaku",
-    "Yhdysvaltain hallinto – uutishaku",
-    "Meta AI – uutishaku",
+    "EU – uutishaku",
+    "Mistral AI – uutishaku",
+    "NVIDIA – uutishaku",
     "The Robot Report",
     "JPL – uutishaku"
   ],
