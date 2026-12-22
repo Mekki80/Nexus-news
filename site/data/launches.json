@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T00:31:20.133178+00:00",
-  "last_attempt": "2026-12-22T00:31:20.133178+00:00",
+  "updated": "2026-12-22T01:01:08.400585+00:00",
+  "last_attempt": "2026-12-22T01:01:08.400585+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -599,6 +599,32 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json"
     },
     {
+      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+      "name": "H3-22 | JSDF SDA satellite",
+      "net": "2027-02-27T00:00:00Z",
+      "precision": "Day",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-02-27T00:00:00Z",
+      "window_end": "2027-02-27T00:00:00Z",
+      "updated": "2026-12-22T00:44:30Z",
+      "provider": "Mitsubishi Heavy Industries",
+      "rocket": "H3-22",
+      "pad": "Yoshinobu Launch Complex LP-2",
+      "location": "Tanegashima Space Center, Japan",
+      "europe": false,
+      "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json",
+      "change": {
+        "previous_net": "2027-02-28T00:00:00Z",
+        "previous_precision": "Month",
+        "previous_window_start": "2027-02-28T00:00:00Z",
+        "previous_window_end": "2027-02-28T00:00:00Z",
+        "detected": "2026-12-22T01:01:08.400585+00:00"
+      }
+    },
+    {
       "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
       "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
       "net": "2027-02-28T00:00:00Z",
@@ -661,32 +687,6 @@
       "mission": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirement",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/?format=json"
-    },
-    {
-      "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-      "name": "H3-22 | JSDF SDA satellite",
-      "net": "2027-02-28T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-02-28T00:00:00Z",
-      "window_end": "2027-02-28T00:00:00Z",
-      "updated": "2026-12-21T22:37:33Z",
-      "provider": "Mitsubishi Heavy Industries",
-      "rocket": "H3-22",
-      "pad": "Yoshinobu Launch Complex LP-2",
-      "location": "Tanegashima Space Center, Japan",
-      "europe": false,
-      "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json",
-      "change": {
-        "previous_net": "2027-03-31T00:00:00Z",
-        "previous_precision": "Quarter 1",
-        "previous_window_start": "2027-03-31T00:00:00Z",
-        "previous_window_end": "2027-03-31T00:00:00Z",
-        "detected": "2026-12-21T23:01:08.855537+00:00"
-      }
     },
     {
       "id": "3624047e-9891-420b-820f-7db4a7570383",
@@ -1973,6 +1973,25 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/?format=json"
     },
     {
+      "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
+      "name": "Falcon 9 Block 5 | Telesat Lightspeed 1",
+      "net": "2027-09-30T00:00:00Z",
+      "precision": "Quarter 3",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-09-30T00:00:00Z",
+      "window_end": "2027-09-30T00:00:00Z",
+      "updated": "2026-10-29T21:54:01Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Unknown Pad",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json"
+    },
+    {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
       "name": "Skyrora XL | Maiden flight",
       "net": "2027-12-31T00:00:00Z",
@@ -2079,13 +2098,13 @@
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:13:56Z",
+      "net": "2026-12-21T21:13:57Z",
       "precision": "Second",
       "status": 9,
       "status_name": "Payload Deployed",
       "window_start": "2026-12-21T21:00:00Z",
       "window_end": "2026-12-21T22:15:00Z",
-      "updated": "2026-12-22T00:27:22Z",
+      "updated": "2026-12-22T00:51:10Z",
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "pad": "Orbital Launch Pad 2",
@@ -2095,11 +2114,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
       "change": {
-        "previous_net": "2026-12-21T21:10:35Z",
+        "previous_net": "2026-12-21T21:13:56Z",
         "previous_precision": "Second",
         "previous_window_start": "2026-12-21T21:00:00Z",
         "previous_window_end": "2026-12-21T22:15:00Z",
-        "detected": "2026-12-21T21:30:58.346840+00:00"
+        "detected": "2026-12-22T01:01:08.400585+00:00"
       }
     },
     {
@@ -2572,25 +2591,6 @@
   "snapshots": {
     "world": [
       {
-        "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-        "name": "Long March 8A | SatNet LEO Group 32",
-        "net": "2026-12-21T00:46:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-21T00:35:00Z",
-        "window_end": "2026-12-21T01:00:00Z",
-        "updated": "2026-12-21T02:29:28Z",
-        "provider": "China Aerospace Science and Technology Corporation",
-        "rocket": "Long March 8A",
-        "pad": "Commercial LC-1",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "europe": false,
-        "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/b6d8c3ba-e676-4366-b3fe-5769486a91ce/?format=json"
-      },
-      {
         "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
         "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
         "net": "2026-12-21T18:37:00Z",
@@ -2612,13 +2612,13 @@
       {
         "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-21T21:13:56Z",
+        "net": "2026-12-21T21:13:57Z",
         "precision": "Second",
         "status": 9,
         "status_name": "Payload Deployed",
         "window_start": "2026-12-21T21:00:00Z",
         "window_end": "2026-12-21T22:15:00Z",
-        "updated": "2026-12-22T00:27:22Z",
+        "updated": "2026-12-22T00:51:10Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
@@ -3161,6 +3161,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json"
       },
       {
+        "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
+        "name": "H3-22 | JSDF SDA satellite",
+        "net": "2027-02-27T00:00:00Z",
+        "precision": "Day",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-02-27T00:00:00Z",
+        "window_end": "2027-02-27T00:00:00Z",
+        "updated": "2026-12-22T00:44:30Z",
+        "provider": "Mitsubishi Heavy Industries",
+        "rocket": "H3-22",
+        "pad": "Yoshinobu Launch Complex LP-2",
+        "location": "Tanegashima Space Center, Japan",
+        "europe": false,
+        "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json"
+      },
+      {
         "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
         "name": "Ariane 62 | Galileo L15 (FOC FM28 & FM31)",
         "net": "2027-02-28T00:00:00Z",
@@ -3216,25 +3235,6 @@
         "mission": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirement",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2/?format=json"
-      },
-      {
-        "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
-        "name": "H3-22 | JSDF SDA satellite",
-        "net": "2027-02-28T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-02-28T00:00:00Z",
-        "window_end": "2027-02-28T00:00:00Z",
-        "updated": "2026-12-21T22:37:33Z",
-        "provider": "Mitsubishi Heavy Industries",
-        "rocket": "H3-22",
-        "pad": "Yoshinobu Launch Complex LP-2",
-        "location": "Tanegashima Space Center, Japan",
-        "europe": false,
-        "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json"
       },
       {
         "id": "3624047e-9891-420b-820f-7db4a7570383",
@@ -4470,19 +4470,38 @@
         "mission": "The Engineering Test Satellite 9 (ETS-9) is a JAXA project aimed to develop an advanced satellite bus, or common model, for various high-throughput satellites (HTS) for communications. \r\n\r\nThe new satellite bus by Mitsubishi Electric will focus specifically on advanced communication needs:\r\n- Up to 25kW of power to support HTS communications\r\n- Light mass, all-electric bus system achieved with 6kW high-power Hall thrusters (Japan-made).\r\n- High-power Hall thrusters significantly shorten delivery of orbiting satellite compared to other manufacturer’s 4.5kW-class electric-propulsion bus systems\r\n- The first Japanese geostationary satellite equi",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/?format=json"
+      },
+      {
+        "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
+        "name": "Falcon 9 Block 5 | Telesat Lightspeed 1",
+        "net": "2027-09-30T00:00:00Z",
+        "precision": "Quarter 3",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-09-30T00:00:00Z",
+        "window_end": "2027-09-30T00:00:00Z",
+        "updated": "2026-10-29T21:54:01Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Unknown Pad",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json"
       }
     ],
     "history": [
       {
         "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-        "net": "2026-12-21T21:13:56Z",
+        "net": "2026-12-21T21:13:57Z",
         "precision": "Second",
         "status": 9,
         "status_name": "Payload Deployed",
         "window_start": "2026-12-21T21:00:00Z",
         "window_end": "2026-12-21T22:15:00Z",
-        "updated": "2026-12-22T00:27:22Z",
+        "updated": "2026-12-22T00:51:10Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
