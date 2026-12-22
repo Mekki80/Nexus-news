@@ -1,34 +1,8 @@
 {
-  "updated": "2026-12-22T15:31:04.158341+00:00",
-  "last_attempt": "2026-12-22T15:31:04.158341+00:00",
+  "updated": "2026-12-22T16:01:09.163435+00:00",
+  "last_attempt": "2026-12-22T16:01:09.163435+00:00",
   "errors": [],
   "upcoming": [
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-23T00:36:00Z",
-      "precision": "Minute",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-23T00:36:00Z",
-      "window_end": "2026-12-23T00:36:00Z",
-      "updated": "2026-12-21T20:36:24Z",
-      "provider": "Arianespace",
-      "rocket": "Ariane 62",
-      "pad": "Ariane Launch Area 4",
-      "location": "Guiana Space Centre, French Guiana",
-      "europe": false,
-      "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json",
-      "change": {
-        "previous_net": "2026-12-22T00:36:00Z",
-        "previous_precision": "Minute",
-        "previous_window_start": "2026-12-22T00:36:00Z",
-        "previous_window_end": "2026-12-22T00:36:00Z",
-        "detected": "2026-12-21T20:01:10.927883+00:00"
-      }
-    },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -64,7 +38,7 @@
       "status_name": "Go for Launch",
       "window_start": "2026-12-23T20:02:00Z",
       "window_end": "2026-12-24T00:02:00Z",
-      "updated": "2026-12-20T20:02:13Z",
+      "updated": "2026-12-22T15:42:26Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -124,32 +98,6 @@
         "previous_window_start": "2026-12-31T00:00:00Z",
         "previous_window_end": "2026-12-31T00:00:00Z",
         "detected": "2026-12-22T03:01:14.665685+00:00"
-      }
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-26T09:44:25Z",
-      "precision": "Second",
-      "status": 8,
-      "status_name": "To Be Confirmed",
-      "window_start": "2026-12-26T09:44:25Z",
-      "window_end": "2026-12-26T09:44:25Z",
-      "updated": "2026-12-21T19:53:55Z",
-      "provider": "Avio S.p.A",
-      "rocket": "Vega-C",
-      "pad": "Ariane Launch Area 1 (ELV)",
-      "location": "Guiana Space Centre, French Guiana",
-      "europe": false,
-      "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
-      "change": {
-        "previous_net": "2026-12-23T09:44:25Z",
-        "previous_precision": "Second",
-        "previous_window_start": "2026-12-23T09:44:25Z",
-        "previous_window_end": "2026-12-23T09:44:25Z",
-        "detected": "2026-12-21T20:01:10.927883+00:00"
       }
     },
     {
@@ -269,6 +217,32 @@
       }
     },
     {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "net": "2026-12-31T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2026-12-31T00:00:00Z",
+      "window_end": "2026-12-31T00:00:00Z",
+      "updated": "2026-12-22T15:45:10Z",
+      "provider": "Avio S.p.A",
+      "rocket": "Vega-C",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "location": "Guiana Space Centre, French Guiana",
+      "europe": false,
+      "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json",
+      "change": {
+        "previous_net": "2026-12-26T09:44:25Z",
+        "previous_precision": "Second",
+        "previous_window_start": "2026-12-26T09:44:25Z",
+        "previous_window_end": "2026-12-26T09:44:25Z",
+        "detected": "2026-12-22T16:01:09.163435+00:00"
+      }
+    },
+    {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
       "name": "Long March 12A | Flight 2",
       "net": "2026-12-31T00:00:00Z",
@@ -286,6 +260,32 @@
       "mission": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/dc570565-4dcf-4ab9-8174-bf88efef477f/?format=json"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-31T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2026-12-31T00:00:00Z",
+      "window_end": "2026-12-31T00:00:00Z",
+      "updated": "2026-12-22T15:43:49Z",
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "pad": "Ariane Launch Area 4",
+      "location": "Guiana Space Centre, French Guiana",
+      "europe": false,
+      "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json",
+      "change": {
+        "previous_net": "2026-12-23T00:36:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2026-12-23T00:36:00Z",
+        "previous_window_end": "2026-12-23T00:36:00Z",
+        "detected": "2026-12-22T16:01:09.163435+00:00"
+      }
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -2643,25 +2643,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
       },
       {
-        "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-        "name": "Ariane 62 | Metop-SG B1",
-        "net": "2026-12-23T00:36:00Z",
-        "precision": "Minute",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-23T00:36:00Z",
-        "window_end": "2026-12-23T00:36:00Z",
-        "updated": "2026-12-21T20:36:24Z",
-        "provider": "Arianespace",
-        "rocket": "Ariane 62",
-        "pad": "Ariane Launch Area 4",
-        "location": "Guiana Space Centre, French Guiana",
-        "europe": false,
-        "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
-      },
-      {
         "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
         "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
         "net": "2026-12-23T01:45:00Z",
@@ -2689,7 +2670,7 @@
         "status_name": "Go for Launch",
         "window_start": "2026-12-23T20:02:00Z",
         "window_end": "2026-12-24T00:02:00Z",
-        "updated": "2026-12-20T20:02:13Z",
+        "updated": "2026-12-22T15:42:26Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -2736,25 +2717,6 @@
         "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
-      },
-      {
-        "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-        "name": "Vega-C | IRIDE 1",
-        "net": "2026-12-26T09:44:25Z",
-        "precision": "Second",
-        "status": 8,
-        "status_name": "To Be Confirmed",
-        "window_start": "2026-12-26T09:44:25Z",
-        "window_end": "2026-12-26T09:44:25Z",
-        "updated": "2026-12-21T19:53:55Z",
-        "provider": "Avio S.p.A",
-        "rocket": "Vega-C",
-        "pad": "Ariane Launch Area 1 (ELV)",
-        "location": "Guiana Space Centre, French Guiana",
-        "europe": false,
-        "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
       },
       {
         "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -2852,6 +2814,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
       },
       {
+        "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+        "name": "Vega-C | IRIDE 1",
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2026-12-31T00:00:00Z",
+        "window_end": "2026-12-31T00:00:00Z",
+        "updated": "2026-12-22T15:45:10Z",
+        "provider": "Avio S.p.A",
+        "rocket": "Vega-C",
+        "pad": "Ariane Launch Area 1 (ELV)",
+        "location": "Guiana Space Centre, French Guiana",
+        "europe": false,
+        "mission": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/?format=json"
+      },
+      {
         "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
         "name": "Long March 12A | Flight 2",
         "net": "2026-12-31T00:00:00Z",
@@ -2869,6 +2850,25 @@
         "mission": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/dc570565-4dcf-4ab9-8174-bf88efef477f/?format=json"
+      },
+      {
+        "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+        "name": "Ariane 62 | Metop-SG B1",
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2026-12-31T00:00:00Z",
+        "window_end": "2026-12-31T00:00:00Z",
+        "updated": "2026-12-22T15:43:49Z",
+        "provider": "Arianespace",
+        "rocket": "Ariane 62",
+        "pad": "Ariane Launch Area 4",
+        "location": "Guiana Space Centre, French Guiana",
+        "europe": false,
+        "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
       },
       {
         "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
