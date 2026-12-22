@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T02:30:55.460421+00:00",
-  "last_attempt": "2026-12-22T02:30:55.460421+00:00",
+  "updated": "2026-12-22T03:01:14.665685+00:00",
+  "last_attempt": "2026-12-22T03:01:14.665685+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -99,6 +99,32 @@
       "mission": "Details TBD.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-26T05:15:00Z",
+      "precision": "Hour",
+      "status": 8,
+      "status_name": "To Be Confirmed",
+      "window_start": "2026-12-26T05:15:00Z",
+      "window_end": "2026-12-26T15:00:00Z",
+      "updated": "2026-12-22T02:51:46Z",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Unknown Pad",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "europe": false,
+      "mission": "BlackSky Gen-3 Earth-imaging satellites",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Quarter 4",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-22T03:01:14.665685+00:00"
+      }
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -253,25 +279,6 @@
       "mission": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/dc570565-4dcf-4ab9-8174-bf88efef477f/?format=json"
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Quarter 4",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-11-05T21:45:56Z",
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "pad": "Unknown Pad",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "europe": false,
-      "mission": "BlackSky Gen-3 Earth-imaging satellites",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -2705,6 +2712,25 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
       },
       {
+        "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+        "name": "Electron | BlackSky Gen-3 7",
+        "net": "2026-12-26T05:15:00Z",
+        "precision": "Hour",
+        "status": 8,
+        "status_name": "To Be Confirmed",
+        "window_start": "2026-12-26T05:15:00Z",
+        "window_end": "2026-12-26T15:00:00Z",
+        "updated": "2026-12-22T02:51:46Z",
+        "provider": "Rocket Lab",
+        "rocket": "Electron",
+        "pad": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "europe": false,
+        "mission": "BlackSky Gen-3 Earth-imaging satellites",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
+      },
+      {
         "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
         "name": "Vega-C | IRIDE 1",
         "net": "2026-12-26T09:44:25Z",
@@ -2836,25 +2862,6 @@
         "mission": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/dc570565-4dcf-4ab9-8174-bf88efef477f/?format=json"
-      },
-      {
-        "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-        "name": "Electron | BlackSky Gen-3 7",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Quarter 4",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-11-05T21:45:56Z",
-        "provider": "Rocket Lab",
-        "rocket": "Electron",
-        "pad": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "europe": false,
-        "mission": "BlackSky Gen-3 Earth-imaging satellites",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
       },
       {
         "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
