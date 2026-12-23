@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T04:01:14.152829+00:00",
-  "last_attempt": "2026-12-23T04:01:14.152829+00:00",
+  "updated": "2026-12-23T04:31:01.092332+00:00",
+  "last_attempt": "2026-12-23T04:31:01.092332+00:00",
   "trigger": "workflow_dispatch",
   "items": [
     {
@@ -57,15 +57,44 @@
       "title": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkU2bmNQaUdNbWVkTEkta3RvR2NBbDZpNDRUbWZwZHlGQlpjbE1QenRROEJWa3lUc0dkUnpxb1U4R0lBZXZJbzg5M1hIT1VLSTJvSlgwMlFUZURGVEtGbDN5WFhYUUk1U1NtTm9mTlNVaDhVdHM3R0lRdTBkS2w4d1VVRXFaV0paX05nS1RFcWlTRjNLMGp3UF83WXFUXzJITWljX1oxelRQRW5J?oc=5",
       "summary": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce The Kyiv Independent",
-      "published": "2026-12-23T01:18:45+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "published": "2026-12-23T01:20:31+00:00",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
+    },
+    {
+      "image": null,
+      "id": "6a4fb75afa69cd0057a3",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTJJYkNQX050QTloQy13UFU1d3RVX0lkR2tSb21OOUVwMmVycTR4NTdTNEg0a0dWS0ZLY2l5V0hNRFFBVHNSZnIzWVlsWEhoS010ZXV6aHdPQ3dXTkxKekpVSFB1dklDQlljay1BN0puc1VlNGZaOVJLY3FnQ3FZYm8zbzkyb3p3VllPaE52R2x0OGNwb0xaeDVNVXRGTUZoRV94d213?oc=5",
+      "summary": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module NASA (.gov)",
+      "published": "2026-12-23T01:12:04+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "32735b7ec05b5da999d9",
+          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T21:57:06+00:00",
+          "fi_summary": null,
+          "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]"
+        }
+      ],
+      "event_id": "32735b7ec05b5da999d9"
     },
     {
       "image": null,
@@ -149,6 +178,22 @@
     },
     {
       "image": null,
+      "id": "80cb4585d6d2b877e3c8",
+      "title": "U.S. Spacewalk 102 - NASA+ (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FY1V3NUF5NU9DS2lSOXNxUWtqeERRaGRLYk1Ec3V6MWZrWWFnUEFWaF9TRTNrTmF4OENBT3VBUWJKZzJHU3ZrMTgySGJtZmEwZ3o1anVvLVh2RUZpZ0NXeng5RUpGY3c?oc=5",
+      "summary": "U.S. Spacewalk 102 NASA+ (.gov)",
+      "published": "2026-12-22T23:05:09+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "097030846df12620ee45",
       "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
       "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
@@ -197,6 +242,35 @@
     },
     {
       "image": null,
+      "id": "cf4e0bce9577665b9c2a",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWpVSGFYYjdTWnVxMXlNelVCX1o2dlFXSldZRHRKMm51M0JqVG5nWlFnbVVZY25Tc1JfU3oycXpHbWNGLUx1ZTU0VVNxcTV6dHJ0OGNGYUR5STRoTnpxa3FETnpPUlB4Z1FvTnFuMnZRWTdTTjk4dnRUNjc2ZElrd2s5SzItSmluS29GUHlQX1FqTVRtVmtualY2ck9naHM?oc=5",
+      "summary": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage NASA (.gov)",
+      "published": "2026-12-22T22:47:21+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "b4cd195f2183a0503731",
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T22:28:49+00:00",
+          "fi_summary": null,
+          "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]"
+        }
+      ],
+      "event_id": "b4cd195f2183a0503731"
+    },
+    {
+      "image": null,
       "id": "5e59fa708d926d2a4d96",
       "title": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmR0QXlvRElwMTljb0tKLUtORm1IUmdCeGhSZG0zZTY2MjR5elRueThLZVdPTWNmVzRMb3RRYTdLUnB2bzY3d3E2Y3oyXzJCZDk4ckJIZUdnVU10NmRaTzdkeWM3dk5KQldBZUlnbWFGOFlEdmNjZjRzUl8tX3JCdDZjRW1LNW0yTmVvUUdjTlFtanRNTi1WMmVrdF9vNTI0bjlYSFZ2MzhWZHdQR2g1V2JKc2FCM1U?oc=5",
@@ -225,7 +299,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "cf4e0bce9577665b9c2a",
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWpVSGFYYjdTWnVxMXlNelVCX1o2dlFXSldZRHRKMm51M0JqVG5nWlFnbVVZY25Tc1JfU3oycXpHbWNGLUx1ZTU0VVNxcTV6dHJ0OGNGYUR5STRoTnpxa3FETnpPUlB4Z1FvTnFuMnZRWTdTTjk4dnRUNjc2ZElrd2s5SzItSmluS29GUHlQX1FqTVRtVmtualY2ck9naHM?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T22:47:21+00:00",
+          "fi_summary": null,
+          "summary": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage NASA (.gov)"
+        }
+      ],
+      "event_id": "b4cd195f2183a0503731"
     },
     {
       "image": null,
@@ -242,35 +329,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "6a4fb75afa69cd0057a3",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTJJYkNQX050QTloQy13UFU1d3RVX0lkR2tSb21OOUVwMmVycTR4NTdTNEg0a0dWS0ZLY2l5V0hNRFFBVHNSZnIzWVlsWEhoS010ZXV6aHdPQ3dXTkxKekpVSFB1dklDQlljay1BN0puc1VlNGZaOVJLY3FnQ3FZYm8zbzkyb3p3VllPaE52R2x0OGNwb0xaeDVNVXRGTUZoRV94d213?oc=5",
-      "summary": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module NASA (.gov)",
-      "published": "2026-12-22T21:57:13+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "32735b7ec05b5da999d9",
-          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-          "fi_title": null,
-          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-22T21:57:06+00:00",
-          "fi_summary": null,
-          "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]"
-        }
-      ],
-      "event_id": "32735b7ec05b5da999d9"
     },
     {
       "image": null,
@@ -294,7 +352,7 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTJJYkNQX050QTloQy13UFU1d3RVX0lkR2tSb21OOUVwMmVycTR4NTdTNEg0a0dWS0ZLY2l5V0hNRFFBVHNSZnIzWVlsWEhoS010ZXV6aHdPQ3dXTkxKekpVSFB1dklDQlljay1BN0puc1VlNGZaOVJLY3FnQ3FZYm8zbzkyb3p3VllPaE52R2x0OGNwb0xaeDVNVXRGTUZoRV94d213?oc=5",
           "source": "NASA",
           "kind": "official",
-          "published": "2026-12-22T21:57:13+00:00",
+          "published": "2026-12-23T01:12:04+00:00",
           "fi_summary": null,
           "summary": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module NASA (.gov)"
         }
@@ -379,6 +437,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "abd24fc14ff2310bd5f0",
+      "title": "Six killed in Ukraine's Zaporizhzhia after nearly three-hour Russian barrage - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M?oc=5",
+      "summary": "Six killed in Ukraine's Zaporizhzhia after nearly three-hour Russian barrage Reuters",
+      "published": "2026-12-22T21:00:26+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -694,13 +768,29 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNN3dad0U0NlB6eUd3RXNKcW9YRlk0TkZBbG1fS0YwX3V1eThBM2dmQW13VUhGMy1zenUyc2pHNnFILU13ZDV2cWxtd0pKSnhnN29pZmZuRXJwSW9Ya21iRWlPRFNyMVdfdkZ6aHZBWHI3NE5rZ1FCbmtyN2t0TkhDY0FRajQ3MElSZWpiSVhrWllpeGxENzI0?oc=5",
       "summary": "Trump's peace push is giving Putin more reasons to keep fighting The Kyiv Independent",
       "published": "2026-12-22T19:10:16+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "859a0d666d9b8c3f20f3",
+      "title": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkFjd2RrN2RHcS1IRTRvX2tPa3lmZm5sNVZ6dWVHMUt6UGRCWGNBTXJ4ZmpudHdDc1FBRTB6b1dLM1g3bkJwUjBlajJLMUFQWGg1S3hnNkFwUU05em8zYS1fMzd5WlNzeDdqZ2lHclh6a05rWlVnMWE4Qy13ck1ORV9VTkhGV2lRQTFxdmJpdkxjMC0wNXp5NGhsRW02QUlCdnd4b0xWSWtiSFBVNkpMa09hZC1Ec2JzSGNuUllfd0c?oc=5",
+      "summary": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense The Kyiv Independent",
+      "published": "2026-12-22T19:08:18+00:00",
+      "source": "Kyiv Independent",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -934,13 +1024,13 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT09hbnk0S0VwY3JSYXh5WEdpQlM4MWRJdHNrZE9HRWxINUFyV1paSW93M3dxTXRmM05zWlcwZkg0ajRaclUyVE1uTXMwc0Exc1pHNldsZmp1RUk2Y3FtdXlkaWpKODFFbm1VdFNIbzZhNk5uRWJGaTdRNGxyelNXSWxxSkpHWWNmR0RBZkpRbzE1OTFiYkE?oc=5",
       "summary": "Ukraine must finish the judicial reforms Putin wants to derail The Kyiv Independent",
       "published": "2026-12-22T17:33:33+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -1190,13 +1280,13 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUhwOFBPNEV1RFZOUFZGdU5IOVN5UlJNWEJFV2g5TEE1QzNXOUxpeVQ0bThLOThiNHRJakl2UEhDZW9fMXIyRDlvRG9zbW96ZHpFSTRWUm5XVWdjZHBBTnh3cGdXSVVvNVJYeVZRdUdVdC1ibDdYV25wSlpmYjdMbzByUmJ5QW5mZ1ljU2lYc2JmUWxNNlE5Q2ZhdjJubG1JVkNTeHdvX0M2Tmcwd2c?oc=5",
       "summary": "'Nuts not to invest' — Estonian banker on why his fintech entered Ukraine during war The Kyiv Independent",
       "published": "2026-12-22T16:05:10+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -1392,13 +1482,13 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaC1Fb3Z4Vi1BVDhCUEpzTHZWYy1kRTRnZDBHX0NKWUU1RURJT1Q4Sk5aUHB5NXFFMzJHN0U1Vm5RdDFuanZCbW14ZDBUY1NzVWluSTN3MUNRMjB6ZFVncDVJUk5ZaGhuc1BuX0JrQ2l2RWUwZW5vWE9oVkd5RFFxZGNmOVBYR1JPS2RPaw?oc=5",
       "summary": "Zelensky calls Trump, signals new air defense deliveries The Kyiv Independent",
       "published": "2026-12-22T15:09:14+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -1536,13 +1626,13 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMU9VX3Jsc29pRG1sb1ZwUld1Q3J3VkQtNHRHVW1BeGx0bnpuR2E0QXNJTExHOGZRenNyZE52Uk85Q0NyYlVDRGNqay1nR3lPdHNFbURMMlNGdk5JWVdqRUdwZ1hqTDRzYVo0cHpuZTcxLVN0d3JPazdONVVsUEhwQ0hHVTZzWHVDM0ZN?oc=5",
       "summary": "US lawmakers call for selling 100 F-16s to Ukraine by 2030 The Kyiv Independent",
       "published": "2026-12-22T14:35:21+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -1568,13 +1658,13 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkthUUxOOEQtSjQyZGZxTnFhNjRZbVFhdUwwZVhyQWdNSjVEX2paOTZhZjBva0kwTFRxUG5JV19fc21kNGxiWW1hRF84QkhpT0kzQTR6a1VMd29JNnhQdmtzY1VWRGJablItYzNtRTk2QmZ3NUcyaWI0S2Y0REVLRWVlSFZlZHl2LTNhcno2NV9YRFU?oc=5",
       "summary": "Russia aims to split Zaporizhzhia into 2 parts, Zelensky says The Kyiv Independent",
       "published": "2026-12-22T14:20:11+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -1728,13 +1818,13 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeVNXX0Q3d3ZtR0N3V1JEVldpSlc5SldYMXNnMUFfNXlsNHB1R3BXeTRTd1pXSjN4VlNfRkNtaTM3UkQxQXJNMXZGT2RfTXE3bVRTUkcxTDhXTUlITzhNY2NGVnd5NFo4N2ZJNER4b3V6OTlpQjgtZjk2TXRHMERPak5sbmdLcUtESHc5MUpybDN0RGpXVjlxaEtsNGQ5SmdCX0w3ZkNoRjY1VDJYQnNqNi1KUUwzaXpWcHcwLXpnd2lBbms?oc=5",
       "summary": "Ukraine's veterans affairs minister to resign after announcing plans to join the military, PM says The Kyiv Independent",
       "published": "2026-12-22T13:21:04+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -1936,13 +2026,13 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzJRUU55OHRRVTVSN3pabFA2c3drVE03N3pjUjFGM25SMTZEaGlHUndkbVhhSkhqMGwwVTl3R1N5V2J6TVFDcnQ3OTNvMnZlRkJVdERmdkJ3ZDA4LTI1ajFxMWRDQlVLa2phTXhhc0gwSGtZeXJrU2FLSTM3SE5ZbXk4T3VCQ0ZCM1AzNGFRRF8tVVR2QnByb2pjWlMyOGtxcnBlaWJZOUM5RFFhUWV4NEVjandRUQ?oc=5",
       "summary": "Ukraine gets 99.5% of 2026 EU loans, but remaining 0.5% points to reform challenges ahead The Kyiv Independent",
       "published": "2026-12-22T12:34:49+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -2240,13 +2330,13 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYWVxU3oxeDhBZnZpZTF3QTd6NU1MazY1VDBlNnVuMWJaM1dzbTExTUZEcU5yblZnaHdOZzdfN3NSS1M1S2x6bDQtU3V3T2Zjdm9GbGRqZncxaTktTTRLSF9MX1NleUZoUjFFMDBybzNIcHlpVjBIakV5cDUybzVJYlFDQm9Qd0ZwLWc?oc=5",
       "summary": "Ukraine more than doubles drone procurement over 2026 The Kyiv Independent",
       "published": "2026-12-22T11:22:22+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -2528,13 +2618,13 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFZSZS0wNUs3TUhFY3JfTTlpS1ZrSlBQcjRMTURaM0xZTER5U1NQanZQcEE2NHZBWHZQZF8wR09YanZ4dzYyMFR4STNOaS1HcjNvdmpJU0RwVklqRDF0X3AzSHFmYVBuM2hFeFluWmVPWDVXaGZ3MDgtTVhlam95cHZHUVFzUlpmOFd1aC1TWXNIUQ?oc=5",
       "summary": "Zelensky nominates Norway envoy as next US ambassador in major diplomatic reshuffle The Kyiv Independent",
       "published": "2026-12-22T10:18:38+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -2704,13 +2794,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3JqVWlCMFM3ZEVKa0VTWF9jOF9kZGtmbDk4Tmt4NWhFWHo4c2MzaUx2Unl3RC00VVdqZVRjZV9VemJCYkxHUWE1WGNfNTRpeS1jcHFCZGszeFQ0cVE5RFNIbVFfcThmVlFaTk56WXN6dkV6VWhJenFKUlZCRllXVjdTTUMyUHRSUm1Ja0h0Zm5QTlJHVjk5d1RJcGlwb1dOVEtteVkzcHlpbnA3UDhGcV9rYmZKMHUyRXBNWXdlak5qWGxDblVyTVYwNDVONmZ3dHc?oc=5",
       "summary": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says The Kyiv Independent",
       "published": "2026-12-22T09:04:33+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -2768,13 +2858,13 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzdwWGU2QnljejI0SWRIRHdQNUVTY21ZYUpjTkcwQjZNNVhGRDVkSEFIRUVEODhHNk9OWlJRUnRpTmFqMEl6eEE0bHFxYmVSMGxQLWhrOHdnYkFZQ2NHaFRJM0xjbDhwOVFNM1A1MHZGVml2cFYwc2wzc3ZvODdQOXUxR3AxSFdETDlQclJB?oc=5",
       "summary": "Germany's Merz sees chance for peace in Ukraine in spring The Kyiv Independent",
       "published": "2026-12-22T08:52:47+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -2784,13 +2874,13 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPM3MzS05mbjB6WXJQNUpQdU0tYXNMOUVQMUxOc2xEUFU2enAxcTF0bG9pYXpCWFMzTXZ0RmRod2tWTzNUZlN6WUtHZHd4YkVjbzRidkQwamRQZzUxM0VzR1hVVG9HSUFkcXNoNW1HSTFGWDlvZ1ZJUjJMbFZZX2pKTUpyb3BDVVY3UEh3Nnl1eHhWT2Y5THVha1h6SHhKYUE5Q0dmd3I1d3F6cm5CRHJ5Z19VdlpTUzBPVmVNYg?oc=5",
       "summary": "Ukraine strikes 2 bridges linking Crimea to Russian-occupied part of Kherson Oblast, military confirms The Kyiv Independent",
       "published": "2026-12-22T08:44:34+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -2976,13 +3066,13 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNem9RYnJRaVpPX1NXQkU4NU5IT0IybmJOdWJjcHRpLVFwaV9nc3RadjdCc3NJbGtUVGxXelNPaUdxOHVMRGJESmNOeWpkM0JpdHpTMGdmMjBCUUh5WFEwOVRLS1hmUmdPc1VkRlQxYmo2RTJFbjJ3VW56Ui1nbHlVakF1YTd6Z3ZOWFdSWDZpTkF0TWhUMGJRXzZtYWZfN3gwandWVUt5S200Rl9iU2g1MHpjLWhWUWRqOWtmWm95MW0tbFhnQ3VDR2FTMENjUFppQktaT0lZbGh1THA1bTRvd0lsSm80b1lPWE55eQ?oc=5",
       "summary": "Russian attacks kill 7, injure 71 across Ukraine over past day as Russian forces launch 6 missile strikes on Zaporizhzhia Oblast The Kyiv Independent",
       "published": "2026-12-22T06:54:38+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -3072,13 +3162,13 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalhjMjZqckdWbEhBTXJ6ZEs4VU9MSmltc1dMUzJLeHNyMGF4VzUyV2FzNDNtTHV3eTJLUjd4QkVZLWJYVGdpUmtyZ1pvRXJZTHFRd3R0TmwtN2RNUnItMzVVZDFDdlp1ZXZKcGNHenhEem5pVVJ3aUdlNnRidlhjbkhZaXA2ZW52MVlLMUpSWmZoZEwyRVMwczFVd1NKS2hweDRMZmU2cw?oc=5",
       "summary": "General Staff: Russia has lost 1,700,473 troops in Ukraine since Feb. 24, 2022 The Kyiv Independent",
       "published": "2026-12-22T06:13:44+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -3127,22 +3217,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "abd24fc14ff2310bd5f0",
-      "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M?oc=5",
-      "summary": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says Reuters",
-      "published": "2026-12-22T05:24:26+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -4639,13 +4713,13 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmh2LW5pQWgxVEhvWFlyQ09MNU1YcEI2M2dTSEpLdzBISC1GaEs3b0traVRnZkw5blZYWUhuQWRMNlRJSlNiOF96N2tmaXBUb3NEay0xOGZ3cHZmaXdudHlMMW5jcFg3RHNSNjRNaE9wWHBWbklKM1MyU3FuR1BqTVdhbU13dGJTdUh0NA?oc=5",
       "summary": "Zelensky approves new long-range strikes against Russia The Kyiv Independent",
       "published": "2026-12-21T19:43:47+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -5001,13 +5075,13 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjdLaHNKQ1ItMl9naGswSXNTOWh5aVltTTFuby1oSzNGYUloZUJlVmpNTlJicEo2VFFqRnJpQnNtZzZCMG9UZ3pfVjE2b212YXd0cGN0Q21zcUJyRWx6U1dBTlhoc3oxUVVtSnZjM0RvQmdWSU5HbW5rZ1hvTDc2Q2FZdFVWUnVFZy1sNnM1aXNFODM2X3JQSkV3dFUyUl9uSEJ0bWxXellTd2lTdnlKdWgtTnZvT0xOM2Z1OElR?oc=5",
       "summary": "Left to freeze last winter, residents of one Kyiv building take survival into their own hands The Kyiv Independent",
       "published": "2026-12-21T18:04:35+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -5219,13 +5293,13 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1luWFVaYmhLc3VLMGdKc3NNdV84NlhZcmdpOG9xeThsd2VoSnIyT212M0VscEZ5UUJvVHJuS21PYUUzcUtzN01La3AyLV9PTDVNZy14bDFjY0RIc1lJVzFWVkpidnM0RGRKb1Rjb1JDakhwTFBXcWdWaFN0MG9kWkdFdlpWS0FhNzNiaFZVaV9MSkN2U2oyelBQSGZ2dWxkT1hr?oc=5",
       "summary": "US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine The Kyiv Independent",
       "published": "2026-12-21T17:09:54+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -5328,13 +5402,13 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoREVWSVJvZV9lSEdFLXZGYlRMQmRDU1YtM3RBaWNXUS1IZlgtelZOSklfdzN4RDYtUlhZQ0p5LXJGMzNBS010eDdGbVlFMlBBWENURnY0U1FVNjZKRUYtU0pSM2MzSFJNY2c?oc=5",
       "summary": "Realism about Baltic war risk The Kyiv Independent",
       "published": "2026-12-21T16:51:08+00:00",
-      "source": "Kyiv Independent – uutishaku",
+      "source": "Kyiv Independent",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -5807,6 +5881,22 @@
     },
     {
       "image": null,
+      "id": "695ca0c2f87f0c56f2e0",
+      "title": "Haumea Interior Illustration (No Labels) - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQV3ctNHZBSFJLQTlzQ1hBQV9PR29yQXc2bnZpa3cyeUcyQUg0NUdzWlVoRzhmTmxJYUFtOVN1MVJPekpMdWxFeGsxZWN1ZENaR1F0UG9neFkzc3ZJSWV6RGNaS21TSVFoZ2NFUmNrZGdITENEdkc1VVhGUTFTamNRZnlYSQ?oc=5",
+      "summary": "Haumea Interior Illustration (No Labels) NASA Science (.gov)",
+      "published": "2026-12-21T15:00:17+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "51511d2fdfb9518414ae",
       "title": "Critical Metals to buy Ukraine titanium producer Velta - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUFBSFYtdjRBVlljRldnbEZLYWRXT01zcFRmRXdxaVhaUHhySlRyUldDalRwZEtBOWtKNm1aZjZtYzI3Y3lETEE2aWpVdnkxRDVNQjI3S3U3MFZ0d0NFeWcyM1NKS1FsZk5YdW1Oeno3b1REZXF2UFJ3QU1UaUx5OFhya2J2TW5VUXZZMjY5QXpBQm1PTDdKc1ExZkpNSWhxaV9HS0RWY0NWS0E?oc=5",
@@ -6123,22 +6213,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1797860467/en/news/2026/12/21/russian-journalist-leonid-parfyonov-faces-charges-of-involvement-with-an-undesirable-organization-after-pro-kremlin-activist-complained-about-his-meduza-interview",
-      "id": "f23c993e1abe72a5b617",
-      "title": "Russian journalist Leonid Parfyonov faces charges of involvement with an ‘undesirable’ organization after pro-Kremlin activist complained about his Meduza interview",
-      "url": "https://meduza.io/en/news/2026/12/21/russian-journalist-leonid-parfyonov-faces-charges-of-involvement-with-an-undesirable-organization-after-pro-kremlin-activist-complained-about-his-meduza-interview",
-      "summary": "A Moscow court has received an administrative case against journalist Leonid Parfyonov, who is charged with participating in the work of an “undesirable” organization, according to the case file.",
-      "published": "2026-12-21T13:41:07+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
       "related": []
     },
     {
@@ -7358,49 +7432,7 @@
       "score": 70,
       "language": null,
       "feed_mode": "search",
-      "related": [
-        {
-          "id": "71700af06199f0ba4ab4",
-          "title": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 - Newsroom Arianespace",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2NMX1hBemYzQmhBd3k5MGlDc3N4azVhdHh6Unc3Z2NyYmI1YlduU0xLazhLQWtMWHhfdnk0TC1SN0ZuVmFwUTdnT2EzeWN3NndCdjFyY3lOTVQ3WlFEa3k5Y1RCRzU1Y2RpOFRoMDJJaW9fbm1nYnBQRkZJSFhTMC1iVXI2VXJzMDZtNzBubjZvNzktaExaRUFiMjk?oc=5",
-          "source": "Arianespace – uutishaku",
-          "kind": "official",
-          "published": "2026-12-18T22:25:48+00:00",
-          "fi_summary": null,
-          "summary": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 Newsroom Arianespace"
-        }
-      ],
-      "event_id": "71700af06199f0ba4ab4"
-    },
-    {
-      "image": null,
-      "id": "71700af06199f0ba4ab4",
-      "title": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 - Newsroom Arianespace",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2NMX1hBemYzQmhBd3k5MGlDc3N4azVhdHh6Unc3Z2NyYmI1YlduU0xLazhLQWtMWHhfdnk0TC1SN0ZuVmFwUTdnT2EzeWN3NndCdjFyY3lOTVQ3WlFEa3k5Y1RCRzU1Y2RpOFRoMDJJaW9fbm1nYnBQRkZJSFhTMC1iVXI2VXJzMDZtNzBubjZvNzktaExaRUFiMjk?oc=5",
-      "summary": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 Newsroom Arianespace",
-      "published": "2026-12-18T22:25:48+00:00",
-      "source": "Arianespace – uutishaku",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": "europe",
-      "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": [
-        {
-          "id": "a37c85d166d41591c561",
-          "title": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 - Newsroom Arianespace",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWRoaDhtWm5mclViSV9MRDZYM0NId2ZrSnJiSmpJeTBnbERUT1RZdXVodDhRelZPY1g4eWdBclctbzVoWmQ4QW5aeEJUWml4WUlKaDg4di1na0hORXlKTlpUY1lGWVlMWUhxWU42bEVpZFJyNG91WF9pOTFYNlZPOG5xTmRuMmFrVWh5NDlidEp5UEpkRzZRYjRkdjNiZ05zQU42WGE0WW4?oc=5",
-          "source": "Arianespace – uutishaku",
-          "kind": "official",
-          "published": "2026-12-18T22:26:55+00:00",
-          "fi_summary": null,
-          "summary": "Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 Newsroom Arianespace"
-        }
-      ],
-      "event_id": "71700af06199f0ba4ab4"
+      "related": []
     },
     {
       "image": null,
@@ -7455,64 +7487,6 @@
       "related": [],
       "fi_title": "Boston Dynamics tavoittelee Atlas-robotin nopeuden tuplaamista pilottihankkeen jälkeen",
       "fi_summary": "Atlas-robotti suoritti 98 % osien lajittelusta Hyundain tehtaalla, mutta toimi puolet liian hitaasti ja vaati ihmisapua."
-    },
-    {
-      "image": null,
-      "id": "6f4687eb996688edbc24",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-      "published": "2026-12-18T20:21:49+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "178a8d21b277fc41d125",
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies - NASA (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSjN4YXp2SWNFME9RdmdhODBBMEV1V1VrMUF5eXZKWmlobTViZFZuazIxX0E3UV9WWXpnSGkwMVFVZmthb0oxSjF0MVZyVGFDS3VoOExZU1ZHbHh3ZThydEVsS3lkVDdtN1dYWTI4ZnBIQW9idXJRQXd6UWRZajFqeHAyQW1KVVN3RnlLNzFYYlVpbkZpU1BYcmRjRkdCZ1FhdXhqdjdQaw?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T20:21:49+00:00",
-          "fi_summary": null,
-          "summary": "NASA-Supported Mission to Test Cryogenic Propellant Technologies NASA (.gov)"
-        }
-      ],
-      "event_id": "178a8d21b277fc41d125"
-    },
-    {
-      "image": null,
-      "id": "178a8d21b277fc41d125",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSjN4YXp2SWNFME9RdmdhODBBMEV1V1VrMUF5eXZKWmlobTViZFZuazIxX0E3UV9WWXpnSGkwMVFVZmthb0oxSjF0MVZyVGFDS3VoOExZU1ZHbHh3ZThydEVsS3lkVDdtN1dYWTI4ZnBIQW9idXJRQXd6UWRZajFqeHAyQW1KVVN3RnlLNzFYYlVpbkZpU1BYcmRjRkdCZ1FhdXhqdjdQaw?oc=5",
-      "summary": "NASA-Supported Mission to Test Cryogenic Propellant Technologies NASA (.gov)",
-      "published": "2026-12-18T20:21:49+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "6f4687eb996688edbc24",
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "fi_title": null,
-          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T20:21:49+00:00",
-          "fi_summary": null,
-          "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]"
-        }
-      ],
-      "event_id": "178a8d21b277fc41d125"
     },
     {
       "image": null,
@@ -7842,12 +7816,13 @@
     {
       "name": "NASA",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
+      "failures": 0
     },
     {
       "name": "ESA",
@@ -7856,8 +7831,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -7867,8 +7842,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -7878,8 +7853,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -7889,8 +7864,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -7900,19 +7875,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
+      "failures": 0
     },
     {
       "name": "Meduza (EN)",
@@ -7921,8 +7897,8 @@
       "count": 29,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -7932,19 +7908,19 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 22,
+      "count": 21,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -7954,8 +7930,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -7965,19 +7941,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T03:02:09.926233+00:00",
-      "failures": 2
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
+      "failures": 0
     },
     {
       "name": "OpenAI",
@@ -7986,19 +7963,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -8007,8 +7985,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -8018,19 +7996,20 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
+      "failures": 0
     },
     {
       "name": "MIT Technology Review – AI",
@@ -8039,19 +8018,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
+      "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
@@ -8059,31 +8039,29 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T03:02:09.926233+00:00",
-      "failures": 2
+      "failures": 3
     },
     {
       "name": "NATO – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T04:01:14.152829+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T04:01:14.152829+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -8092,8 +8070,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -8102,41 +8080,40 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Mistral AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T04:01:14.152829+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
-      "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
-    },
-    {
-      "name": "NVIDIA – uutishaku",
-      "category": "ai",
       "ok": true,
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
+    },
+    {
+      "name": "NVIDIA – uutishaku",
+      "category": "ai",
+      "ok": false,
+      "error": "HTTPError 429",
+      "kind": "official",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "failures": 1
     },
     {
       "name": "Meta AI – uutishaku",
@@ -8145,8 +8122,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -8156,8 +8133,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -8166,9 +8143,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-21T21:01:20.910933+00:00",
-      "failures": 62
+      "failures": 63
     },
     {
       "name": "arXiv – tekoäly",
@@ -8177,8 +8154,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -8188,8 +8165,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -8198,9 +8175,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T03:31:16.025673+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "JPL – uutishaku",
@@ -8209,31 +8186,29 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T04:01:14.152829+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
       "last_success": "2026-12-23T04:01:14.152829+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -8242,8 +8217,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     },
     {
@@ -8253,23 +8228,22 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-23T04:01:14.152829+00:00",
-      "last_success": "2026-12-23T04:01:14.152829+00:00",
+      "checked": "2026-12-23T04:31:01.092332+00:00",
+      "last_success": "2026-12-23T04:31:01.092332+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "NASA",
-    "Kyiv Independent",
-    "ISW – uutishaku",
-    "Google DeepMind",
-    "Anthropic – uutishaku",
-    "BOFIT – uutishaku",
     "Suomen viranomaiset – uutishaku",
+    "NATO – uutishaku",
+    "EU – uutishaku",
     "Kyiv Independent – uutishaku",
-    "Microsoft AI – uutishaku",
+    "Mistral AI – uutishaku",
+    "NVIDIA – uutishaku",
     "The Robot Report",
-    "SpaceX – uutishaku"
+    "SpaceX – uutishaku",
+    "Blue Origin – uutishaku",
+    "Arianespace – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-23",
