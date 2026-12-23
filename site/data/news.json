@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T00:30:58.690913+00:00",
-  "last_attempt": "2026-12-23T00:30:58.690913+00:00",
+  "updated": "2026-12-23T01:01:09.480642+00:00",
+  "last_attempt": "2026-12-23T01:01:09.480642+00:00",
   "trigger": "workflow_dispatch",
   "items": [
     {
@@ -69,6 +69,38 @@
     },
     {
       "image": null,
+      "id": "5d020d35e569795d0fc8",
+      "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ?oc=5",
+      "summary": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes Reuters",
+      "published": "2026-12-22T22:47:30+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "5e59fa708d926d2a4d96",
+      "title": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmR0QXlvRElwMTljb0tKLUtORm1IUmdCeGhSZG0zZTY2MjR5elRueThLZVdPTWNmVzRMb3RRYTdLUnB2bzY3d3E2Y3oyXzJCZDk4ckJIZUdnVU10NmRaTzdkeWM3dk5KQldBZUlnbWFGOFlEdmNjZjRzUl8tX3JCdDZjRW1LNW0yTmVvUUdjTlFtanRNTi1WMmVrdF9vNTI0bjlYSFZ2MzhWZHdQR2g1V2JKc2FCM1U?oc=5",
+      "summary": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute Reuters",
+      "published": "2026-12-22T22:32:24+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "b4cd195f2183a0503731",
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
@@ -117,6 +149,35 @@
     },
     {
       "image": null,
+      "id": "6a4fb75afa69cd0057a3",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTJJYkNQX050QTloQy13UFU1d3RVX0lkR2tSb21OOUVwMmVycTR4NTdTNEg0a0dWS0ZLY2l5V0hNRFFBVHNSZnIzWVlsWEhoS010ZXV6aHdPQ3dXTkxKekpVSFB1dklDQlljay1BN0puc1VlNGZaOVJLY3FnQ3FZYm8zbzkyb3p3VllPaE52R2x0OGNwb0xaeDVNVXRGTUZoRV94d213?oc=5",
+      "summary": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module NASA (.gov)",
+      "published": "2026-12-22T21:57:13+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "32735b7ec05b5da999d9",
+          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T21:57:06+00:00",
+          "fi_summary": null,
+          "summary": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]"
+        }
+      ],
+      "event_id": "32735b7ec05b5da999d9"
+    },
+    {
+      "image": null,
       "id": "32735b7ec05b5da999d9",
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
@@ -129,7 +190,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "6a4fb75afa69cd0057a3",
+          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTJJYkNQX050QTloQy13UFU1d3RVX0lkR2tSb21OOUVwMmVycTR4NTdTNEg0a0dWS0ZLY2l5V0hNRFFBVHNSZnIzWVlsWEhoS010ZXV6aHdPQ3dXTkxKekpVSFB1dklDQlljay1BN0puc1VlNGZaOVJLY3FnQ3FZYm8zbzkyb3p3VllPaE52R2x0OGNwb0xaeDVNVXRGTUZoRV94d213?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T21:57:13+00:00",
+          "fi_summary": null,
+          "summary": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module NASA (.gov)"
+        }
+      ],
+      "event_id": "32735b7ec05b5da999d9"
     },
     {
       "image": null,
@@ -245,6 +319,35 @@
     },
     {
       "image": null,
+      "id": "c93630f0688e04d97774",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVNVcWpyeTZzdlFjT1BuQzlIZ1RjSC1HZm1jRFFWcGlXMXdNZE5ZZlIxV3kwUTdqcmpFejZzdW9vRGlBcHcwSHdQSnB0WVFkVHhibC1DdkN1ZXVMMHd4ZGNvalVJdGR5S29LUjhoZk9MRkJwYm96RWpSeDI5ZHgwQWgzWU5mczd6NWw4?oc=5",
+      "summary": "NASA’s Golden Age: Historic 2026, From Moon to Mars NASA (.gov)",
+      "published": "2026-12-22T20:46:23+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "8e794b3c946a1163848c",
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T20:29:55+00:00",
+          "fi_summary": null,
+          "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]"
+        }
+      ],
+      "event_id": "8e794b3c946a1163848c"
+    },
+    {
+      "image": null,
       "id": "5ba9d45ee51988b74181",
       "title": "AI agents are asking questions about their consciousness",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -273,7 +376,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "c93630f0688e04d97774",
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTVNVcWpyeTZzdlFjT1BuQzlIZ1RjSC1HZm1jRFFWcGlXMXdNZE5ZZlIxV3kwUTdqcmpFejZzdW9vRGlBcHcwSHdQSnB0WVFkVHhibC1DdkN1ZXVMMHd4ZGNvalVJdGR5S29LUjhoZk9MRkJwYm96RWpSeDI5ZHgwQWgzWU5mczd6NWw4?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T20:46:23+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Golden Age: Historic 2026, From Moon to Mars NASA (.gov)"
+        }
+      ],
+      "event_id": "8e794b3c946a1163848c"
     },
     {
       "image": null,
@@ -305,6 +421,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "83c4ee9bb269564b7117",
+      "title": "NASA’s Voyager 1 Returns Science Data to Earth Again - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanh2U21qV2wxVXR6QlZJTVJUeDN5S2YtR29lbm5iWV9lSU1lNjFQaWw2OGMyY3NXSGw0eVR6QUhBSGpQN3JUZFlGYi11bi1wamRiOVJMWFI0by1nMzIyV0pkWWVYVkpaMWFmVFR0V05JVnFVRjFVNjN4aXBvY3hTNl9idGJmSEVqQnE4QWVZdEU4WHJHVG85UHJFemw5UTBUMXJxSA?oc=5",
+      "summary": "NASA’s Voyager 1 Returns Science Data to Earth Again NASA Science (.gov)",
+      "published": "2026-12-22T20:21:04+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -428,9 +560,20 @@
           "published": "2026-12-22T12:24:42+00:00",
           "fi_summary": null,
           "summary": "Launch VA272: Launch Update Newsroom Arianespace"
+        },
+        {
+          "id": "099c84fdb49acb46e38f",
+          "title": "Launch VA272: Launch Update - Newsroom Arianespace",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtNndoNlpYMmRnQTN0azJJZnl5TU5WdDNPalBrd2J2WG9UWkg0R0V6eGVtN1NSSzdWVXk1eGVLQy1XZTR1RWRuTDJueHVEY1FrWTdRWUNYaGZ4S194RHdsY2NxcHN2S3pIdkdGeQ?oc=5",
+          "source": "Arianespace – uutishaku",
+          "kind": "official",
+          "published": "2026-12-22T12:24:42+00:00",
+          "fi_summary": null,
+          "summary": "Launch VA272: Launch Update Newsroom Arianespace"
         }
       ],
-      "event_id": "8ba5062c0fe043fa5bd9"
+      "event_id": "099c84fdb49acb46e38f"
     },
     {
       "image": null,
@@ -674,18 +817,18 @@
     },
     {
       "image": null,
-      "id": "5e59fa708d926d2a4d96",
-      "title": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmR0QXlvRElwMTljb0tKLUtORm1IUmdCeGhSZG0zZTY2MjR5elRueThLZVdPTWNmVzRMb3RRYTdLUnB2bzY3d3E2Y3oyXzJCZDk4ckJIZUdnVU10NmRaTzdkeWM3dk5KQldBZUlnbWFGOFlEdmNjZjRzUl8tX3JCdDZjRW1LNW0yTmVvUUdjTlFtanRNTi1WMmVrdF9vNTI0bjlYSFZ2MzhWZHdQR2g1V2JKc2FCM1U?oc=5",
-      "summary": "FIE relocates events from EU countries amid Russia, Belarus eligibility dispute Reuters",
-      "published": "2026-12-22T18:17:42+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
+      "id": "0a47dd953cd99b260f85",
+      "title": "NASA’s Roman Coronagraph Achieves Key Goal - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMElXN29fdEpHMmpVSF8wN0tLdGNfTW1TdGhkZEdrS2FleDRFQ05GM1VscTRDQ3RyUjZfejNzQl9lUnowRVhTTGh4NENLUUVaWFhLVEdCRTlRVGxyVGdqMnhuLUlUczNZRGVUdzNtRlBIZExvd1FvZkNGX3Bxd2llZW9UeHJkWnpfLVc5bzVvTDFQbE83?oc=5",
+      "summary": "NASA’s Roman Coronagraph Achieves Key Goal NASA Science (.gov)",
+      "published": "2026-12-22T18:11:58+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "search",
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -994,6 +1137,35 @@
     },
     {
       "image": null,
+      "id": "528eba115ae789d773cf",
+      "title": "Space Out in the Large Magellanic Cloud - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnlLUm0zXzlSTi0wcGNPRE93ZF9jb3lWLVNHYUdYNzRjLWFJY20tWUNnd1lSaG9tWUlna0VyYmxtczR6RkJ4a2VRRVBBVVN1bGlleFM3RWlWMnpBMldzS1JxWjYzbXpicW5yYjBFQkRLdEtINWlTQURSNlozblZ5Zw?oc=5",
+      "summary": "Space Out in the Large Magellanic Cloud NASA (.gov)",
+      "published": "2026-12-22T15:58:36+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "6d2aa140b855ce62a33a",
+          "title": "Space Out in the Large Magellanic Cloud",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T15:57:10+00:00",
+          "fi_summary": null,
+          "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]"
+        }
+      ],
+      "event_id": "528eba115ae789d773cf"
+    },
+    {
+      "image": null,
       "id": "6d2aa140b855ce62a33a",
       "title": "Space Out in the Large Magellanic Cloud",
       "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
@@ -1006,7 +1178,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "528eba115ae789d773cf",
+          "title": "Space Out in the Large Magellanic Cloud - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnlLUm0zXzlSTi0wcGNPRE93ZF9jb3lWLVNHYUdYNzRjLWFJY20tWUNnd1lSaG9tWUlna0VyYmxtczR6RkJ4a2VRRVBBVVN1bGlleFM3RWlWMnpBMldzS1JxWjYzbXpicW5yYjBFQkRLdEtINWlTQURSNlozblZ5Zw?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-22T15:58:36+00:00",
+          "fi_summary": null,
+          "summary": "Space Out in the Large Magellanic Cloud NASA (.gov)"
+        }
+      ],
+      "event_id": "528eba115ae789d773cf"
     },
     {
       "image": null,
@@ -1801,9 +1986,60 @@
           "published": "2026-12-22T19:56:11+00:00",
           "fi_summary": null,
           "summary": "Flight VA272: Launch update Newsroom Arianespace"
+        },
+        {
+          "id": "099c84fdb49acb46e38f",
+          "title": "Launch VA272: Launch Update - Newsroom Arianespace",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtNndoNlpYMmRnQTN0azJJZnl5TU5WdDNPalBrd2J2WG9UWkg0R0V6eGVtN1NSSzdWVXk1eGVLQy1XZTR1RWRuTDJueHVEY1FrWTdRWUNYaGZ4S194RHdsY2NxcHN2S3pIdkdGeQ?oc=5",
+          "source": "Arianespace – uutishaku",
+          "kind": "official",
+          "published": "2026-12-22T12:24:42+00:00",
+          "fi_summary": null,
+          "summary": "Launch VA272: Launch Update Newsroom Arianespace"
         }
       ],
-      "event_id": "8ba5062c0fe043fa5bd9"
+      "event_id": "099c84fdb49acb46e38f"
+    },
+    {
+      "image": null,
+      "id": "099c84fdb49acb46e38f",
+      "title": "Launch VA272: Launch Update - Newsroom Arianespace",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtNndoNlpYMmRnQTN0azJJZnl5TU5WdDNPalBrd2J2WG9UWkg0R0V6eGVtN1NSSzdWVXk1eGVLQy1XZTR1RWRuTDJueHVEY1FrWTdRWUNYaGZ4S194RHdsY2NxcHN2S3pIdkdGeQ?oc=5",
+      "summary": "Launch VA272: Launch Update Newsroom Arianespace",
+      "published": "2026-12-22T12:24:42+00:00",
+      "source": "Arianespace – uutishaku",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": "europe",
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
+      "related": [
+        {
+          "id": "8ba5062c0fe043fa5bd9",
+          "title": "Flight VA272: Launch update - Newsroom Arianespace",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWx3aUZmOUJqcU5RMjItOWtKSVJhWE5yTkZxWkdtSmowOEFRd1hPMWlrMkkxbng4ZjVwTkZyaGpzTDYteUhCN3BuN01aYWpZN1hGUzdzZ1NxbG05SG9vWFlScVNmRmNhSUh0V1JIWTA5UzNpWGg5ODJZRHFCa3gyOFRn?oc=5",
+          "source": "Arianespace – uutishaku",
+          "kind": "official",
+          "published": "2026-12-22T19:56:11+00:00",
+          "fi_summary": null,
+          "summary": "Flight VA272: Launch update Newsroom Arianespace"
+        },
+        {
+          "id": "cf78fb7779009ba7701f",
+          "title": "Launch VA272: Launch Update - Newsroom Arianespace",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HV3VuZWo0VUc4UEp4WVRvZ1ZiV3F0YjQ5ZFZKaDAzVTY3UzEzWVVXS2FfUmxHenpBVnY0RU5hYUtJNHhrMzJfZnJRZzh2VVhxUVZ5U3Y2clExNnBDVTAtREFtVG1KSmVYZ0kycFRZUDV6R3AxZWZicg?oc=5",
+          "source": "Arianespace – uutishaku",
+          "kind": "official",
+          "published": "2026-12-22T12:24:42+00:00",
+          "fi_summary": null,
+          "summary": "Launch VA272: Launch Update Newsroom Arianespace"
+        }
+      ],
+      "event_id": "099c84fdb49acb46e38f"
     },
     {
       "image": null,
@@ -3625,6 +3861,22 @@
     },
     {
       "image": null,
+      "id": "6013fcdb86b66baa21cb",
+      "title": "NASA Troubleshooting Space Station Thermal System Issue - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUW9jUk9lR3pvZzNZUExyZGQxYU5TM2tGaTF6SURQMHNvSlVMMGN5c202c2NzLVdpSk01MlVPQ2VCZUY4SVdIenE0YTcxaG54YzhBa3N3MnBibndhbWlGc1VvV1VtVGVDSG5PMm9RcEliR3BIWUh0Uk1xb0pLWmg0cmxielJvTjM1R2dRSm9Hb0JCNmdFdkFVd3hvREZ5SVRpN1lDbjBsb09ycm8?oc=5",
+      "summary": "NASA Troubleshooting Space Station Thermal System Issue NASA (.gov)",
+      "published": "2026-12-22T00:42:13+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "2a2a657696321480a08c",
       "title": "Putin congratulated energy industry workers on professional holiday",
       "url": "https://tass.com/society/2239087",
@@ -3701,7 +3953,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "06cbba24069f80aa0e7a",
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQck9fZEVtQ3BqVTl2WWVualBDUlBjN0lqMkdoaDFKeERGWTdSNXZqakNKN0JKVEJJYVlqUk9LQm5oX0lQbC1CajZZZUVBbXdiSjM0RmVUMjEzT3diWS1FbmlTcGJ5MUV3UGNCcHhpYWxmU3lCakRfXzYxdlZnUm83SG5vQ195NkNEamR4b2Zaa2RfbDBmSDd4RkdXd1dyLWJBZW1wV2FaMENzei1uR05V?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T23:43:48+00:00",
+          "fi_summary": null,
+          "summary": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ NASA Science (.gov)"
+        }
+      ],
+      "event_id": "06cbba24069f80aa0e7a"
+    },
+    {
+      "image": null,
+      "id": "06cbba24069f80aa0e7a",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQck9fZEVtQ3BqVTl2WWVualBDUlBjN0lqMkdoaDFKeERGWTdSNXZqakNKN0JKVEJJYVlqUk9LQm5oX0lQbC1CajZZZUVBbXdiSjM0RmVUMjEzT3diWS1FbmlTcGJ5MUV3UGNCcHhpYWxmU3lCakRfXzYxdlZnUm83SG5vQ195NkNEamR4b2Zaa2RfbDBmSDd4RkdXd1dyLWJBZW1wV2FaMENzei1uR05V?oc=5",
+      "summary": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ NASA Science (.gov)",
+      "published": "2026-12-21T23:43:48+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "96e5af4574c86620fd8e",
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T23:43:48+00:00",
+          "fi_summary": null,
+          "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]"
+        }
+      ],
+      "event_id": "06cbba24069f80aa0e7a"
     },
     {
       "image": null,
@@ -3737,6 +4031,35 @@
     },
     {
       "image": null,
+      "id": "d8cb1b8c6d6fe9677ed6",
+      "title": "NASA Awards Contracts to Expand Moon Base Development - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRndVeGt3VVFBRWMtbC1XUU5sNWpQTWxvX3JzVGY3RlR2ZTRsendBTWdxZEEwRmJBRG1LRUdWZW50ZXhyS0Q4YzE0Q3IxVzBhcWZSd1pabV81X0RYMjJfQlhaeHc2WkxHZ2hQQVktdmh0NUdIbzk1czA2Z3gxYUJSek9LYnBmLVl1MVl5VmFQN1BWdw?oc=5",
+      "summary": "NASA Awards Contracts to Expand Moon Base Development NASA (.gov)",
+      "published": "2026-12-21T22:13:20+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "bad74d8359e6338c0190",
+          "title": "NASA Awards Contracts to Expand Moon Base Development",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T22:06:50+00:00",
+          "fi_summary": null,
+          "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]"
+        }
+      ],
+      "event_id": "bad74d8359e6338c0190"
+    },
+    {
+      "image": null,
       "id": "bad74d8359e6338c0190",
       "title": "NASA Awards Contracts to Expand Moon Base Development",
       "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
@@ -3749,7 +4072,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "d8cb1b8c6d6fe9677ed6",
+          "title": "NASA Awards Contracts to Expand Moon Base Development - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRndVeGt3VVFBRWMtbC1XUU5sNWpQTWxvX3JzVGY3RlR2ZTRsendBTWdxZEEwRmJBRG1LRUdWZW50ZXhyS0Q4YzE0Q3IxVzBhcWZSd1pabV81X0RYMjJfQlhaeHc2WkxHZ2hQQVktdmh0NUdIbzk1czA2Z3gxYUJSek9LYnBmLVl1MVl5VmFQN1BWdw?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T22:13:20+00:00",
+          "fi_summary": null,
+          "summary": "NASA Awards Contracts to Expand Moon Base Development NASA (.gov)"
+        }
+      ],
+      "event_id": "bad74d8359e6338c0190"
     },
     {
       "image": null,
@@ -3941,7 +4277,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "42bdd2121036adc94b1c",
+          "title": "NASA Looks Ahead to Moon Base Mission Control - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3AyZFhPTk5OSmVaLWM0NVhRMG5fMWFSQmIyQ0I0VnlTbjVibkdMUGt1cFBuekhKY1hRRmV1MGtzZ1BxeWQ5V1pRcnZuSmdScnRpOE5YQVhuX1lSRHRNbVJpLTVBbmZfbDd5a2t6aENmV3ZvUHdUYUI2MWtER0czbmJLWVAwYXJ0?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T16:55:54+00:00",
+          "fi_summary": null,
+          "summary": "NASA Looks Ahead to Moon Base Mission Control NASA (.gov)"
+        }
+      ],
+      "event_id": "23ded68d04fc4ae6b575"
     },
     {
       "image": null,
@@ -3958,6 +4307,35 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
+    },
+    {
+      "image": null,
+      "id": "b983cc4cb2f5dfc63202",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0doLTA3TktMRGl2WUVTSkJPdDBsQU5GS3hiamcwMnVfWjNySE9rWGd4bS1rN0UyMkY1VFBFYjBjUjFSd0dlUl85VW11UDNZX3llQXlPSXZNcVVtVk1NclVDV09aRmpsejZhNEFGLXdKOUhDQkJub3FZSVZJdTVUbjNTd2Q2cFVQTGc?oc=5",
+      "summary": "SpaceX Super Heavy Booster Heads to Launch Pad NASA (.gov)",
+      "published": "2026-12-21T20:42:40+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "aeb6f128bde20867581a",
+          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T19:56:24+00:00",
+          "fi_summary": null,
+          "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]"
+        }
+      ],
+      "event_id": "aeb6f128bde20867581a"
     },
     {
       "image": null,
@@ -4099,6 +4477,22 @@
     },
     {
       "image": null,
+      "id": "e89e42c13f9c028c5b2b",
+      "title": "NASA’s Ascent Spacecraft Completes Initial Thruster Tests - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OTGN3SGxhNGtWVk1SZTNIZERKYzNsZ1F5VlUzYk81MG1uUG9iNlFZVDRqVVk3UUFZSVRCRVcwamU0aF9xVkpuaGRvTTVudFZIV01FbEJrSDlrRkpjc1h2WWc5LUw3enF0Q28waEhpazcyNHVfNllLVEhvSDRWVFk?oc=5",
+      "summary": "NASA’s Ascent Spacecraft Completes Initial Thruster Tests NASA (.gov)",
+      "published": "2026-12-21T20:20:18+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "8beb6d76e9cfa41a0f6d",
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
@@ -4143,7 +4537,20 @@
       "score": 70,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "b983cc4cb2f5dfc63202",
+          "title": "SpaceX Super Heavy Booster Heads to Launch Pad - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0doLTA3TktMRGl2WUVTSkJPdDBsQU5GS3hiamcwMnVfWjNySE9rWGd4bS1rN0UyMkY1VFBFYjBjUjFSd0dlUl85VW11UDNZX3llQXlPSXZNcVVtVk1NclVDV09aRmpsejZhNEFGLXdKOUhDQkJub3FZSVZJdTVUbjNTd2Q2cFVQTGc?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T20:42:40+00:00",
+          "fi_summary": null,
+          "summary": "SpaceX Super Heavy Booster Heads to Launch Pad NASA (.gov)"
+        }
+      ],
+      "event_id": "aeb6f128bde20867581a"
     },
     {
       "image": null,
@@ -4839,6 +5246,35 @@
     },
     {
       "image": null,
+      "id": "42bdd2121036adc94b1c",
+      "title": "NASA Looks Ahead to Moon Base Mission Control - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3AyZFhPTk5OSmVaLWM0NVhRMG5fMWFSQmIyQ0I0VnlTbjVibkdMUGt1cFBuekhKY1hRRmV1MGtzZ1BxeWQ5V1pRcnZuSmdScnRpOE5YQVhuX1lSRHRNbVJpLTVBbmZfbDd5a2t6aENmV3ZvUHdUYUI2MWtER0czbmJLWVAwYXJ0?oc=5",
+      "summary": "NASA Looks Ahead to Moon Base Mission Control NASA (.gov)",
+      "published": "2026-12-21T16:55:54+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "23ded68d04fc4ae6b575",
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T21:05:16+00:00",
+          "fi_summary": null,
+          "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control."
+        }
+      ],
+      "event_id": "23ded68d04fc4ae6b575"
+    },
+    {
+      "image": null,
       "id": "f01e42ab5bcc306b8169",
       "title": "Realism about Baltic war risk - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoREVWSVJvZV9lSEdFLXZGYlRMQmRDU1YtM3RBaWNXUS1IZlgtelZOSklfdzN4RDYtUlhZQ0p5LXJGMzNBS010eDdGbVlFMlBBWENURnY0U1FVNjZKRUYtU0pSM2MzSFJNY2c?oc=5",
@@ -4915,7 +5351,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "dc1ccf568d1de8aef3c6",
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUt3dkNCZk9xYm5hTjA0dzRQLVcySHNOMnRXV2pIZWl3Z0RCNkk1VTNXNHVHWWpoSVluZXNpX01YdlpxMDVLenFocjZCM1JSMjV1RW9ncUNGUllLUERKWjMwQTdnbDlVYnhpZkVjemN6bHlKUVRtYkhzZlpwRGJOejNNNVhWS0E2N1o0aGo4dC1zVG50eVItVzBwdG5BUQ?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T16:36:57+00:00",
+          "fi_summary": null,
+          "summary": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape NASA (.gov)"
+        }
+      ],
+      "event_id": "5028b7446f974d8e82d4"
+    },
+    {
+      "image": null,
+      "id": "dc1ccf568d1de8aef3c6",
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdUt3dkNCZk9xYm5hTjA0dzRQLVcySHNOMnRXV2pIZWl3Z0RCNkk1VTNXNHVHWWpoSVluZXNpX01YdlpxMDVLenFocjZCM1JSMjV1RW9ncUNGUllLUERKWjMwQTdnbDlVYnhpZkVjemN6bHlKUVRtYkhzZlpwRGJOejNNNVhWS0E2N1o0aGo4dC1zVG50eVItVzBwdG5BUQ?oc=5",
+      "summary": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape NASA (.gov)",
+      "published": "2026-12-21T16:36:57+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "5028b7446f974d8e82d4",
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T16:36:57+00:00",
+          "fi_summary": null,
+          "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]"
+        }
+      ],
+      "event_id": "5028b7446f974d8e82d4"
     },
     {
       "image": null,
@@ -5219,7 +5697,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "38f3ad378763fef8079b",
+          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHpRal9FUkZjLVpUQ3B4MGZhRERrRm4tWjdBSHJyLUxVRDJVYUN5cmdOd0ZjZ2tnamtVeFg2dDJtQjN1NGc1Znc5T2FNMDdBaTItWHloWDJDM3Zlb2hNOTZzdVJyMEd1cVhFVm1tbTZZSk5wSjRrdzVwX0NlSlY4cmtiRnlBUkZYblVEYnFZa0J4dDRkR05YMnNzRGhCdUNaODBOM3RQQnE?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T15:00:28+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior NASA Science (.gov)"
+        }
+      ],
+      "event_id": "38f3ad378763fef8079b"
+    },
+    {
+      "image": null,
+      "id": "38f3ad378763fef8079b",
+      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHpRal9FUkZjLVpUQ3B4MGZhRERrRm4tWjdBSHJyLUxVRDJVYUN5cmdOd0ZjZ2tnamtVeFg2dDJtQjN1NGc1Znc5T2FNMDdBaTItWHloWDJDM3Zlb2hNOTZzdVJyMEd1cVhFVm1tbTZZSk5wSjRrdzVwX0NlSlY4cmtiRnlBUkZYblVEYnFZa0J4dDRkR05YMnNzRGhCdUNaODBOM3RQQnE?oc=5",
+      "summary": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior NASA Science (.gov)",
+      "published": "2026-12-21T15:00:28+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "9913a1954fe4b31a6b92",
+          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-21T15:00:28+00:00",
+          "fi_summary": null,
+          "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature."
+        }
+      ],
+      "event_id": "38f3ad378763fef8079b"
     },
     {
       "image": null,
@@ -5431,6 +5951,22 @@
     },
     {
       "image": null,
+      "id": "ce467ed08f242587481c",
+      "title": "NASA Launches First Balloon of 2026-2027 Antarctic Season - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGN2STFwM3ZxZFlJRW9oR3hYU2ZRVGZneVVQSElFVWV1NmVDRDJla1NoNXQ4cEljOUdPRTJkSHFzZnFUZGxDWGFXcndEd09WSlJTdUxwcGVWNDI2YmU5aVJBV3VFYmlXTDNGQjNWbHp4VFdMTElEZzRNVm9Uc2Y5Y2g1VXVjRnllLUdhcjRkWFZCRUlRcEtvLXBlQ18xSDdKamo5WXN6a0EyY2lMeUJ0MW5IT21LZnM?oc=5",
+      "summary": "NASA Launches First Balloon of 2026-2027 Antarctic Season NASA (.gov)",
+      "published": "2026-12-21T14:09:53+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "7f76bf58a6bc96cd3e1a",
       "title": "Kremlin spokesman comments on possibility of ceasefire extension, EU sanctions",
       "url": "https://tass.com/politics/2238867",
@@ -5607,18 +6143,50 @@
     },
     {
       "image": null,
-      "id": "fe623cff4082c9cec03c",
-      "title": "Muutos kenraalikunnassa - Puolustusministeriö",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1CY1JScV9CZFF3ZWZ3QnNjNFZUWjQtY1hJMVdNS29GUW50a0RmRjRNdHRtdVFtYWpEaFpNcFpueUh5RmtDR1d2eWp4djZ1cDNMVWkwVkNR?oc=5",
-      "summary": "Muutos kenraalikunnassa Puolustusministeriö",
-      "published": "2026-12-21T13:17:00+00:00",
-      "source": "Suomen viranomaiset – uutishaku",
-      "category": "ukraine",
+      "id": "0d6550c3e7aefd0d59d0",
+      "title": "Crew Redocks Dragon Spacecraft to Different Station Port - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYy1ZSXF5OHNTMWZUQ3h1YlJoaGVMUDVJWUxHZTBBWFctVjlVVWJvRWJkSU1xZHI3OXdMWUlkZ0JDR0hpNHVHci1BUGY4cThzX194S0lrXzBkcFo5c21YbFQ3UGdFWFlsaDc3TWhGUW5yNDNqZ3c0SmcxU3kxcmN6ZzV0TG03ZW5QbS00c29zS3FacWtfX3oyc0Q0amREN09EUnJIbWZkX1lNcF9Z?oc=5",
+      "summary": "Crew Redocks Dragon Spacecraft to Different Station Port NASA (.gov)",
+      "published": "2026-12-21T12:14:03+00:00",
+      "source": "NASA",
+      "category": "space",
       "kind": "official",
       "topic_hint": null,
       "score": 55,
-      "language": "fi",
-      "feed_mode": "search",
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "e95761df3e2edf853c28",
+      "title": "Dragon Spacecraft Undocks from Station to Switch Ports - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmpacm9CX2RuV2IzUzBYbC1LU3dqVmg3M0dMVGtIWWNiZXNpM1g3Q1N3dE1sT0RRcThWZ3loRGpCQkFhLUtHZzNWRHRzZERaVzdnWGhvYzZnVllMQmxCVlJNQm5WNDZzeTlKQ29Va0d1UXlsamc3MnY0dkNzRTBhRk9QQndQUENvRTExZGxycXBONUFoU2psdmxkWXRfcWhRMU96S0hnelY2dw?oc=5",
+      "summary": "Dragon Spacecraft Undocks from Station to Switch Ports NASA (.gov)",
+      "published": "2026-12-21T11:24:38+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "56494a56d7fdd0580ca9",
+      "title": "Crew Boards Dragon for Station Port Relocation - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZE9MNzNpSFRzN2E4WEJ2cU0yQTJLNUVLZks1OHNfenQ0U0dFdUpJVWJBWGFxdjdUdkNHcHBNcFVYaWlMNDNSZmNpS3MwQnFZVmlUeFVyMjFCWXRaS3Utc2dtSV9mNmE3eUw4X3Z2M0dRdFdPdEFtOFB1T19Td2hmb1BXbUhMRkR0bGgtS1JnNHI3aFRWWllJMFhkUFJFOU0?oc=5",
+      "summary": "Crew Boards Dragon for Station Port Relocation NASA (.gov)",
+      "published": "2026-12-21T11:06:29+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -6966,112 +7534,6 @@
       "ai_caution": "Aineistossa viitataan tulevaisuuteen (vuosi 2026)."
     },
     {
-      "image": null,
-      "id": "b9e2b52827306f039e0b",
-      "title": "Artemis Geology Training - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0V5SEpHYThlQnlIWFJvRjZJb3hNRFpERDd0NVdNZmZxUnBiNmRINkZHNlRyejlOWllISjd1emZrNEFpdU8zYjdWcXFWOFRXV1psdkp2RDZ3VzdfNE9seWZpa1NwQVAtZlEwQjdFcHdkYUZzWFBQYnIwT3k2YnN2X05YNXphSTV6?oc=5",
-      "summary": "Artemis Geology Training NASA (.gov)",
-      "published": "2026-12-18T19:23:31+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "52ebae2a3a561380b96a",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
-      "published": "2026-12-18T19:22:10+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "f7e3685ad7c0e55178e3",
-          "title": "NASA Takes Quantum Communications to Skies - NASA (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zdkd2TU9XTm91WTVhbDBGM1FkaEItSDJadG1ybXlCYnpuRzZOcEdMLUJwX3hDTkFVUEhmZzFzckM2RTRTbkJUUzFjdzh2VUh5NXdNQmVFVXhyaWprUUZESERpNlh0QmxENThlR2QzWQ?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T19:22:10+00:00",
-          "fi_summary": null,
-          "summary": "NASA Takes Quantum Communications to Skies NASA (.gov)"
-        }
-      ],
-      "event_id": "52ebae2a3a561380b96a"
-    },
-    {
-      "image": null,
-      "id": "f7e3685ad7c0e55178e3",
-      "title": "NASA Takes Quantum Communications to Skies - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zdkd2TU9XTm91WTVhbDBGM1FkaEItSDJadG1ybXlCYnpuRzZOcEdMLUJwX3hDTkFVUEhmZzFzckM2RTRTbkJUUzFjdzh2VUh5NXdNQmVFVXhyaWprUUZESERpNlh0QmxENThlR2QzWQ?oc=5",
-      "summary": "NASA Takes Quantum Communications to Skies NASA (.gov)",
-      "published": "2026-12-18T19:22:10+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "52ebae2a3a561380b96a",
-          "title": "NASA Takes Quantum Communications to Skies",
-          "fi_title": null,
-          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T19:22:10+00:00",
-          "fi_summary": null,
-          "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]"
-        }
-      ],
-      "event_id": "52ebae2a3a561380b96a"
-    },
-    {
-      "image": null,
-      "id": "e52ad3a629201e19e489",
-      "title": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ00wcTdySXB4M3ZoaTNVMGFRR3FyS2RtSkhZOEJGUmhBVFc0WkR2UEl6QVVDM0VrYUNPX3VReTd5S0RfM0FMWjg2WURGeEJuUmdPb3lHS2ZicFBUTWFuWi01Z3VVX2NBQUFwRnhTOGFETER0eWt1UlQ2ajgzOEJEVENYdTlockRiMUFKMDBXdTVpMTBmVGg4NWs5aXNGbC1vMHVlcko5TQ?oc=5",
-      "summary": "Biotech, Spacesuits, and Dragon Preps Wrap Up Workweek NASA (.gov)",
-      "published": "2026-12-18T19:16:08+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "645a08a5917dc5554664",
-      "title": "Laser links: ESA's ScyLight and OPS join forces to advance space communications - ESA",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS0t6NWhxV010ZFhWVnhTVF9FU3NrT2dzd3E1bjM3MzhUb0tCMGMyeU4xYlZhaW1sZWNRNGxSVDdpNHYweGFpNnlHWEVYNXJiX25QQ09reGw2TGQtNWVLdnVSaGFBT1dsVllBc0NlY0VpLWtTOHJzM20tV2djbk82TGtwSFBOVlBVR2g1dDJXVXhSYkFtOE1wbFdRSFVqVVkwRnZWVF9Pa0E2Vnc3R25USUEyc2hoVGN4UERoaHVMZkU1MWpaSUx3bHRWQ1J0blhzcElKNnpDdw?oc=5",
-      "summary": "Laser links: ESA's ScyLight and OPS join forces to advance space communications ESA",
-      "published": "2026-12-18T17:43:59+00:00",
-      "source": "ESA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
       "image": "https://spectrum.ieee.org/media-library/four-legged-robot-with-dual-arm-manipulators-walks-on-a-roadside-path.jpg?id=68955293&width=980",
       "id": "28e33c19c210119c51ae",
       "title": "Video Friday: All-Terrain Quadruped Rocks Arms",
@@ -7089,96 +7551,6 @@
     },
     {
       "image": null,
-      "id": "63c7970879da2e8fad82",
-      "title": "Space Station Festivities - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xcjRoNDI1emItRE14N21Xdkdxb1lkWnpXQjNnWWtSVTBwSHRNd25pWkg2NWhFaWJlRlpXcUlfNEZqRGlyanh2RG9WcDIzSTBSSk84a2JrZHdGNXRMQWdNUkNSdkNYcjZmNlQ5LVhR?oc=5",
-      "summary": "Space Station Festivities NASA (.gov)",
-      "published": "2026-12-18T17:11:26+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "280f9e69dd10cc38d7b9",
-      "title": "Space Station Festivities",
-      "url": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-      "published": "2026-12-18T17:10:13+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "f0fc7e3dd2a16d8298b3",
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-      "published": "2026-12-18T16:56:28+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "a85b1b74b544c54bc335",
-          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element - NASA Science (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX0RzMFowTUtCVDNXa3lSSjNxdHdmUEtTdl9OSXV3Sk55WmVjWXNiSkk2RWdvVXphcTlkcG04V1VaeTJWeEY2bjFqSG9PYXlnaXJsTFV3NEJmcl9nRFpGNWtreXRKZjl4QVBjQUhPRk8yVzNtLTZYUUJ2QXNjb3I0NlMtSnhPZlZCQUVhSms2eG5TLW9GZTRUZTBacGlrc1pRX1dR?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T16:56:28+00:00",
-          "fi_summary": null,
-          "summary": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element NASA Science (.gov)"
-        }
-      ],
-      "event_id": "a85b1b74b544c54bc335"
-    },
-    {
-      "image": null,
-      "id": "a85b1b74b544c54bc335",
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX0RzMFowTUtCVDNXa3lSSjNxdHdmUEtTdl9OSXV3Sk55WmVjWXNiSkk2RWdvVXphcTlkcG04V1VaeTJWeEY2bjFqSG9PYXlnaXJsTFV3NEJmcl9nRFpGNWtreXRKZjl4QVBjQUhPRk8yVzNtLTZYUUJ2QXNjb3I0NlMtSnhPZlZCQUVhSms2eG5TLW9GZTRUZTBacGlrc1pRX1dR?oc=5",
-      "summary": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element NASA Science (.gov)",
-      "published": "2026-12-18T16:56:28+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "f0fc7e3dd2a16d8298b3",
-          "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-          "fi_title": null,
-          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T16:56:28+00:00",
-          "fi_summary": null,
-          "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]"
-        }
-      ],
-      "event_id": "a85b1b74b544c54bc335"
-    },
-    {
-      "image": null,
       "id": "89e5ed66400dbe232190",
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -7192,202 +7564,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "605d7ccd3ae8cc67e293",
-      "title": "EIC: Earth Science Technology Office",
-      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
-      "published": "2026-12-18T16:00:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "33a8868fd183cf31c1c3",
-      "title": "EIC: Earth Science Technology Office - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjYVI2WTJ5aEZGdTBQX3I4LTBBWEdMTzhPVGJXTjBmWWd6ZVV4Sm1RLXFRVWNNZmhONGJCU3N3UlozWEJlQjVMclhJMkNTTnJLLS1RMzBrUHdUalN1dGdMaTZmRzNUSDNYQXhIWXhmUUNUaVU?oc=5",
-      "summary": "EIC: Earth Science Technology Office NASA Science (.gov)",
-      "published": "2026-12-18T16:00:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "657c5aabdd0e1f0646a4",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
-      "published": "2026-12-18T15:42:24+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "1a19f43aab4330230d34",
-      "title": "NIAC 2026 Phase 2 - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzRWcll4Z1d5TGpidkFHUlBhaWZPRVJXVTdEV1J3NU9hMGE4SzZPNHZqQnV1Z0JBUFhqT1haZVZveTJyNlVYSUZ1VWhGLWRkQnBKdFQybnc4cXgydEFka3poQWl4eERtbEdhNVV1c0gyc2tuY011ck5lcEF3aHZGc0tZTjZlSldfMC1KaWxNYjNDbFBiQU1WcTlINmxaY0h6b2tDX1hyYnc2d00?oc=5",
-      "summary": "NIAC 2026 Phase 2 NASA (.gov)",
-      "published": "2026-12-18T15:42:24+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "7130fc2768d7a5fb6ee6",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
-      "published": "2026-12-18T15:27:54+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "dd357733c74bc56750fe",
-          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology - NASA (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQREJYLWxGZ1ZBSzdnV3MyUVZtRVpSbjRSRm5xbVZCelE3UThIV2hNeVV2c3lfdkg4WDY4Z3lPLUVJZTM2NEdlcFcyRjNVQkFTZl9vcE0wdGg3b1JiMlRrY0JUWWpucHgyTm1RMGw1RmNvRTc1SUcwU2UtbjY1XzdfYktDbnNsdGVPRXlDUmxldE1fOGhtcHlvNkFFRHNCQTlEbWZMX0xuTElwdXZnRy1NMEY3UW00Nm9mYTVFd0ZJTnBmU3l4?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T15:27:54+00:00",
-          "fi_summary": null,
-          "summary": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology NASA (.gov)"
-        }
-      ],
-      "event_id": "7130fc2768d7a5fb6ee6"
-    },
-    {
-      "image": null,
-      "id": "dd357733c74bc56750fe",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQREJYLWxGZ1ZBSzdnV3MyUVZtRVpSbjRSRm5xbVZCelE3UThIV2hNeVV2c3lfdkg4WDY4Z3lPLUVJZTM2NEdlcFcyRjNVQkFTZl9vcE0wdGg3b1JiMlRrY0JUWWpucHgyTm1RMGw1RmNvRTc1SUcwU2UtbjY1XzdfYktDbnNsdGVPRXlDUmxldE1fOGhtcHlvNkFFRHNCQTlEbWZMX0xuTElwdXZnRy1NMEY3UW00Nm9mYTVFd0ZJTnBmU3l4?oc=5",
-      "summary": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology NASA (.gov)",
-      "published": "2026-12-18T15:27:54+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "7130fc2768d7a5fb6ee6",
-          "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-          "fi_title": null,
-          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T15:27:54+00:00",
-          "fi_summary": null,
-          "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]"
-        }
-      ],
-      "event_id": "7130fc2768d7a5fb6ee6"
-    },
-    {
-      "image": null,
-      "id": "4412bb3a4c6d6a16555c",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]",
-      "published": "2026-12-18T15:26:35+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "eea2c8231eba3bf3da9f",
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
-      "published": "2026-12-18T15:23:15+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "3189fcfd94a14d22314c",
-          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) - NASA (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFZzZ1NyUTF1dEhMME1Bb2V2MXl5cENNOHB6Y0pQUUwwVFJtVmV3SzExZEpaN0N3VHljcUFFZmp3NHdUN1R1ZEpJazBReGtLOWxwb213RFEyajRvWF9oelRjOE1uTGpGTFpsNXF0YW0tSHVJOWNJcnBpRk5aNjlWNE9vaUJyVXZqNUtYTUhHWWhCT2VqWW1WeVFDVDFfMHVEbVJNTw?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T15:23:15+00:00",
-          "fi_summary": null,
-          "summary": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) NASA (.gov)"
-        }
-      ],
-      "event_id": "3189fcfd94a14d22314c"
-    },
-    {
-      "image": null,
-      "id": "3189fcfd94a14d22314c",
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) - NASA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFZzZ1NyUTF1dEhMME1Bb2V2MXl5cENNOHB6Y0pQUUwwVFJtVmV3SzExZEpaN0N3VHljcUFFZmp3NHdUN1R1ZEpJazBReGtLOWxwb213RFEyajRvWF9oelRjOE1uTGpGTFpsNXF0YW0tSHVJOWNJcnBpRk5aNjlWNE9vaUJyVXZqNUtYTUhHWWhCT2VqWW1WeVFDVDFfMHVEbVJNTw?oc=5",
-      "summary": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) NASA (.gov)",
-      "published": "2026-12-18T15:23:15+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "eea2c8231eba3bf3da9f",
-          "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-          "fi_title": null,
-          "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-18T15:23:15+00:00",
-          "fi_summary": null,
-          "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]"
-        }
-      ],
-      "event_id": "3189fcfd94a14d22314c"
     },
     {
       "image": null,
@@ -7667,11 +7843,11 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7681,8 +7857,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7692,8 +7868,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7703,8 +7879,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7714,8 +7890,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7725,8 +7901,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7736,8 +7912,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7747,8 +7923,8 @@
       "count": 29,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7758,8 +7934,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7769,8 +7945,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7780,19 +7956,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-22T23:01:32.979857+00:00",
-      "failures": 3
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
+      "failures": 0
     },
     {
       "name": "ISW – uutishaku",
@@ -7801,8 +7978,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7812,8 +7989,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7823,8 +8000,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7834,8 +8011,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7845,19 +8022,20 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-22T23:31:05.240981+00:00",
-      "failures": 2
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
+      "failures": 0
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7866,8 +8044,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7877,8 +8055,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7887,9 +8065,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
       "last_success": "2026-12-22T23:31:05.240981+00:00",
-      "failures": 2
+      "failures": 3
     },
     {
       "name": "NATO – uutishaku",
@@ -7898,8 +8076,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7909,8 +8087,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7920,8 +8098,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7931,8 +8109,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7941,9 +8119,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
       "last_success": "2026-12-23T00:01:21.002092+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Microsoft AI – uutishaku",
@@ -7952,8 +8130,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7963,8 +8141,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7974,8 +8152,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7985,8 +8163,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -7995,9 +8173,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
       "last_success": "2026-12-21T21:01:20.910933+00:00",
-      "failures": 55
+      "failures": 56
     },
     {
       "name": "arXiv – tekoäly",
@@ -8006,8 +8184,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -8017,8 +8195,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -8027,9 +8205,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
       "last_success": "2026-12-23T00:01:21.002092+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "JPL – uutishaku",
@@ -8038,8 +8216,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
@@ -8049,29 +8227,31 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-22T22:01:11.554178+00:00",
-      "failures": 5
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
+      "failures": 0
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-22T23:31:05.240981+00:00",
-      "failures": 2
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
+      "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
@@ -8080,20 +8260,16 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-23T00:30:58.690913+00:00",
-      "last_success": "2026-12-23T00:30:58.690913+00:00",
+      "checked": "2026-12-23T01:01:09.480642+00:00",
+      "last_success": "2026-12-23T01:01:09.480642+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Reuters – uutishaku",
-    "Anthropic – uutishaku",
     "Suomen viranomaiset – uutishaku",
     "Mistral AI – uutishaku",
     "The Robot Report",
-    "SpaceX – uutishaku",
-    "Arianespace – uutishaku",
-    "Euroopan avaruusteollisuus – uutishaku"
+    "SpaceX – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-23",
