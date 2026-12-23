@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T14:01:07.453597+00:00",
-  "last_attempt": "2026-12-23T14:01:07.453597+00:00",
+  "updated": "2026-12-23T14:31:00.135080+00:00",
+  "last_attempt": "2026-12-23T14:31:00.135080+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -146,25 +146,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
     },
     {
-      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "net": "2026-12-28T20:00:00Z",
-      "precision": "Hour",
-      "status": 8,
-      "status_name": "To Be Confirmed",
-      "window_start": "2026-12-28T20:00:00Z",
-      "window_end": "2026-12-28T23:00:00Z",
-      "updated": "2026-12-17T19:07:02Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 12",
-      "pad": "Commercial LC-2",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "europe": false,
-      "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
-    },
-    {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
       "net": "2026-12-30T18:21:00Z",
@@ -188,6 +169,32 @@
         "previous_window_start": "2026-12-30T00:00:00Z",
         "previous_window_end": "2026-12-30T00:00:00Z",
         "detected": "2026-12-20T18:38:39.131611+00:00"
+      }
+    },
+    {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "net": "2026-12-31T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2026-12-31T00:00:00Z",
+      "window_end": "2026-12-31T00:00:00Z",
+      "updated": "2026-12-23T14:23:28Z",
+      "provider": "Russian Space Forces",
+      "rocket": "Soyuz 2.1b Fregat",
+      "pad": "Unknown Pad",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
+      "europe": true,
+      "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json",
+      "change": {
+        "previous_net": "2026-12-22T21:00:00Z",
+        "previous_precision": "Day",
+        "previous_window_start": "2026-12-22T21:00:00Z",
+        "previous_window_end": "2026-12-23T09:00:00Z",
+        "detected": "2026-12-23T14:31:00.135080+00:00"
       }
     },
     {
@@ -272,6 +279,32 @@
       "mission": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2027-01-16T14:00:00Z",
+      "precision": "Hour",
+      "status": 8,
+      "status_name": "To Be Confirmed",
+      "window_start": "2027-01-16T14:00:00Z",
+      "window_end": "2027-01-16T18:00:00Z",
+      "updated": "2026-12-23T14:29:54Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 12",
+      "pad": "Commercial LC-2",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "europe": false,
+      "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json",
+      "change": {
+        "previous_net": "2026-12-28T20:00:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-28T20:00:00Z",
+        "previous_window_end": "2026-12-28T23:00:00Z",
+        "detected": "2026-12-23T14:31:00.135080+00:00"
+      }
     },
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -2129,25 +2162,6 @@
       }
     },
     {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "net": "2026-12-22T21:00:00Z",
-      "precision": "Day",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-22T21:00:00Z",
-      "window_end": "2026-12-23T09:00:00Z",
-      "updated": "2026-12-22T16:20:59Z",
-      "provider": "Russian Space Forces",
-      "rocket": "Soyuz 2.1b Fregat",
-      "pad": "Unknown Pad",
-      "location": "Plesetsk Cosmodrome, Russian Federation",
-      "europe": true,
-      "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
-    },
-    {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
       "net": "2026-12-21T21:13:57Z",
@@ -2593,29 +2607,29 @@
       "mission": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath d",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json"
+    },
+    {
+      "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+      "name": "Soyuz 2.1b | 16 x Rassvet-3",
+      "net": "2026-12-03T03:22:00Z",
+      "precision": "Minute",
+      "status": 3,
+      "status_name": "Launch Successful",
+      "window_start": "2026-12-03T03:22:00Z",
+      "window_end": "2026-12-03T03:22:00Z",
+      "updated": "2026-12-10T13:04:09Z",
+      "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+      "rocket": "Soyuz 2.1b",
+      "pad": "43/4 (43R)",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
+      "europe": true,
+      "mission": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
     }
   ],
   "snapshots": {
     "world": [
-      {
-        "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-        "net": "2026-12-22T21:00:00Z",
-        "precision": "Day",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-22T21:00:00Z",
-        "window_end": "2026-12-23T09:00:00Z",
-        "updated": "2026-12-22T16:20:59Z",
-        "provider": "Russian Space Forces",
-        "rocket": "Soyuz 2.1b Fregat",
-        "pad": "Unknown Pad",
-        "location": "Plesetsk Cosmodrome, Russian Federation",
-        "europe": true,
-        "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
-      },
       {
         "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
         "name": "Electron | LOX'd & Loaded (LOXSAT 1)",
@@ -2750,25 +2764,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
       },
       {
-        "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
-        "name": "Long March 12 | SatNet LEO Group TBD?",
-        "net": "2026-12-28T20:00:00Z",
-        "precision": "Hour",
-        "status": 8,
-        "status_name": "To Be Confirmed",
-        "window_start": "2026-12-28T20:00:00Z",
-        "window_end": "2026-12-28T23:00:00Z",
-        "updated": "2026-12-17T19:07:02Z",
-        "provider": "China Aerospace Science and Technology Corporation",
-        "rocket": "Long March 12",
-        "pad": "Commercial LC-2",
-        "location": "Wenchang Space Launch Site, People's Republic of China",
-        "europe": false,
-        "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
-      },
-      {
         "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
         "name": "Falcon 9 Block 5 | Starlink Group 15-19",
         "net": "2026-12-30T18:21:00Z",
@@ -2786,6 +2781,25 @@
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
+      },
+      {
+        "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+        "net": "2026-12-31T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2026-12-31T00:00:00Z",
+        "window_end": "2026-12-31T00:00:00Z",
+        "updated": "2026-12-23T14:23:28Z",
+        "provider": "Russian Space Forces",
+        "rocket": "Soyuz 2.1b Fregat",
+        "pad": "Unknown Pad",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "europe": true,
+        "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
       },
       {
         "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -2862,6 +2876,25 @@
         "mission": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json"
+      },
+      {
+        "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+        "name": "Long March 12 | SatNet LEO Group TBD?",
+        "net": "2027-01-16T14:00:00Z",
+        "precision": "Hour",
+        "status": 8,
+        "status_name": "To Be Confirmed",
+        "window_start": "2027-01-16T14:00:00Z",
+        "window_end": "2027-01-16T18:00:00Z",
+        "updated": "2026-12-23T14:29:54Z",
+        "provider": "China Aerospace Science and Technology Corporation",
+        "rocket": "Long March 12",
+        "pad": "Commercial LC-2",
+        "location": "Wenchang Space Launch Site, People's Republic of China",
+        "europe": false,
+        "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2827cda3-4066-4607-a3f5-2baac564cafd/?format=json"
       },
       {
         "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -4519,25 +4552,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/599ba2df-7483-4b2f-a083-2b5ddc06e069/?format=json"
       },
       {
-        "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-        "net": "2026-12-22T21:00:00Z",
-        "precision": "Day",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-22T21:00:00Z",
-        "window_end": "2026-12-23T09:00:00Z",
-        "updated": "2026-12-22T16:20:59Z",
-        "provider": "Russian Space Forces",
-        "rocket": "Soyuz 2.1b Fregat",
-        "pad": "Unknown Pad",
-        "location": "Plesetsk Cosmodrome, Russian Federation",
-        "europe": true,
-        "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
-      },
-      {
         "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
         "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
         "net": "2026-12-21T21:13:57Z",
@@ -4878,6 +4892,25 @@
         "mission": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath d",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/?format=json"
+      },
+      {
+        "id": "a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef",
+        "name": "Soyuz 2.1b | 16 x Rassvet-3",
+        "net": "2026-12-03T03:22:00Z",
+        "precision": "Minute",
+        "status": 3,
+        "status_name": "Launch Successful",
+        "window_start": "2026-12-03T03:22:00Z",
+        "window_end": "2026-12-03T03:22:00Z",
+        "updated": "2026-12-10T13:04:09Z",
+        "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+        "rocket": "Soyuz 2.1b",
+        "pad": "43/4 (43R)",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "europe": true,
+        "mission": "Note: Payload identities uncertain.\r\n\r\nBatch of 16 Rassvet-3 Low Earth Orbit communication satellites for the Russian Byuro-1440 (Bureau 1440) constellation for broadband high-speed internet access in Russia.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a7943bb6-c5b4-4c16-b2c1-b2fc1dbae9ef/?format=json"
       }
     ],
     "Andoya": [],
