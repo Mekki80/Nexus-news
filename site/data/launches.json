@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T12:30:59.714826+00:00",
-  "last_attempt": "2026-12-24T12:30:59.714826+00:00",
+  "updated": "2026-12-24T13:01:10.200771+00:00",
+  "last_attempt": "2026-12-24T13:01:10.200771+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -20,7 +20,7 @@
       "europe": false,
       "mission": "Details TBD.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
     },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -39,7 +39,7 @@
       "europe": false,
       "mission": "Details TBD.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json",
       "change": {
         "previous_net": "2026-12-26T10:00:00Z",
         "previous_precision": "Hour",
@@ -65,7 +65,7 @@
       "europe": false,
       "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json",
       "change": {
         "previous_net": "2026-12-26T05:15:00Z",
         "previous_precision": "Hour",
@@ -91,7 +91,7 @@
       "europe": false,
       "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
       "change": {
         "previous_net": "2026-12-24T19:47:00Z",
         "previous_precision": "Minute",
@@ -117,7 +117,7 @@
       "europe": false,
       "mission": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json",
       "change": {
         "previous_net": "2026-12-27T00:00:00Z",
         "previous_precision": "Hour",
@@ -2666,7 +2666,7 @@
         "europe": false,
         "mission": "Details TBD.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/113d7d42-1e9d-4431-87a7-ccdf61580f4e/?format=json"
       },
       {
         "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -2685,7 +2685,7 @@
         "europe": false,
         "mission": "Details TBD.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
       },
       {
         "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -2704,7 +2704,7 @@
         "europe": false,
         "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/?format=json"
       },
       {
         "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -2723,7 +2723,7 @@
         "europe": false,
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
       },
       {
         "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -2742,7 +2742,7 @@
         "europe": false,
         "mission": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/?format=json"
       },
       {
         "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
