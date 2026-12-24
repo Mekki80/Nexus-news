@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T19:01:09.748147+00:00",
-  "last_attempt": "2026-12-24T19:01:09.748147+00:00",
+  "updated": "2026-12-24T19:31:15.565829+00:00",
+  "last_attempt": "2026-12-24T19:31:15.565829+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -27,32 +27,6 @@
         "previous_window_start": "2026-12-26T10:00:00Z",
         "previous_window_end": "2026-12-26T13:00:00Z",
         "detected": "2026-12-19T10:31:11.994909+00:00"
-      }
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-26T12:45:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-26T12:45:00Z",
-      "window_end": "2026-12-26T15:00:00Z",
-      "updated": "2026-12-23T19:57:00Z",
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "pad": "Unknown Pad",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "europe": false,
-      "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "change": {
-        "previous_net": "2026-12-26T05:15:00Z",
-        "previous_precision": "Hour",
-        "previous_window_start": "2026-12-26T05:15:00Z",
-        "previous_window_end": "2026-12-26T15:00:00Z",
-        "detected": "2026-12-23T20:01:13.606988+00:00"
       }
     },
     {
@@ -105,6 +79,32 @@
         "previous_window_start": "2026-12-27T00:00:00Z",
         "previous_window_end": "2026-12-27T04:00:00Z",
         "detected": "2026-12-22T05:31:16.113813+00:00"
+      }
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-27T12:15:00Z",
+      "precision": "Hour",
+      "status": 1,
+      "status_name": "Go for Launch",
+      "window_start": "2026-12-27T12:15:00Z",
+      "window_end": "2026-12-27T15:00:00Z",
+      "updated": "2026-12-24T19:25:57Z",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Unknown Pad",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "europe": false,
+      "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+      "change": {
+        "previous_net": "2026-12-26T12:45:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-26T12:45:00Z",
+        "previous_window_end": "2026-12-26T15:00:00Z",
+        "detected": "2026-12-24T19:31:15.565829+00:00"
       }
     },
     {
@@ -210,25 +210,6 @@
         "previous_window_end": "2026-12-30T22:21:00Z",
         "detected": "2026-12-24T18:01:01.748391+00:00"
       }
-    },
-    {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "name": "Falcon 9 Block 5 | NROL-195",
-      "net": "2027-01-03T08:50:00Z",
-      "precision": "Minute",
-      "status": 8,
-      "status_name": "To Be Confirmed",
-      "window_start": "2027-01-03T08:50:00Z",
-      "window_end": "2027-01-03T12:50:00Z",
-      "updated": "2026-12-18T14:49:18Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -421,6 +402,32 @@
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "name": "Falcon 9 Block 5 | NROL-195",
+      "net": "2027-01-31T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-01-31T00:00:00Z",
+      "window_end": "2027-01-31T00:00:00Z",
+      "updated": "2026-12-24T19:01:57Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "europe": false,
+      "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+      "change": {
+        "previous_net": "2027-01-03T08:50:00Z",
+        "previous_precision": "Minute",
+        "previous_window_start": "2027-01-03T08:50:00Z",
+        "previous_window_end": "2027-01-03T12:50:00Z",
+        "detected": "2026-12-24T19:31:15.565829+00:00"
+      }
     },
     {
       "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
@@ -1718,7 +1725,7 @@
       "europe": false,
       "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
     },
     {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -2055,7 +2062,7 @@
       "europe": true,
       "mission": "First flight of the Skyrora XL launch vehicle",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/?format=json"
     },
     {
       "id": "91b13c6c-4525-496d-997b-3521bb6a4cd8",
@@ -2074,7 +2081,7 @@
       "europe": true,
       "mission": "First flight of the RFA One launch vehicle. Will carry 7 satellites for various companies and organizations coordinated by the German Aerospace Center (DLR).\r\n\r\n* AllBertEinStein\r\n* ARTICA\r\n* Curium Two\r\n* ERMINAZ\r\n* PCIOD\r\n* Separation Ring Mission\r\n* SpaceDREAM",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/?format=json"
     },
     {
       "id": "9536659f-bacc-4396-8bd4-04f8050cc92d",
@@ -2093,7 +2100,7 @@
       "europe": true,
       "mission": "First launch of HyImpulse's SL1 launch vehicle.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/?format=json"
     },
     {
       "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
@@ -2112,7 +2119,7 @@
       "europe": true,
       "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -2683,25 +2690,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
       },
       {
-        "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-        "name": "Electron | BlackSky Gen-3 7",
-        "net": "2026-12-26T12:45:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
-        "window_start": "2026-12-26T12:45:00Z",
-        "window_end": "2026-12-26T15:00:00Z",
-        "updated": "2026-12-23T19:57:00Z",
-        "provider": "Rocket Lab",
-        "rocket": "Electron",
-        "pad": "Unknown Pad",
-        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-        "europe": false,
-        "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
-      },
-      {
         "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
         "net": "2026-12-26T19:18:00Z",
@@ -2738,6 +2726,25 @@
         "mission": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
+      },
+      {
+        "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+        "name": "Electron | BlackSky Gen-3 7",
+        "net": "2026-12-27T12:15:00Z",
+        "precision": "Hour",
+        "status": 1,
+        "status_name": "Go for Launch",
+        "window_start": "2026-12-27T12:15:00Z",
+        "window_end": "2026-12-27T15:00:00Z",
+        "updated": "2026-12-24T19:25:57Z",
+        "provider": "Rocket Lab",
+        "rocket": "Electron",
+        "pad": "Unknown Pad",
+        "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+        "europe": false,
+        "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
       },
       {
         "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -2814,25 +2821,6 @@
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
-      },
-      {
-        "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-        "name": "Falcon 9 Block 5 | NROL-195",
-        "net": "2027-01-03T08:50:00Z",
-        "precision": "Minute",
-        "status": 8,
-        "status_name": "To Be Confirmed",
-        "window_start": "2027-01-03T08:50:00Z",
-        "window_end": "2027-01-03T12:50:00Z",
-        "updated": "2026-12-18T14:49:18Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
       },
       {
         "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -3004,6 +2992,25 @@
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
+      },
+      {
+        "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+        "name": "Falcon 9 Block 5 | NROL-195",
+        "net": "2027-01-31T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-01-31T00:00:00Z",
+        "window_end": "2027-01-31T00:00:00Z",
+        "updated": "2026-12-24T19:01:57Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 4E",
+        "location": "Vandenberg SFB, CA, USA",
+        "europe": false,
+        "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
       },
       {
         "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
@@ -4238,7 +4245,7 @@
         "europe": false,
         "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
       },
       {
         "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -4965,7 +4972,7 @@
         "europe": true,
         "mission": "First flight of the Skyrora XL launch vehicle",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/?format=json"
       },
       {
         "id": "91b13c6c-4525-496d-997b-3521bb6a4cd8",
@@ -4984,7 +4991,7 @@
         "europe": true,
         "mission": "First flight of the RFA One launch vehicle. Will carry 7 satellites for various companies and organizations coordinated by the German Aerospace Center (DLR).\r\n\r\n* AllBertEinStein\r\n* ARTICA\r\n* Curium Two\r\n* ERMINAZ\r\n* PCIOD\r\n* Separation Ring Mission\r\n* SpaceDREAM",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/?format=json"
       },
       {
         "id": "9536659f-bacc-4396-8bd4-04f8050cc92d",
@@ -5003,7 +5010,7 @@
         "europe": true,
         "mission": "First launch of HyImpulse's SL1 launch vehicle.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/?format=json"
       },
       {
         "id": "1b11f81e-cdbf-49aa-a7ce-aa79f609046c",
@@ -5043,7 +5050,7 @@
         "europe": true,
         "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json"
       }
     ],
     "Santa Maria": []
