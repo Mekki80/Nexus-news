@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T23:30:56.842916+00:00",
-  "last_attempt": "2026-12-23T23:30:56.842916+00:00",
+  "updated": "2026-12-24T00:01:27.444807+00:00",
+  "last_attempt": "2026-12-24T00:01:27.444807+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -2022,7 +2022,7 @@
       "europe": true,
       "mission": "First flight of the Skyrora XL launch vehicle",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/?format=json"
     },
     {
       "id": "91b13c6c-4525-496d-997b-3521bb6a4cd8",
@@ -2041,7 +2041,7 @@
       "europe": true,
       "mission": "First flight of the RFA One launch vehicle. Will carry 7 satellites for various companies and organizations coordinated by the German Aerospace Center (DLR).\r\n\r\n* AllBertEinStein\r\n* ARTICA\r\n* Curium Two\r\n* ERMINAZ\r\n* PCIOD\r\n* Separation Ring Mission\r\n* SpaceDREAM",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/?format=json"
     },
     {
       "id": "9536659f-bacc-4396-8bd4-04f8050cc92d",
@@ -2060,7 +2060,7 @@
       "europe": true,
       "mission": "First launch of HyImpulse's SL1 launch vehicle.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/?format=json"
     },
     {
       "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
@@ -2079,7 +2079,7 @@
       "europe": true,
       "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -2105,7 +2105,7 @@
       "europe": true,
       "mission": "Maiden flight of Orbex's Prime rocket.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/?format=json"
     }
   ],
   "previous": [
@@ -2144,7 +2144,7 @@
       "status_name": "Launch Successful",
       "window_start": "2026-12-23T05:16:00Z",
       "window_end": "2026-12-23T05:16:00Z",
-      "updated": "2026-12-23T06:46:06Z",
+      "updated": "2026-12-23T23:38:57Z",
       "provider": "Rocket Lab",
       "rocket": "Electron",
       "pad": "Rocket Lab Launch Complex 1B",
@@ -2170,7 +2170,7 @@
       "status_name": "Launch Successful",
       "window_start": "2026-12-21T21:00:00Z",
       "window_end": "2026-12-21T22:15:00Z",
-      "updated": "2026-12-23T14:50:41Z",
+      "updated": "2026-12-23T23:33:40Z",
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "pad": "Orbital Launch Pad 2",
@@ -2196,7 +2196,7 @@
       "status_name": "Launch Successful",
       "window_start": "2026-12-21T18:28:00Z",
       "window_end": "2026-12-21T18:50:00Z",
-      "updated": "2026-12-21T20:05:30Z",
+      "updated": "2026-12-23T23:33:23Z",
       "provider": "ExPace",
       "rocket": "Kuaizhou 1A",
       "pad": "Launch Area 95A",
@@ -2620,7 +2620,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-12-23T05:16:00Z",
         "window_end": "2026-12-23T05:16:00Z",
-        "updated": "2026-12-23T06:46:06Z",
+        "updated": "2026-12-23T23:38:57Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Rocket Lab Launch Complex 1B",
@@ -4541,7 +4541,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-12-23T05:16:00Z",
         "window_end": "2026-12-23T05:16:00Z",
-        "updated": "2026-12-23T06:46:06Z",
+        "updated": "2026-12-23T23:38:57Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
         "pad": "Rocket Lab Launch Complex 1B",
@@ -4560,7 +4560,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-12-21T21:00:00Z",
         "window_end": "2026-12-21T22:15:00Z",
-        "updated": "2026-12-23T14:50:41Z",
+        "updated": "2026-12-23T23:33:40Z",
         "provider": "SpaceX",
         "rocket": "Starship V3",
         "pad": "Orbital Launch Pad 2",
@@ -4579,7 +4579,7 @@
         "status_name": "Launch Successful",
         "window_start": "2026-12-21T18:28:00Z",
         "window_end": "2026-12-21T18:50:00Z",
-        "updated": "2026-12-21T20:05:30Z",
+        "updated": "2026-12-23T23:33:23Z",
         "provider": "ExPace",
         "rocket": "Kuaizhou 1A",
         "pad": "Launch Area 95A",
@@ -4932,7 +4932,7 @@
         "europe": true,
         "mission": "First flight of the Skyrora XL launch vehicle",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/61ba04f7-64c4-443d-836c-151f83954e85/?format=json"
       },
       {
         "id": "91b13c6c-4525-496d-997b-3521bb6a4cd8",
@@ -4951,7 +4951,7 @@
         "europe": true,
         "mission": "First flight of the RFA One launch vehicle. Will carry 7 satellites for various companies and organizations coordinated by the German Aerospace Center (DLR).\r\n\r\n* AllBertEinStein\r\n* ARTICA\r\n* Curium Two\r\n* ERMINAZ\r\n* PCIOD\r\n* Separation Ring Mission\r\n* SpaceDREAM",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/91b13c6c-4525-496d-997b-3521bb6a4cd8/?format=json"
       },
       {
         "id": "9536659f-bacc-4396-8bd4-04f8050cc92d",
@@ -4970,7 +4970,7 @@
         "europe": true,
         "mission": "First launch of HyImpulse's SL1 launch vehicle.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/9536659f-bacc-4396-8bd4-04f8050cc92d/?format=json"
       },
       {
         "id": "1b11f81e-cdbf-49aa-a7ce-aa79f609046c",
@@ -4989,7 +4989,7 @@
         "europe": true,
         "mission": "Maiden flight of Orbex's Prime rocket.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/?format=json"
       }
     ],
     "Esrange": [
@@ -5010,7 +5010,7 @@
         "europe": true,
         "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json"
       }
     ],
     "Santa Maria": []
