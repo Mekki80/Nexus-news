@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26T20:01:05.145678+00:00",
-  "last_attempt": "2026-12-26T20:01:05.145678+00:00",
+  "updated": "2026-12-26T20:30:57.228493+00:00",
+  "last_attempt": "2026-12-26T20:30:57.228493+00:00",
   "errors": [],
   "upcoming": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-26T21:14:27Z",
+      "net": "2026-12-26T22:13:09Z",
       "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-26T19:18:00Z",
       "window_end": "2026-12-26T23:18:00Z",
-      "updated": "2026-12-26T19:46:20Z",
+      "updated": "2026-12-26T20:24:33Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -22,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "change": {
-        "previous_net": "2026-12-26T20:07:45Z",
+        "previous_net": "2026-12-26T21:14:27Z",
         "previous_precision": "Second",
         "previous_window_start": "2026-12-26T19:18:00Z",
         "previous_window_end": "2026-12-26T23:18:00Z",
-        "detected": "2026-12-26T19:31:00.876504+00:00"
+        "detected": "2026-12-26T20:30:57.228493+00:00"
       }
     },
     {
@@ -330,7 +330,7 @@
       "europe": false,
       "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "change": {
         "previous_net": "2027-01-03T08:50:00Z",
         "previous_precision": "Minute",
@@ -529,7 +529,7 @@
       "europe": false,
       "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/"
     },
     {
       "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
@@ -1998,7 +1998,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
     },
     {
       "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -2119,7 +2119,7 @@
       "europe": true,
       "mission": "Maiden flight of Orbex's Prime rocket.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/?format=json"
     }
   ],
   "previous": [
@@ -2680,13 +2680,13 @@
       {
         "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-        "net": "2026-12-26T21:14:27Z",
+        "net": "2026-12-26T22:13:09Z",
         "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-26T19:18:00Z",
         "window_end": "2026-12-26T23:18:00Z",
-        "updated": "2026-12-26T19:46:20Z",
+        "updated": "2026-12-26T20:24:33Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
@@ -2941,7 +2941,7 @@
         "europe": false,
         "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
       },
       {
         "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
@@ -3112,7 +3112,7 @@
         "europe": false,
         "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/"
       },
       {
         "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
@@ -4518,7 +4518,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
       },
       {
         "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -5017,7 +5017,7 @@
         "europe": true,
         "mission": "Maiden flight of Orbex's Prime rocket.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/?format=json"
       }
     ],
     "Esrange": [
