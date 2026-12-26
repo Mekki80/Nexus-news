@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:30:57.619420+00:00",
-  "last_attempt": "2026-12-26T17:30:57.619420+00:00",
+  "updated": "2026-12-26T18:01:07.975569+00:00",
+  "last_attempt": "2026-12-26T18:01:07.975569+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -266,7 +266,7 @@
       "europe": false,
       "mission": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -285,7 +285,7 @@
       "europe": false,
       "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Month",
@@ -312,44 +312,6 @@
       "mission": "First flight of Astra Space's second generation small satellite launch vehicle.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
-    },
-    {
-      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-      "net": "2027-01-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "updated": "2025-04-10T05:43:50Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/"
-    },
-    {
-      "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-      "net": "2027-01-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "updated": "2026-02-24T17:09:27Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -416,25 +378,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
     },
     {
-      "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-      "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-      "net": "2027-01-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-01-31T00:00:00Z",
-      "window_end": "2027-01-31T00:00:00Z",
-      "updated": "2026-01-30T23:49:40Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 40",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/"
-    },
-    {
       "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
       "name": "SSLV | AayulSAT-1A & others",
       "net": "2027-01-31T00:00:00Z",
@@ -451,7 +394,7 @@
       "europe": false,
       "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Year",
@@ -503,7 +446,7 @@
       "europe": false,
       "mission": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
     },
     {
       "id": "d1a3807e-f304-467c-a095-e08b86924347",
@@ -522,7 +465,7 @@
       "europe": false,
       "mission": "QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather satellites. This pathfinder mission will demonstrate NOAA's ability to launch a small satellite within 3 years, flying a refurbished Advanced Technology Microwave Sounder (ATMS) instrument to polar orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json"
     },
     {
       "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
@@ -541,7 +484,7 @@
       "europe": false,
       "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json",
       "change": {
         "previous_net": "2027-02-27T00:00:00Z",
         "previous_precision": "Day",
@@ -567,7 +510,7 @@
       "europe": false,
       "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/?format=json"
     },
     {
       "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
@@ -587,25 +530,6 @@
       "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/"
-    },
-    {
-      "id": "3624047e-9891-420b-820f-7db4a7570383",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-      "net": "2027-02-28T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-02-28T00:00:00Z",
-      "window_end": "2027-02-28T00:00:00Z",
-      "updated": "2025-04-10T05:45:58Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/"
     },
     {
       "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
@@ -714,7 +638,7 @@
       "europe": false,
       "mission": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json"
     },
     {
       "id": "11b218b1-5e40-4b9d-854e-50320299239d",
@@ -771,7 +695,7 @@
       "europe": false,
       "mission": "Second test flight of Gilmour Space's orbital launch vehicle Eris.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/304b8810-9c89-47ee-a21a-05559fcf14af/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/304b8810-9c89-47ee-a21a-05559fcf14af/?format=json"
     },
     {
       "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
@@ -809,7 +733,7 @@
       "europe": false,
       "mission": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/?format=json"
     },
     {
       "id": "90232cff-15ff-4755-8a56-4ed544767665",
@@ -847,7 +771,7 @@
       "europe": false,
       "mission": "First flight of Blue Origin's Blue Moon MK1 lunar lander, MK1-SN001 \"Endurance\".",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/98ec4234-8c4e-4365-b6c5-6b89da53f8dd/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/98ec4234-8c4e-4365-b6c5-6b89da53f8dd/?format=json"
     },
     {
       "id": "9bfa0324-db74-444f-8dc3-1c7d373ca659",
@@ -942,26 +866,7 @@
       "europe": false,
       "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/"
-    },
-    {
-      "id": "cedcc397-f2c2-439f-9bed-b983669fc205",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer H",
-      "net": "2027-03-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-03-31T00:00:00Z",
-      "window_end": "2027-03-31T00:00:00Z",
-      "updated": "2025-04-10T05:47:42Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
     },
     {
       "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
@@ -1070,7 +975,7 @@
       "europe": false,
       "mission": "The Total and Spectral Solar Irradiance Sensor 2 (TSIS-2) is a satellite designed by NASA to measure the Sun's energy input to Earth. TSIS-2 comprises two instruments, the Total Irradiance Monitor (TIM), and the spectral Irradiance Monitor (SIM). TIM measures total brightness and SIM measures spectral irradiance over a wavelength range that includes 96% of the energy in the solar spectrum. Both instruments are similar to those used for the TSIS-1 mission onboard the International Space Station.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/?format=json"
     },
     {
       "id": "f0460950-3cb6-4889-8cbe-707f063d0565",
@@ -1089,7 +994,7 @@
       "europe": false,
       "mission": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/?format=json"
     },
     {
       "id": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5",
@@ -1149,25 +1054,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/"
     },
     {
-      "id": "71f2a458-f872-4f82-80d7-c07f9e0a1f97",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer I",
-      "net": "2027-05-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-05-31T00:00:00Z",
-      "window_end": "2027-05-31T00:00:00Z",
-      "updated": "2026-02-24T17:09:53Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/"
-    },
-    {
       "id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
       "name": "Electron | PolSIR-1",
       "net": "2027-06-30T00:00:00Z",
@@ -1203,7 +1089,7 @@
       "europe": false,
       "mission": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within 90 days. The 3rd satellite will be launched directly into a geostationary transfer orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
     },
     {
       "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
@@ -1222,26 +1108,7 @@
       "europe": false,
       "mission": "Twelfth Wideband Global SATCOM (WGS) encrypted military communication satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/"
-    },
-    {
-      "id": "104004ff-a363-441a-8aa5-9b363080d05b",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer C",
-      "net": "2027-06-30T00:00:00Z",
-      "precision": "Quarter 2",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-06-30T00:00:00Z",
-      "window_end": "2027-06-30T00:00:00Z",
-      "updated": "2026-01-11T10:39:33Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/?format=json"
     },
     {
       "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
@@ -1260,7 +1127,7 @@
       "europe": false,
       "mission": "Classified payload for the US National Reconnaissance Office",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
     },
     {
       "id": "13db71e3-2f7e-4a95-8d51-b096bac36e74",
@@ -1279,7 +1146,7 @@
       "europe": false,
       "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
     },
     {
       "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
@@ -1298,7 +1165,7 @@
       "europe": false,
       "mission": "Classified payload for the US Space Force.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/?format=json"
     },
     {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -1317,7 +1184,7 @@
       "europe": false,
       "mission": "Tranche 1 Tracking Layer A is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -1343,7 +1210,7 @@
       "europe": true,
       "mission": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
     },
     {
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -1362,7 +1229,7 @@
       "europe": false,
       "mission": "Tranche 1 Transport Layer D is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -1388,7 +1255,7 @@
       "europe": false,
       "mission": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
     },
     {
       "id": "63b7d43c-2711-4191-aa1e-344f9339ff34",
@@ -1407,7 +1274,7 @@
       "europe": false,
       "mission": "The Electro-Optical/Infrared Weather System (EWS) Operational Demonstration-1 (OD-1) is a weather satellite for the United States Space Force. It is a prototype satellite made by General Atomics that will be place in LEO for a three-year demonstration mission of new EO/IR sensor technologies to various US military branches, and to act as a stop-gap for Defense Department needs for weather data.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/?format=json"
     },
     {
       "id": "6b89cfc8-8880-4b5b-856c-0e547d45b639",
@@ -1426,7 +1293,7 @@
       "europe": true,
       "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
     },
     {
       "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
@@ -1445,7 +1312,7 @@
       "europe": false,
       "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
     },
     {
       "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -1464,7 +1331,7 @@
       "europe": false,
       "mission": "Innospace's first in-house test satellite, 'InnoSat-0', will test various technologies for future development of satellites by Innospace themselves. The satellite will be deployed using Korean company SpaceBey’s specialized deployer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/?format=json"
     },
     {
       "id": "7e8171b8-5c83-4cac-85a3-fe83f276034c",
@@ -1483,7 +1350,7 @@
       "europe": false,
       "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/?format=json"
     },
     {
       "id": "8034d81b-af96-460c-a7b7-5c8e7f1a1d86",
@@ -1502,7 +1369,7 @@
       "europe": false,
       "mission": "Artemis III is the second crew mission as part of the Artemis program. Artemis III will send a crew of 4 on a Low Earth Orbit mission, with the Orion rendezvous and dock with one or both commercial lunar landers in development by SpaceX and Blue Origin, performing in-space tests of the docked vehicles, integrated checkout of life support, communications, and propulsion systems, as well as tests of the new Extravehicular Activity (xEVA) suits.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/?format=json"
     },
     {
       "id": "846775f9-6a84-4a63-9077-660feffa4dab",
@@ -1521,26 +1388,7 @@
       "europe": false,
       "mission": "CSG-4 is an Earth observation satellite for the Italian Space Agency, part of a reconnaissance constellation using synthetic aperture radars operating in the X-band.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/"
-    },
-    {
-      "id": "870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer D",
-      "net": "2027-06-30T00:00:00Z",
-      "precision": "Quarter 2",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-06-30T00:00:00Z",
-      "window_end": "2027-06-30T00:00:00Z",
-      "updated": "2026-01-11T10:40:29Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/?format=json"
     },
     {
       "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
@@ -1578,7 +1426,7 @@
       "europe": false,
       "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
     },
     {
       "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
@@ -1597,7 +1445,7 @@
       "europe": false,
       "mission": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/?format=json"
     },
     {
       "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
@@ -1616,7 +1464,7 @@
       "europe": false,
       "mission": "First flight of the Miura 5 launch vehicle.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/?format=json"
     },
     {
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
@@ -1635,7 +1483,7 @@
       "europe": false,
       "mission": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -1680,7 +1528,7 @@
       "europe": false,
       "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
     },
     {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -1699,7 +1547,7 @@
       "europe": false,
       "mission": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -1725,7 +1573,7 @@
       "europe": false,
       "mission": "Classified payload for the US National Reconnaissance Office",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/?format=json"
     },
     {
       "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
@@ -1744,7 +1592,7 @@
       "europe": false,
       "mission": "Classified payload for the US Space Force.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/?format=json"
     },
     {
       "id": "cb926da0-0247-4534-845f-76c1d3e093f4",
@@ -1763,7 +1611,7 @@
       "europe": false,
       "mission": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/?format=json"
     },
     {
       "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -1782,7 +1630,7 @@
       "europe": false,
       "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -1808,26 +1656,7 @@
       "europe": false,
       "mission": "36th commercial resupply services mission to the International Space Station operated by SpaceX. The flight will be conducted under the second Commercial Resupply Services contract with NASA.\r\n\r\nCargo Dragon 2 brings supplies and payloads, including critical materials to directly support science and research investigations that occur onboard the orbiting laboratory.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/"
-    },
-    {
-      "id": "f3763818-4d71-403d-a10d-aa549c859b5d",
-      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer J",
-      "net": "2027-06-30T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2027-06-30T00:00:00Z",
-      "window_end": "2027-06-30T00:00:00Z",
-      "updated": "2026-02-24T17:10:19Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3763818-4d71-403d-a10d-aa549c859b5d/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/?format=json"
     },
     {
       "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
@@ -1846,7 +1675,7 @@
       "europe": false,
       "mission": "A new Tactically Responsive Space (TacRS) mission by the United States Space Force Space Systems Command to deliver responsive space delivery. The mission consists of an Impulse Space Mira orbital transfer vehicle that will operate in Geosynchronous Transfer Orbit (GTO), which would be transferred from Low Earth Orbit (LEO) on an Impulse Space Helios kick stage. A Helios rideshare payload will also be delivered to GEO.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/?format=json"
     },
     {
       "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
@@ -1865,7 +1694,7 @@
       "europe": false,
       "mission": "Vast’s first private crew rotation to the International Space Station aboard a SpaceX Crew Dragon spacecraft, and NASA's 6th Private Astronaut Mission to the ISS.\r\n\r\nThe crew includes ESA/CNES astronaut Thomas Pesquet, who will serve as Commander for the mission, Czech astronaut Aleš Svoboda, and Greek astronaut Adrianos Golemis. The mission will carry 4 astronauts to and from the International Space Station for up to 2 weeks.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3a1a032-5cca-4733-9ca8-04a5a1dba222/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f3a1a032-5cca-4733-9ca8-04a5a1dba222/?format=json"
     },
     {
       "id": "99875c7b-400c-40e2-b16c-bb9b2a02a0d8",
@@ -1884,7 +1713,7 @@
       "europe": false,
       "mission": "First crewed mission of VAST Space's future commercial space station Haven-1. The crew of four will remain in orbit for 10 days.\r\n\r\nThe crew will include ESA/CNES astronaut Arnaud Prost, as well as potentially ESA/UKSA astronaut John McFall.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/?format=json"
     },
     {
       "id": "50a054f3-4e03-4158-af80-18f0b25ad644",
@@ -1903,7 +1732,7 @@
       "europe": false,
       "mission": "Wide-field gamma-ray telescope designed to study energetic phenomena in the Milky Way and beyond, including the creation and destruction of matter and antimatter and the final stages of the lives of stars. The mission is a collaboration between the University of California, Berkeley’s Space Sciences Laboratory, the University of California, San Diego, the Naval Research Laboratory, NASA’s Goddard Space Flight Center, and Northrop Grumman.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/?format=json"
     },
     {
       "id": "ac02da00-6e8b-45a0-b829-09d614891e6a",
@@ -1922,7 +1751,7 @@
       "europe": false,
       "mission": "The Engineering Test Satellite 9 (ETS-9) is a JAXA project aimed to develop an advanced satellite bus, or common model, for various high-throughput satellites (HTS) for communications. \r\n\r\nThe new satellite bus by Mitsubishi Electric will focus specifically on advanced communication needs:\r\n- Up to 25kW of power to support HTS communications\r\n- Light mass, all-electric bus system achieved with 6kW high-power Hall thrusters (Japan-made).\r\n- High-power Hall thrusters significantly shorten delivery of orbiting satellite compared to other manufacturer’s 4.5kW-class electric-propulsion bus systems\r\n- The first Japanese geostationary satellite equi",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/?format=json"
     },
     {
       "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
@@ -1941,7 +1770,7 @@
       "europe": false,
       "mission": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json"
     },
     {
       "id": "a831a433-f60c-4229-864c-b1b0429b1890",
@@ -1960,7 +1789,7 @@
       "europe": false,
       "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a831a433-f60c-4229-864c-b1b0429b1890/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a831a433-f60c-4229-864c-b1b0429b1890/?format=json"
     },
     {
       "id": "c07cac30-849b-4e24-91e2-c064e6db456e",
@@ -1979,7 +1808,7 @@
       "europe": false,
       "mission": "Geostationary communications satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/?format=json"
     },
     {
       "id": "0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee",
@@ -1998,7 +1827,7 @@
       "europe": false,
       "mission": "Sentinel CO2M-A carries a near-infrared and shortwave-infrared spectrometer to measure atmospheric carbon dioxide produced by human activity, providing the EU with a unique and independent source of information, to assess the effectiveness of policy measures, and to track their impact towards decarbonizing Europe and meeting national emission reduction targets.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/?format=json"
     },
     {
       "id": "2b33643b-681b-4616-96a2-f1e986e03615",
@@ -2017,7 +1846,178 @@
       "europe": false,
       "mission": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirement",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/?format=json"
+    },
+    {
+      "id": "5756f935-71f4-44de-a5e9-ecf1fb04ca3c",
+      "name": "Vega-C | PLATiNO 2",
+      "net": "2027-11-30T00:00:00Z",
+      "precision": "Month",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-11-30T00:00:00Z",
+      "window_end": "2027-11-30T00:00:00Z",
+      "updated": "2026-09-01T13:36:29Z",
+      "provider": "Avio S.p.A",
+      "rocket": "Vega-C",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "location": "Guiana Space Centre, French Guiana",
+      "europe": false,
+      "mission": "PLATiNO-2 is an Earth observation satellite developed for the Italian Space Agency (ASI), making use of the PLATiNO minisatellite platform - a versatile and modular small satellite system - to support a variety of space missions for Earth observation, telecommunications, and scientific research. The platform offers a scalable and cost-effective solution for payload integration in support of diverse mission requirements and orbital configurations, with a focus on high performance, flexibility, and reliability, for both governmental and commercial applications.\r\n\r\nThe PLATiNO-2 mission carries a Thermal Infrared (TIR) payload, validating PLATiN",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5756f935-71f4-44de-a5e9-ecf1fb04ca3c/?format=json"
+    },
+    {
+      "id": "01642f58-d8a9-4322-87b9-f051591ee165",
+      "name": "Falcon 9 Block 5 | Nova-C IM-4 & 2 Lunar Data Relay Satellites",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year Half 2",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2025-08-07T12:00:33Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Unknown Pad",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+    },
+    {
+      "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
+      "name": "HASTE | Leidos-4",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2026-12-18T14:18:40Z",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+      "location": "Wallops Flight Facility, Virginia, USA",
+      "europe": false,
+      "mission": "",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/"
+    },
+    {
+      "id": "01ca3653-126a-4c01-94fb-a9467b39cdac",
+      "name": "Falcon 9 Block 5 | Inmarsat-7 F1 (GX-7)",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2026-11-05T21:50:49Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 40",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+    },
+    {
+      "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
+      "name": "Ariane 64 | Hellas Sat 5",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2024-02-25T12:50:10Z",
+      "provider": "Arianespace",
+      "rocket": "Ariane 64",
+      "pad": "Ariane Launch Area 4",
+      "location": "Guiana Space Centre, French Guiana",
+      "europe": false,
+      "mission": "Greek geostationary communications satellite",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/"
+    },
+    {
+      "id": "05864985-e660-4723-b489-32a78d4b53fc",
+      "name": "Gaganyaan Abort Test Booster | TV-D2",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2026-11-24T19:56:56Z",
+      "provider": "Indian Space Research Organization",
+      "rocket": "Gaganyaan Abort Test Booster",
+      "pad": "Satish Dhawan Space Centre First Launch Pad",
+      "location": "Satish Dhawan Space Centre, India",
+      "europe": false,
+      "mission": "The second inflight abort test of the Gaganyaan program.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05864985-e660-4723-b489-32a78d4b53fc/"
+    },
+    {
+      "id": "06201706-da6b-467e-83b2-ef2ff8596e05",
+      "name": "Vulcan | USSF-23",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2026-11-24T19:59:34Z",
+      "provider": "United Launch Alliance",
+      "rocket": "Vulcan",
+      "pad": "Space Launch Complex 41",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "Classified payload for the US Space Force.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/06201706-da6b-467e-83b2-ef2ff8596e05/?format=json"
+    },
+    {
+      "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer A",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2026-11-30T18:32:37Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Unknown Pad",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "europe": false,
+      "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
+    },
+    {
+      "id": "0a399395-31f6-424f-9718-4958f7d3867c",
+      "name": "Vulcan | USSF-114",
+      "net": "2027-12-31T00:00:00Z",
+      "precision": "Year",
+      "status": 2,
+      "status_name": "To Be Determined",
+      "window_start": "2027-12-31T00:00:00Z",
+      "window_end": "2027-12-31T00:00:00Z",
+      "updated": "2026-11-24T19:59:09Z",
+      "provider": "United Launch Alliance",
+      "rocket": "Vulcan",
+      "pad": "Space Launch Complex 3E",
+      "location": "Vandenberg SFB, CA, USA",
+      "europe": false,
+      "mission": "Classified payload for the US Space Force.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a399395-31f6-424f-9718-4958f7d3867c/?format=json"
     },
     {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
@@ -2140,7 +2140,7 @@
       "europe": false,
       "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json",
       "change": {
         "previous_net": "2026-12-26T11:40:00Z",
         "previous_precision": "Hour",
@@ -2166,7 +2166,7 @@
       "europe": true,
       "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Month",
@@ -2400,7 +2400,7 @@
       "europe": false,
       "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json",
       "change": {
         "previous_net": "2026-12-16T20:40:00Z",
         "previous_precision": "Minute",
@@ -2426,7 +2426,7 @@
       "europe": false,
       "mission": "2 satellites launched on ride-share to 530 km, 55° LEO:\r\n\r\n* Taijing-6 SAR Earth observation satellite\r\n* China Mobile 03 prototype LEO communications satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
       "change": {
         "previous_net": "2026-12-16T03:15:00Z",
         "previous_precision": "Hour",
@@ -2656,7 +2656,7 @@
         "europe": true,
         "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
       },
       {
         "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -2675,7 +2675,7 @@
         "europe": false,
         "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
       },
       {
         "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -2884,7 +2884,7 @@
         "europe": false,
         "mission": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
       },
       {
         "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -2903,7 +2903,7 @@
         "europe": false,
         "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
       },
       {
         "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
@@ -2923,44 +2923,6 @@
         "mission": "First flight of Astra Space's second generation small satellite launch vehicle.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
-      },
-      {
-        "id": "5276b922-e440-466b-9b19-5851a2d67e75",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
-        "net": "2027-01-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-01-31T00:00:00Z",
-        "window_end": "2027-01-31T00:00:00Z",
-        "updated": "2025-04-10T05:43:50Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/"
-      },
-      {
-        "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer C",
-        "net": "2027-01-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-01-31T00:00:00Z",
-        "window_end": "2027-01-31T00:00:00Z",
-        "updated": "2026-02-24T17:09:27Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
       },
       {
         "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -3020,25 +2982,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
       },
       {
-        "id": "de3d5d91-f115-4a86-b923-203a91a08735",
-        "name": "Falcon 9 Block 5 | Axiom Space Mission 5",
-        "net": "2027-01-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-01-31T00:00:00Z",
-        "window_end": "2027-01-31T00:00:00Z",
-        "updated": "2026-01-30T23:49:40Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 40",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "This is a Crew Dragon flight for a private company Axiom Space. The mission will carry a professionally trained commander alongside three private astronauts to and from the International Space Station for a month.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/de3d5d91-f115-4a86-b923-203a91a08735/"
-      },
-      {
         "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
         "name": "SSLV | AayulSAT-1A & others",
         "net": "2027-01-31T00:00:00Z",
@@ -3055,7 +2998,7 @@
         "europe": false,
         "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
       },
       {
         "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
@@ -3093,7 +3036,7 @@
         "europe": false,
         "mission": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
       },
       {
         "id": "d1a3807e-f304-467c-a095-e08b86924347",
@@ -3112,7 +3055,7 @@
         "europe": false,
         "mission": "QuickSounder is the first satellite mission of the Near Earth Orbit Network (NEON) program of the National Oceanic and Atmospheric Administration (NOAA), which aims to replace the current Joint Polar Satellite System (JPSS) series of polar orbit weather satellites. This pathfinder mission will demonstrate NOAA's ability to launch a small satellite within 3 years, flying a refurbished Advanced Technology Microwave Sounder (ATMS) instrument to polar orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/d1a3807e-f304-467c-a095-e08b86924347/?format=json"
       },
       {
         "id": "2cbdca30-7ede-47c3-bc09-61edc815dfb8",
@@ -3131,7 +3074,7 @@
         "europe": false,
         "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json"
       },
       {
         "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
@@ -3150,7 +3093,7 @@
         "europe": false,
         "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/?format=json"
       },
       {
         "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
@@ -3170,25 +3113,6 @@
         "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/22023c17-c196-4b56-bfd4-7fc5e9db84c0/"
-      },
-      {
-        "id": "3624047e-9891-420b-820f-7db4a7570383",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer G",
-        "net": "2027-02-28T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-02-28T00:00:00Z",
-        "window_end": "2027-02-28T00:00:00Z",
-        "updated": "2025-04-10T05:45:58Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3624047e-9891-420b-820f-7db4a7570383/"
       },
       {
         "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
@@ -3283,7 +3207,7 @@
         "europe": false,
         "mission": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json"
       },
       {
         "id": "11b218b1-5e40-4b9d-854e-50320299239d",
@@ -3340,7 +3264,7 @@
         "europe": false,
         "mission": "Second test flight of Gilmour Space's orbital launch vehicle Eris.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/304b8810-9c89-47ee-a21a-05559fcf14af/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/304b8810-9c89-47ee-a21a-05559fcf14af/?format=json"
       },
       {
         "id": "4cc61288-6f94-41de-8fd5-7fe4d72aedfb",
@@ -3378,7 +3302,7 @@
         "europe": false,
         "mission": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/?format=json"
       },
       {
         "id": "90232cff-15ff-4755-8a56-4ed544767665",
@@ -3416,7 +3340,7 @@
         "europe": false,
         "mission": "First flight of Blue Origin's Blue Moon MK1 lunar lander, MK1-SN001 \"Endurance\".",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/98ec4234-8c4e-4365-b6c5-6b89da53f8dd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/98ec4234-8c4e-4365-b6c5-6b89da53f8dd/?format=json"
       },
       {
         "id": "9bfa0324-db74-444f-8dc3-1c7d373ca659",
@@ -3511,26 +3435,7 @@
         "europe": false,
         "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/"
-      },
-      {
-        "id": "cedcc397-f2c2-439f-9bed-b983669fc205",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer H",
-        "net": "2027-03-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-03-31T00:00:00Z",
-        "window_end": "2027-03-31T00:00:00Z",
-        "updated": "2025-04-10T05:47:42Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 4E",
-        "location": "Vandenberg SFB, CA, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cedcc397-f2c2-439f-9bed-b983669fc205/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
       },
       {
         "id": "cf2647a7-e99a-4cbe-acab-a206a2f2fc3a",
@@ -3625,7 +3530,7 @@
         "europe": false,
         "mission": "The Total and Spectral Solar Irradiance Sensor 2 (TSIS-2) is a satellite designed by NASA to measure the Sun's energy input to Earth. TSIS-2 comprises two instruments, the Total Irradiance Monitor (TIM), and the spectral Irradiance Monitor (SIM). TIM measures total brightness and SIM measures spectral irradiance over a wavelength range that includes 96% of the energy in the solar spectrum. Both instruments are similar to those used for the TSIS-1 mission onboard the International Space Station.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/?format=json"
       },
       {
         "id": "f0460950-3cb6-4889-8cbe-707f063d0565",
@@ -3644,7 +3549,7 @@
         "europe": false,
         "mission": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/?format=json"
       },
       {
         "id": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5",
@@ -3704,25 +3609,6 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/d89815f1-7cc8-4dad-b3c4-5db80a9f4c01/"
       },
       {
-        "id": "71f2a458-f872-4f82-80d7-c07f9e0a1f97",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer I",
-        "net": "2027-05-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-05-31T00:00:00Z",
-        "window_end": "2027-05-31T00:00:00Z",
-        "updated": "2026-02-24T17:09:53Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/71f2a458-f872-4f82-80d7-c07f9e0a1f97/"
-      },
-      {
         "id": "00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6",
         "name": "Electron | PolSIR-1",
         "net": "2027-06-30T00:00:00Z",
@@ -3758,7 +3644,7 @@
         "europe": false,
         "mission": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within 90 days. The 3rd satellite will be launched directly into a geostationary transfer orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
       },
       {
         "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
@@ -3777,26 +3663,7 @@
         "europe": false,
         "mission": "Twelfth Wideband Global SATCOM (WGS) encrypted military communication satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/"
-      },
-      {
-        "id": "104004ff-a363-441a-8aa5-9b363080d05b",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer C",
-        "net": "2027-06-30T00:00:00Z",
-        "precision": "Quarter 2",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-06-30T00:00:00Z",
-        "window_end": "2027-06-30T00:00:00Z",
-        "updated": "2026-01-11T10:39:33Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/?format=json"
       },
       {
         "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
@@ -3815,7 +3682,7 @@
         "europe": false,
         "mission": "Classified payload for the US National Reconnaissance Office",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/11e5e716-ba29-4472-815b-0ebf4a126c6e/?format=json"
       },
       {
         "id": "13db71e3-2f7e-4a95-8d51-b096bac36e74",
@@ -3834,7 +3701,7 @@
         "europe": false,
         "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
       },
       {
         "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
@@ -3853,7 +3720,7 @@
         "europe": false,
         "mission": "Classified payload for the US Space Force.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/1c4ac109-3f35-42a0-9105-3205ae4a38d4/?format=json"
       },
       {
         "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -3872,7 +3739,7 @@
         "europe": false,
         "mission": "Tranche 1 Tracking Layer A is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2d0472b9-463d-49c8-afb1-7925e49a3368/?format=json"
       },
       {
         "id": "3631c659-b638-45bc-9115-a2cb7373b9d0",
@@ -3891,7 +3758,7 @@
         "europe": true,
         "mission": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
       },
       {
         "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -3910,7 +3777,7 @@
         "europe": false,
         "mission": "Tranche 1 Transport Layer D is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/?format=json"
       },
       {
         "id": "48a578ae-7a03-4597-9348-6ec95b4c01d3",
@@ -3929,7 +3796,7 @@
         "europe": false,
         "mission": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
       },
       {
         "id": "63b7d43c-2711-4191-aa1e-344f9339ff34",
@@ -3948,7 +3815,7 @@
         "europe": false,
         "mission": "The Electro-Optical/Infrared Weather System (EWS) Operational Demonstration-1 (OD-1) is a weather satellite for the United States Space Force. It is a prototype satellite made by General Atomics that will be place in LEO for a three-year demonstration mission of new EO/IR sensor technologies to various US military branches, and to act as a stop-gap for Defense Department needs for weather data.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/?format=json"
       },
       {
         "id": "6b89cfc8-8880-4b5b-856c-0e547d45b639",
@@ -3967,7 +3834,7 @@
         "europe": true,
         "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
       },
       {
         "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
@@ -3986,7 +3853,7 @@
         "europe": false,
         "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
       },
       {
         "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -4005,7 +3872,7 @@
         "europe": false,
         "mission": "Innospace's first in-house test satellite, 'InnoSat-0', will test various technologies for future development of satellites by Innospace themselves. The satellite will be deployed using Korean company SpaceBey’s specialized deployer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/?format=json"
       },
       {
         "id": "7e8171b8-5c83-4cac-85a3-fe83f276034c",
@@ -4024,7 +3891,7 @@
         "europe": false,
         "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/7e8171b8-5c83-4cac-85a3-fe83f276034c/?format=json"
       },
       {
         "id": "8034d81b-af96-460c-a7b7-5c8e7f1a1d86",
@@ -4043,7 +3910,7 @@
         "europe": false,
         "mission": "Artemis III is the second crew mission as part of the Artemis program. Artemis III will send a crew of 4 on a Low Earth Orbit mission, with the Orion rendezvous and dock with one or both commercial lunar landers in development by SpaceX and Blue Origin, performing in-space tests of the docked vehicles, integrated checkout of life support, communications, and propulsion systems, as well as tests of the new Extravehicular Activity (xEVA) suits.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/?format=json"
       },
       {
         "id": "846775f9-6a84-4a63-9077-660feffa4dab",
@@ -4062,26 +3929,7 @@
         "europe": false,
         "mission": "CSG-4 is an Earth observation satellite for the Italian Space Agency, part of a reconnaissance constellation using synthetic aperture radars operating in the X-band.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/"
-      },
-      {
-        "id": "870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer D",
-        "net": "2027-06-30T00:00:00Z",
-        "precision": "Quarter 2",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-06-30T00:00:00Z",
-        "window_end": "2027-06-30T00:00:00Z",
-        "updated": "2026-01-11T10:40:29Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/?format=json"
       },
       {
         "id": "9642cfef-4687-495a-af2e-2ac81fa1e12a",
@@ -4119,7 +3967,7 @@
         "europe": false,
         "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
       },
       {
         "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
@@ -4138,7 +3986,7 @@
         "europe": false,
         "mission": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/?format=json"
       },
       {
         "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
@@ -4157,7 +4005,7 @@
         "europe": false,
         "mission": "First flight of the Miura 5 launch vehicle.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/?format=json"
       },
       {
         "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
@@ -4176,7 +4024,7 @@
         "europe": false,
         "mission": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a9ee8337-127d-4f17-9e3a-a07999f80099/?format=json"
       },
       {
         "id": "b40f5810-e8b6-4f2c-8686-8bde7ab950a1",
@@ -4214,7 +4062,7 @@
         "europe": false,
         "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
       },
       {
         "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -4233,7 +4081,7 @@
         "europe": false,
         "mission": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c5783e2b-d458-4b99-9936-4043c236190b/?format=json"
       },
       {
         "id": "c6cd904e-9770-474d-912a-e7bdfd6ca953",
@@ -4252,7 +4100,7 @@
         "europe": false,
         "mission": "Classified payload for the US National Reconnaissance Office",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/?format=json"
       },
       {
         "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
@@ -4271,7 +4119,7 @@
         "europe": false,
         "mission": "Classified payload for the US Space Force.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/?format=json"
       },
       {
         "id": "cb926da0-0247-4534-845f-76c1d3e093f4",
@@ -4290,7 +4138,7 @@
         "europe": false,
         "mission": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/?format=json"
       },
       {
         "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -4309,7 +4157,7 @@
         "europe": false,
         "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json"
       },
       {
         "id": "e30e5e42-5612-4352-a99c-3168b75160e0",
@@ -4328,26 +4176,7 @@
         "europe": false,
         "mission": "36th commercial resupply services mission to the International Space Station operated by SpaceX. The flight will be conducted under the second Commercial Resupply Services contract with NASA.\r\n\r\nCargo Dragon 2 brings supplies and payloads, including critical materials to directly support science and research investigations that occur onboard the orbiting laboratory.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/"
-      },
-      {
-        "id": "f3763818-4d71-403d-a10d-aa549c859b5d",
-        "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer J",
-        "net": "2027-06-30T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2027-06-30T00:00:00Z",
-        "window_end": "2027-06-30T00:00:00Z",
-        "updated": "2026-02-24T17:10:19Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/f3763818-4d71-403d-a10d-aa549c859b5d/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/?format=json"
       },
       {
         "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
@@ -4366,7 +4195,7 @@
         "europe": false,
         "mission": "A new Tactically Responsive Space (TacRS) mission by the United States Space Force Space Systems Command to deliver responsive space delivery. The mission consists of an Impulse Space Mira orbital transfer vehicle that will operate in Geosynchronous Transfer Orbit (GTO), which would be transferred from Low Earth Orbit (LEO) on an Impulse Space Helios kick stage. A Helios rideshare payload will also be delivered to GEO.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/?format=json"
       },
       {
         "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
@@ -4385,7 +4214,7 @@
         "europe": false,
         "mission": "Vast’s first private crew rotation to the International Space Station aboard a SpaceX Crew Dragon spacecraft, and NASA's 6th Private Astronaut Mission to the ISS.\r\n\r\nThe crew includes ESA/CNES astronaut Thomas Pesquet, who will serve as Commander for the mission, Czech astronaut Aleš Svoboda, and Greek astronaut Adrianos Golemis. The mission will carry 4 astronauts to and from the International Space Station for up to 2 weeks.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/f3a1a032-5cca-4733-9ca8-04a5a1dba222/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/f3a1a032-5cca-4733-9ca8-04a5a1dba222/?format=json"
       },
       {
         "id": "99875c7b-400c-40e2-b16c-bb9b2a02a0d8",
@@ -4404,7 +4233,7 @@
         "europe": false,
         "mission": "First crewed mission of VAST Space's future commercial space station Haven-1. The crew of four will remain in orbit for 10 days.\r\n\r\nThe crew will include ESA/CNES astronaut Arnaud Prost, as well as potentially ESA/UKSA astronaut John McFall.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/?format=json"
       },
       {
         "id": "50a054f3-4e03-4158-af80-18f0b25ad644",
@@ -4423,7 +4252,7 @@
         "europe": false,
         "mission": "Wide-field gamma-ray telescope designed to study energetic phenomena in the Milky Way and beyond, including the creation and destruction of matter and antimatter and the final stages of the lives of stars. The mission is a collaboration between the University of California, Berkeley’s Space Sciences Laboratory, the University of California, San Diego, the Naval Research Laboratory, NASA’s Goddard Space Flight Center, and Northrop Grumman.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/?format=json"
       },
       {
         "id": "ac02da00-6e8b-45a0-b829-09d614891e6a",
@@ -4442,7 +4271,7 @@
         "europe": false,
         "mission": "The Engineering Test Satellite 9 (ETS-9) is a JAXA project aimed to develop an advanced satellite bus, or common model, for various high-throughput satellites (HTS) for communications. \r\n\r\nThe new satellite bus by Mitsubishi Electric will focus specifically on advanced communication needs:\r\n- Up to 25kW of power to support HTS communications\r\n- Light mass, all-electric bus system achieved with 6kW high-power Hall thrusters (Japan-made).\r\n- High-power Hall thrusters significantly shorten delivery of orbiting satellite compared to other manufacturer’s 4.5kW-class electric-propulsion bus systems\r\n- The first Japanese geostationary satellite equi",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/?format=json"
       },
       {
         "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
@@ -4461,7 +4290,7 @@
         "europe": false,
         "mission": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json"
       },
       {
         "id": "a831a433-f60c-4229-864c-b1b0429b1890",
@@ -4480,7 +4309,7 @@
         "europe": false,
         "mission": "Dedicated rideshare flight to a sun-synchronous orbit with dozens of small microsatellites and nanosatellites for commercial and government customers.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a831a433-f60c-4229-864c-b1b0429b1890/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a831a433-f60c-4229-864c-b1b0429b1890/?format=json"
       },
       {
         "id": "c07cac30-849b-4e24-91e2-c064e6db456e",
@@ -4499,7 +4328,7 @@
         "europe": false,
         "mission": "Geostationary communications satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/?format=json"
       },
       {
         "id": "0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee",
@@ -4518,7 +4347,7 @@
         "europe": false,
         "mission": "Sentinel CO2M-A carries a near-infrared and shortwave-infrared spectrometer to measure atmospheric carbon dioxide produced by human activity, providing the EU with a unique and independent source of information, to assess the effectiveness of policy measures, and to track their impact towards decarbonizing Europe and meeting national emission reduction targets.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/?format=json"
       },
       {
         "id": "2b33643b-681b-4616-96a2-f1e986e03615",
@@ -4537,7 +4366,178 @@
         "europe": false,
         "mission": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirement",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/?format=json"
+      },
+      {
+        "id": "5756f935-71f4-44de-a5e9-ecf1fb04ca3c",
+        "name": "Vega-C | PLATiNO 2",
+        "net": "2027-11-30T00:00:00Z",
+        "precision": "Month",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-11-30T00:00:00Z",
+        "window_end": "2027-11-30T00:00:00Z",
+        "updated": "2026-09-01T13:36:29Z",
+        "provider": "Avio S.p.A",
+        "rocket": "Vega-C",
+        "pad": "Ariane Launch Area 1 (ELV)",
+        "location": "Guiana Space Centre, French Guiana",
+        "europe": false,
+        "mission": "PLATiNO-2 is an Earth observation satellite developed for the Italian Space Agency (ASI), making use of the PLATiNO minisatellite platform - a versatile and modular small satellite system - to support a variety of space missions for Earth observation, telecommunications, and scientific research. The platform offers a scalable and cost-effective solution for payload integration in support of diverse mission requirements and orbital configurations, with a focus on high performance, flexibility, and reliability, for both governmental and commercial applications.\r\n\r\nThe PLATiNO-2 mission carries a Thermal Infrared (TIR) payload, validating PLATiN",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5756f935-71f4-44de-a5e9-ecf1fb04ca3c/?format=json"
+      },
+      {
+        "id": "01642f58-d8a9-4322-87b9-f051591ee165",
+        "name": "Falcon 9 Block 5 | Nova-C IM-4 & 2 Lunar Data Relay Satellites",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year Half 2",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2025-08-07T12:00:33Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Unknown Pad",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+      },
+      {
+        "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
+        "name": "HASTE | Leidos-4",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2026-12-18T14:18:40Z",
+        "provider": "Rocket Lab",
+        "rocket": "Electron",
+        "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+        "location": "Wallops Flight Facility, Virginia, USA",
+        "europe": false,
+        "mission": "",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/"
+      },
+      {
+        "id": "01ca3653-126a-4c01-94fb-a9467b39cdac",
+        "name": "Falcon 9 Block 5 | Inmarsat-7 F1 (GX-7)",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2026-11-05T21:50:49Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Space Launch Complex 40",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+      },
+      {
+        "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
+        "name": "Ariane 64 | Hellas Sat 5",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2024-02-25T12:50:10Z",
+        "provider": "Arianespace",
+        "rocket": "Ariane 64",
+        "pad": "Ariane Launch Area 4",
+        "location": "Guiana Space Centre, French Guiana",
+        "europe": false,
+        "mission": "Greek geostationary communications satellite",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/"
+      },
+      {
+        "id": "05864985-e660-4723-b489-32a78d4b53fc",
+        "name": "Gaganyaan Abort Test Booster | TV-D2",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2026-11-24T19:56:56Z",
+        "provider": "Indian Space Research Organization",
+        "rocket": "Gaganyaan Abort Test Booster",
+        "pad": "Satish Dhawan Space Centre First Launch Pad",
+        "location": "Satish Dhawan Space Centre, India",
+        "europe": false,
+        "mission": "The second inflight abort test of the Gaganyaan program.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/05864985-e660-4723-b489-32a78d4b53fc/"
+      },
+      {
+        "id": "06201706-da6b-467e-83b2-ef2ff8596e05",
+        "name": "Vulcan | USSF-23",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2026-11-24T19:59:34Z",
+        "provider": "United Launch Alliance",
+        "rocket": "Vulcan",
+        "pad": "Space Launch Complex 41",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "Classified payload for the US Space Force.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/06201706-da6b-467e-83b2-ef2ff8596e05/?format=json"
+      },
+      {
+        "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
+        "name": "Falcon 9 Block 5 | SDA Tranche 2 Tracking Layer A",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2026-11-30T18:32:37Z",
+        "provider": "SpaceX",
+        "rocket": "Falcon 9 Block 5",
+        "pad": "Unknown Pad",
+        "location": "Cape Canaveral SFS, FL, USA",
+        "europe": false,
+        "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
+      },
+      {
+        "id": "0a399395-31f6-424f-9718-4958f7d3867c",
+        "name": "Vulcan | USSF-114",
+        "net": "2027-12-31T00:00:00Z",
+        "precision": "Year",
+        "status": 2,
+        "status_name": "To Be Determined",
+        "window_start": "2027-12-31T00:00:00Z",
+        "window_end": "2027-12-31T00:00:00Z",
+        "updated": "2026-11-24T19:59:09Z",
+        "provider": "United Launch Alliance",
+        "rocket": "Vulcan",
+        "pad": "Space Launch Complex 3E",
+        "location": "Vandenberg SFB, CA, USA",
+        "europe": false,
+        "mission": "Classified payload for the US Space Force.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a399395-31f6-424f-9718-4958f7d3867c/?format=json"
       }
     ],
     "history": [
@@ -4558,7 +4558,7 @@
         "europe": false,
         "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/517a5db1-26e7-499c-9b1b-67a81d88e7bd/?format=json"
       },
       {
         "id": "82949491-5117-4e7c-8d48-10304d2868ca",
@@ -4577,7 +4577,7 @@
         "europe": true,
         "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/?format=json"
       },
       {
         "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -4748,7 +4748,7 @@
         "europe": false,
         "mission": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/04522dea-1450-48f5-bc9d-2d7f1e637f9b/?format=json"
       },
       {
         "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
@@ -4767,7 +4767,7 @@
         "europe": false,
         "mission": "2 satellites launched on ride-share to 530 km, 55° LEO:\r\n\r\n* Taijing-6 SAR Earth observation satellite\r\n* China Mobile 03 prototype LEO communications satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
       },
       {
         "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -4941,7 +4941,7 @@
         "europe": true,
         "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
       },
       {
         "id": "61ba04f7-64c4-443d-836c-151f83954e85",
