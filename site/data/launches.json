@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26T14:01:09.400705+00:00",
-  "last_attempt": "2026-12-26T14:01:09.400705+00:00",
+  "updated": "2026-12-26T14:31:19.969930+00:00",
+  "last_attempt": "2026-12-26T14:31:19.969930+00:00",
   "errors": [],
   "upcoming": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-26T20:00:00Z",
+      "net": "2026-12-26T20:07:45Z",
       "precision": "Second",
       "status": 1,
       "status_name": "Go for Launch",
       "window_start": "2026-12-26T19:18:00Z",
       "window_end": "2026-12-26T23:18:00Z",
-      "updated": "2026-12-25T20:56:31Z",
+      "updated": "2026-12-26T14:25:49Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -22,11 +22,11 @@
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
       "change": {
-        "previous_net": "2026-12-26T19:18:00Z",
-        "previous_precision": "Minute",
+        "previous_net": "2026-12-26T20:00:00Z",
+        "previous_precision": "Second",
         "previous_window_start": "2026-12-26T19:18:00Z",
         "previous_window_end": "2026-12-26T23:18:00Z",
-        "detected": "2026-12-25T21:01:03.450962+00:00"
+        "detected": "2026-12-26T14:31:19.969930+00:00"
       }
     },
     {
@@ -2680,13 +2680,13 @@
       {
         "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-        "net": "2026-12-26T20:00:00Z",
+        "net": "2026-12-26T20:07:45Z",
         "precision": "Second",
         "status": 1,
         "status_name": "Go for Launch",
         "window_start": "2026-12-26T19:18:00Z",
         "window_end": "2026-12-26T23:18:00Z",
-        "updated": "2026-12-25T20:56:31Z",
+        "updated": "2026-12-26T14:25:49Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 4E",
