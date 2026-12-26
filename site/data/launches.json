@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T11:01:02.872281+00:00",
-  "last_attempt": "2026-12-26T11:01:02.872281+00:00",
+  "updated": "2026-12-26T11:30:55.721667+00:00",
+  "last_attempt": "2026-12-26T11:30:55.721667+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -150,39 +150,13 @@
       "europe": false,
       "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
       "change": {
         "previous_net": "2026-12-28T01:48:00Z",
         "previous_precision": "Minute",
         "previous_window_start": "2026-12-28T01:48:00Z",
         "previous_window_end": "2026-12-28T05:48:00Z",
         "detected": "2026-12-24T17:01:15.207772+00:00"
-      }
-    },
-    {
-      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-      "net": "2026-12-31T00:00:00Z",
-      "precision": "Month",
-      "status": 2,
-      "status_name": "To Be Determined",
-      "window_start": "2026-12-31T00:00:00Z",
-      "window_end": "2026-12-31T00:00:00Z",
-      "updated": "2026-12-23T14:23:28Z",
-      "provider": "Russian Space Forces",
-      "rocket": "Soyuz 2.1b Fregat",
-      "pad": "Unknown Pad",
-      "location": "Plesetsk Cosmodrome, Russian Federation",
-      "europe": true,
-      "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
-      "change": {
-        "previous_net": "2026-12-22T21:00:00Z",
-        "previous_precision": "Day",
-        "previous_window_start": "2026-12-22T21:00:00Z",
-        "previous_window_end": "2026-12-23T09:00:00Z",
-        "detected": "2026-12-23T14:31:00.135080+00:00"
       }
     },
     {
@@ -202,7 +176,7 @@
       "europe": false,
       "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
       "change": {
         "previous_net": "2026-12-30T18:21:00Z",
         "previous_precision": "Minute",
@@ -382,7 +356,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/?format=json"
     },
     {
       "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
@@ -401,7 +375,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/?format=json"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -420,7 +394,7 @@
       "europe": false,
       "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json",
       "change": {
         "previous_net": "2027-01-03T08:50:00Z",
         "previous_precision": "Minute",
@@ -446,7 +420,7 @@
       "europe": false,
       "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/?format=json"
     },
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -465,7 +439,7 @@
       "europe": false,
       "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json"
     },
     {
       "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
@@ -987,7 +961,7 @@
       "europe": false,
       "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
     },
     {
       "id": "cedcc397-f2c2-439f-9bed-b983669fc205",
@@ -1025,7 +999,7 @@
       "europe": false,
       "mission": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Year",
@@ -1051,7 +1025,7 @@
       "europe": false,
       "mission": "First uncrewed orbital test flight of the Gaganyaan capsule.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/?format=json"
     },
     {
       "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
@@ -1070,7 +1044,7 @@
       "europe": true,
       "mission": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json"
     },
     {
       "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -1115,7 +1089,7 @@
       "europe": false,
       "mission": "The Total and Spectral Solar Irradiance Sensor 2 (TSIS-2) is a satellite designed by NASA to measure the Sun's energy input to Earth. TSIS-2 comprises two instruments, the Total Irradiance Monitor (TIM), and the spectral Irradiance Monitor (SIM). TIM measures total brightness and SIM measures spectral irradiance over a wavelength range that includes 96% of the energy in the solar spectrum. Both instruments are similar to those used for the TSIS-1 mission onboard the International Space Station.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/?format=json"
     },
     {
       "id": "f0460950-3cb6-4889-8cbe-707f063d0565",
@@ -1134,7 +1108,7 @@
       "europe": false,
       "mission": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/?format=json"
     },
     {
       "id": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5",
@@ -1172,7 +1146,7 @@
       "europe": false,
       "mission": "Korean Multi-purpose Satellite 6 (KOMPSAT-6) is the sixth South Korean Earth observation satellite of the KOMPSAT series. It is equipped with a synthetic aperture radar with a ground resolution between 0.5 and 20 meters.\r\n\r\nPLATiNO 1 is an experimental X-band SAR earth observation satellite project by the Italian Space Agency (ASI), with a radar payload from Thales Alenia Space Italia. The X-band SAR will first operate in passive mode at 619 km altitude, then in active mode after the satellites moves lower to a 410 km orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/?format=json"
     },
     {
       "id": "d89815f1-7cc8-4dad-b3c4-5db80a9f4c01",
@@ -1229,7 +1203,7 @@
       "europe": false,
       "mission": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats w",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/?format=json"
     },
     {
       "id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
@@ -1324,7 +1298,7 @@
       "europe": false,
       "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
     },
     {
       "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
@@ -1388,7 +1362,7 @@
       "europe": true,
       "mission": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
     },
     {
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -1433,7 +1407,7 @@
       "europe": false,
       "mission": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
     },
     {
       "id": "63b7d43c-2711-4191-aa1e-344f9339ff34",
@@ -1452,7 +1426,7 @@
       "europe": false,
       "mission": "The Electro-Optical/Infrared Weather System (EWS) Operational Demonstration-1 (OD-1) is a weather satellite for the United States Space Force. It is a prototype satellite made by General Atomics that will be place in LEO for a three-year demonstration mission of new EO/IR sensor technologies to various US military branches, and to act as a stop-gap for Defense Department needs for weather data.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/?format=json"
     },
     {
       "id": "6b89cfc8-8880-4b5b-856c-0e547d45b639",
@@ -1471,7 +1445,7 @@
       "europe": true,
       "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
     },
     {
       "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
@@ -1490,7 +1464,7 @@
       "europe": false,
       "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
     },
     {
       "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -1509,7 +1483,7 @@
       "europe": false,
       "mission": "Innospace's first in-house test satellite, 'InnoSat-0', will test various technologies for future development of satellites by Innospace themselves. The satellite will be deployed using Korean company SpaceBey’s specialized deployer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/?format=json"
     },
     {
       "id": "7e8171b8-5c83-4cac-85a3-fe83f276034c",
@@ -1547,7 +1521,7 @@
       "europe": false,
       "mission": "Artemis III is the second crew mission as part of the Artemis program. Artemis III will send a crew of 4 on a Low Earth Orbit mission, with the Orion rendezvous and dock with one or both commercial lunar landers in development by SpaceX and Blue Origin, performing in-space tests of the docked vehicles, integrated checkout of life support, communications, and propulsion systems, as well as tests of the new Extravehicular Activity (xEVA) suits.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/?format=json"
     },
     {
       "id": "846775f9-6a84-4a63-9077-660feffa4dab",
@@ -1566,7 +1540,7 @@
       "europe": false,
       "mission": "CSG-4 is an Earth observation satellite for the Italian Space Agency, part of a reconnaissance constellation using synthetic aperture radars operating in the X-band.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/?format=json"
     },
     {
       "id": "870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7",
@@ -1623,7 +1597,7 @@
       "europe": false,
       "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
     },
     {
       "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
@@ -1642,7 +1616,7 @@
       "europe": false,
       "mission": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/?format=json"
     },
     {
       "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
@@ -1661,7 +1635,7 @@
       "europe": false,
       "mission": "First flight of the Miura 5 launch vehicle.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/?format=json"
     },
     {
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
@@ -1706,7 +1680,7 @@
       "europe": false,
       "mission": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats w",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b40f5810-e8b6-4f2c-8686-8bde7ab950a1/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b40f5810-e8b6-4f2c-8686-8bde7ab950a1/?format=json"
     },
     {
       "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
@@ -1770,7 +1744,7 @@
       "europe": false,
       "mission": "Classified payload for the US National Reconnaissance Office",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/?format=json"
     },
     {
       "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
@@ -1808,7 +1782,7 @@
       "europe": false,
       "mission": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/?format=json"
     },
     {
       "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -1967,7 +1941,7 @@
       "europe": false,
       "mission": "The Engineering Test Satellite 9 (ETS-9) is a JAXA project aimed to develop an advanced satellite bus, or common model, for various high-throughput satellites (HTS) for communications. \r\n\r\nThe new satellite bus by Mitsubishi Electric will focus specifically on advanced communication needs:\r\n- Up to 25kW of power to support HTS communications\r\n- Light mass, all-electric bus system achieved with 6kW high-power Hall thrusters (Japan-made).\r\n- High-power Hall thrusters significantly shorten delivery of orbiting satellite compared to other manufacturer’s 4.5kW-class electric-propulsion bus systems\r\n- The first Japanese geostationary satellite equi",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/?format=json"
     },
     {
       "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
@@ -2043,7 +2017,7 @@
       "europe": false,
       "mission": "Sentinel CO2M-A carries a near-infrared and shortwave-infrared spectrometer to measure atmospheric carbon dioxide produced by human activity, providing the EU with a unique and independent source of information, to assess the effectiveness of policy measures, and to track their impact towards decarbonizing Europe and meeting national emission reduction targets.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/?format=json"
     },
     {
       "id": "2b33643b-681b-4616-96a2-f1e986e03615",
@@ -2164,10 +2138,36 @@
       "europe": true,
       "mission": "Maiden flight of Orbex's Prime rocket.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/?format=json"
     }
   ],
   "previous": [
+    {
+      "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+      "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+      "net": "2026-12-26T05:30:00Z",
+      "precision": "Hour",
+      "status": 3,
+      "status_name": "Launch Successful",
+      "window_start": "2026-12-25T21:00:00Z",
+      "window_end": "2026-12-26T09:00:00Z",
+      "updated": "2026-12-26T11:26:51Z",
+      "provider": "Russian Space Forces",
+      "rocket": "Soyuz 2.1b Fregat",
+      "pad": "43/4 (43R)",
+      "location": "Plesetsk Cosmodrome, Russian Federation",
+      "europe": true,
+      "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/",
+      "change": {
+        "previous_net": "2026-12-31T00:00:00Z",
+        "previous_precision": "Month",
+        "previous_window_start": "2026-12-31T00:00:00Z",
+        "previous_window_end": "2026-12-31T00:00:00Z",
+        "detected": "2026-12-26T11:30:55.721667+00:00"
+      }
+    },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
       "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -2647,29 +2647,29 @@
       "mission": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/"
-    },
-    {
-      "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-      "name": "Falcon 9 Block 5 | CHORUS",
-      "net": "2026-12-04T12:55:00Z",
-      "precision": "Minute",
-      "status": 3,
-      "status_name": "Launch Successful",
-      "window_start": "2026-12-04T12:55:00Z",
-      "window_end": "2026-12-04T13:24:00Z",
-      "updated": "2026-12-13T20:23:37Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 40",
-      "location": "Cape Canaveral SFS, FL, USA",
-      "europe": false,
-      "mission": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath d",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/"
     }
   ],
   "snapshots": {
     "world": [
+      {
+        "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+        "net": "2026-12-26T05:30:00Z",
+        "precision": "Hour",
+        "status": 3,
+        "status_name": "Launch Successful",
+        "window_start": "2026-12-25T21:00:00Z",
+        "window_end": "2026-12-26T09:00:00Z",
+        "updated": "2026-12-26T11:26:51Z",
+        "provider": "Russian Space Forces",
+        "rocket": "Soyuz 2.1b Fregat",
+        "pad": "43/4 (43R)",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "europe": true,
+        "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+      },
       {
         "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
         "name": "Long March 4B | Unknown Payload",
@@ -2782,26 +2782,7 @@
         "europe": false,
         "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
-      },
-      {
-        "id": "82949491-5117-4e7c-8d48-10304d2868ca",
-        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-        "net": "2026-12-31T00:00:00Z",
-        "precision": "Month",
-        "status": 2,
-        "status_name": "To Be Determined",
-        "window_start": "2026-12-31T00:00:00Z",
-        "window_end": "2026-12-31T00:00:00Z",
-        "updated": "2026-12-23T14:23:28Z",
-        "provider": "Russian Space Forces",
-        "rocket": "Soyuz 2.1b Fregat",
-        "pad": "Unknown Pad",
-        "location": "Plesetsk Cosmodrome, Russian Federation",
-        "europe": true,
-        "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
       },
       {
         "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -2820,7 +2801,7 @@
         "europe": false,
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
       },
       {
         "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -2972,7 +2953,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5276b922-e440-466b-9b19-5851a2d67e75/?format=json"
       },
       {
         "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
@@ -2991,7 +2972,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/542a51bb-2351-48b9-98c5-9db130fb4c29/?format=json"
       },
       {
         "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -3010,7 +2991,7 @@
         "europe": false,
         "mission": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/?format=json"
       },
       {
         "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
@@ -3029,7 +3010,7 @@
         "europe": false,
         "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/?format=json"
       },
       {
         "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -3048,7 +3029,7 @@
         "europe": false,
         "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/?format=json"
       },
       {
         "id": "d3bd7fb2-fac6-49fc-ae52-cee07d2fde67",
@@ -3542,7 +3523,7 @@
         "europe": false,
         "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c73425e7-d668-4b80-b123-39cff09b31d7/?format=json"
       },
       {
         "id": "cedcc397-f2c2-439f-9bed-b983669fc205",
@@ -3580,7 +3561,7 @@
         "europe": false,
         "mission": "Second launch of Skyroot Aerospace's Vikram-I launch vehicle. \r\n\r\n2 payloads will be launched on board:\r\n- HEX20 (India)'s NILA III satellite (4U cubesat), which will test OhmSpace (Italy)'s high-temperature resistojet/3D-printed electric propulsion system for high-thrust orbital manoeuvres\r\n- Skyroot's own SCOPE satellite (4U cubesat)\r\n\r\nExolaunch of Germany will provide the cubesat deployer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/cf2647a7-e99a-4cbe-acab-a206a2f2fc3a/?format=json"
       },
       {
         "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
@@ -3599,7 +3580,7 @@
         "europe": false,
         "mission": "First uncrewed orbital test flight of the Gaganyaan capsule.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/dfac5ab7-7017-454f-b6cf-eeed277a97b5/?format=json"
       },
       {
         "id": "dff42a2e-f047-48d7-b260-3888d3a4fe33",
@@ -3618,7 +3599,7 @@
         "europe": true,
         "mission": "Third test flight of the Isar Spectrum launch vehicle. This launch will carry various satellites including R-Space’s AT-Astra/IOD-01, which will perform in-orbit demonstrations for ENPULSION, SUNBOOSTER GmbH, and Synopsis Planet.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/dff42a2e-f047-48d7-b260-3888d3a4fe33/?format=json"
       },
       {
         "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -3656,7 +3637,7 @@
         "europe": false,
         "mission": "The Total and Spectral Solar Irradiance Sensor 2 (TSIS-2) is a satellite designed by NASA to measure the Sun's energy input to Earth. TSIS-2 comprises two instruments, the Total Irradiance Monitor (TIM), and the spectral Irradiance Monitor (SIM). TIM measures total brightness and SIM measures spectral irradiance over a wavelength range that includes 96% of the energy in the solar spectrum. Both instruments are similar to those used for the TSIS-1 mission onboard the International Space Station.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/?format=json"
       },
       {
         "id": "f0460950-3cb6-4889-8cbe-707f063d0565",
@@ -3675,7 +3656,7 @@
         "europe": false,
         "mission": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/f0460950-3cb6-4889-8cbe-707f063d0565/?format=json"
       },
       {
         "id": "0d7dd3ae-0750-49be-a6ef-db40fd6ec5a5",
@@ -3713,7 +3694,7 @@
         "europe": false,
         "mission": "Korean Multi-purpose Satellite 6 (KOMPSAT-6) is the sixth South Korean Earth observation satellite of the KOMPSAT series. It is equipped with a synthetic aperture radar with a ground resolution between 0.5 and 20 meters.\r\n\r\nPLATiNO 1 is an experimental X-band SAR earth observation satellite project by the Italian Space Agency (ASI), with a radar payload from Thales Alenia Space Italia. The X-band SAR will first operate in passive mode at 619 km altitude, then in active mode after the satellites moves lower to a 410 km orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/91f5f940-da5a-44de-a10a-b44c59066285/?format=json"
       },
       {
         "id": "d89815f1-7cc8-4dad-b3c4-5db80a9f4c01",
@@ -3770,7 +3751,7 @@
         "europe": false,
         "mission": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats w",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/00e88b18-f8d1-4dbc-84e1-5e5067fdf0c6/?format=json"
       },
       {
         "id": "02e34864-4363-4056-b884-9d4a7a9cd5e8",
@@ -3865,7 +3846,7 @@
         "europe": false,
         "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
       },
       {
         "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
@@ -3922,7 +3903,7 @@
         "europe": true,
         "mission": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
       },
       {
         "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -3960,7 +3941,7 @@
         "europe": false,
         "mission": "The Blue Moon HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a modified Blue Moon Mark 1 vehicle equipped with a docking mechanism, a crew cabin and environmental control systems on board. This Blue Moon HLS will launch before the Artemis III Orion has launched into LEO aboard SLS. Once docked, Orion and Blue Moon will spend about two days docked together for tests and technology demonstrations, with the Artemis III crew scheduled to enter the lander.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/48a578ae-7a03-4597-9348-6ec95b4c01d3/?format=json"
       },
       {
         "id": "63b7d43c-2711-4191-aa1e-344f9339ff34",
@@ -3979,7 +3960,7 @@
         "europe": false,
         "mission": "The Electro-Optical/Infrared Weather System (EWS) Operational Demonstration-1 (OD-1) is a weather satellite for the United States Space Force. It is a prototype satellite made by General Atomics that will be place in LEO for a three-year demonstration mission of new EO/IR sensor technologies to various US military branches, and to act as a stop-gap for Defense Department needs for weather data.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/?format=json"
       },
       {
         "id": "6b89cfc8-8880-4b5b-856c-0e547d45b639",
@@ -3998,7 +3979,7 @@
         "europe": true,
         "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
       },
       {
         "id": "6ef4751b-ac96-450c-8072-ac1ef368d2ec",
@@ -4017,7 +3998,7 @@
         "europe": false,
         "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
       },
       {
         "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -4036,7 +4017,7 @@
         "europe": false,
         "mission": "Innospace's first in-house test satellite, 'InnoSat-0', will test various technologies for future development of satellites by Innospace themselves. The satellite will be deployed using Korean company SpaceBey’s specialized deployer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/7c891a0b-7194-4425-8cfd-2e8c75af2924/?format=json"
       },
       {
         "id": "7e8171b8-5c83-4cac-85a3-fe83f276034c",
@@ -4074,7 +4055,7 @@
         "europe": false,
         "mission": "Artemis III is the second crew mission as part of the Artemis program. Artemis III will send a crew of 4 on a Low Earth Orbit mission, with the Orion rendezvous and dock with one or both commercial lunar landers in development by SpaceX and Blue Origin, performing in-space tests of the docked vehicles, integrated checkout of life support, communications, and propulsion systems, as well as tests of the new Extravehicular Activity (xEVA) suits.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/8034d81b-af96-460c-a7b7-5c8e7f1a1d86/?format=json"
       },
       {
         "id": "846775f9-6a84-4a63-9077-660feffa4dab",
@@ -4093,7 +4074,7 @@
         "europe": false,
         "mission": "CSG-4 is an Earth observation satellite for the Italian Space Agency, part of a reconnaissance constellation using synthetic aperture radars operating in the X-band.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/846775f9-6a84-4a63-9077-660feffa4dab/?format=json"
       },
       {
         "id": "870f6e2b-c440-48c2-9f5a-4b9b9fbc4dd7",
@@ -4150,7 +4131,7 @@
         "europe": false,
         "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
       },
       {
         "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
@@ -4169,7 +4150,7 @@
         "europe": false,
         "mission": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/?format=json"
       },
       {
         "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
@@ -4188,7 +4169,7 @@
         "europe": false,
         "mission": "First flight of the Miura 5 launch vehicle.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a8c191e1-b231-4b2e-aefd-5e8ad55c7a82/?format=json"
       },
       {
         "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
@@ -4226,7 +4207,7 @@
         "europe": false,
         "mission": "The PoISIR (Polarized Submillimeter Ice-cloud Radiometer) mission will help provide a better understanding of ice clouds that form at high altitudes throughout tropical and subtropical regions.\r\n\r\nConsisting of two small satellites, both of PoISIR’s 16U CubeSats have a scientific instrument designed to measure a specific spectrum of electromagnetic radiation, which will determine how the amount of ice in tropical clouds rises and falls during the day, as well as how the ice changes connect to larger storms. The instruments also will help determine how ice clouds affect sunlight and heat radiation throughout the day. \r\n\r\nThe pair of CubeSats w",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/b40f5810-e8b6-4f2c-8686-8bde7ab950a1/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/b40f5810-e8b6-4f2c-8686-8bde7ab950a1/?format=json"
       },
       {
         "id": "b97ec300-56b8-49b1-9a17-43b06bcae6f1",
@@ -4283,7 +4264,7 @@
         "europe": false,
         "mission": "Classified payload for the US National Reconnaissance Office",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/?format=json"
       },
       {
         "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
@@ -4321,7 +4302,7 @@
         "europe": false,
         "mission": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/?format=json"
       },
       {
         "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -4473,7 +4454,7 @@
         "europe": false,
         "mission": "The Engineering Test Satellite 9 (ETS-9) is a JAXA project aimed to develop an advanced satellite bus, or common model, for various high-throughput satellites (HTS) for communications. \r\n\r\nThe new satellite bus by Mitsubishi Electric will focus specifically on advanced communication needs:\r\n- Up to 25kW of power to support HTS communications\r\n- Light mass, all-electric bus system achieved with 6kW high-power Hall thrusters (Japan-made).\r\n- High-power Hall thrusters significantly shorten delivery of orbiting satellite compared to other manufacturer’s 4.5kW-class electric-propulsion bus systems\r\n- The first Japanese geostationary satellite equi",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/ac02da00-6e8b-45a0-b829-09d614891e6a/?format=json"
       },
       {
         "id": "ce1317de-ec94-4479-9b28-38ebf11f13ae",
@@ -4549,7 +4530,7 @@
         "europe": false,
         "mission": "Sentinel CO2M-A carries a near-infrared and shortwave-infrared spectrometer to measure atmospheric carbon dioxide produced by human activity, providing the EU with a unique and independent source of information, to assess the effectiveness of policy measures, and to track their impact towards decarbonizing Europe and meeting national emission reduction targets.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee/?format=json"
       },
       {
         "id": "2b33643b-681b-4616-96a2-f1e986e03615",
@@ -4572,6 +4553,25 @@
       }
     ],
     "history": [
+      {
+        "id": "82949491-5117-4e7c-8d48-10304d2868ca",
+        "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
+        "net": "2026-12-26T05:30:00Z",
+        "precision": "Hour",
+        "status": 3,
+        "status_name": "Launch Successful",
+        "window_start": "2026-12-25T21:00:00Z",
+        "window_end": "2026-12-26T09:00:00Z",
+        "updated": "2026-12-26T11:26:51Z",
+        "provider": "Russian Space Forces",
+        "rocket": "Soyuz 2.1b Fregat",
+        "pad": "43/4 (43R)",
+        "location": "Plesetsk Cosmodrome, Russian Federation",
+        "europe": true,
+        "mission": "Note: Payload identity highly uncertain and is based on launch drop zone locations, TBC.\r\n\r\nThe Tundra or EKS (meaning Unified Space System) series of satellites is the next generation of Russian early warning satellites.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82949491-5117-4e7c-8d48-10304d2868ca/"
+      },
       {
         "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
         "name": "Long March 2C | Yaogan 51-01 to 03",
@@ -4932,25 +4932,6 @@
         "mission": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/"
-      },
-      {
-        "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-        "name": "Falcon 9 Block 5 | CHORUS",
-        "net": "2026-12-04T12:55:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-04T12:55:00Z",
-        "window_end": "2026-12-04T13:24:00Z",
-        "updated": "2026-12-13T20:23:37Z",
-        "provider": "SpaceX",
-        "rocket": "Falcon 9 Block 5",
-        "pad": "Space Launch Complex 40",
-        "location": "Cape Canaveral SFS, FL, USA",
-        "europe": false,
-        "mission": "CHORUS is MDA's next generation Earth observation constellation, consisting of 2 radar satellites (C-band SAR and X-band SAR), in a 53.5 degree 600 km altitude LEO, with the X-band trailing the C-band by 60 minutes. A collaborative multi-sensor constellation, CHORUS will bring together diverse and unique imagery and data sources and provide a new level of near real-time insight and innovative Earth observation services. Operating in a unique mid-inclination orbit, CHORUS will be able to image day or night, regardless of weather conditions, with daily access of up to 95% of the coverage area. From an industry-leading 700km-wide imaging swath d",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/8bf5f61e-a7e1-41e6-aede-7b87e4beebab/"
       }
     ],
     "Andoya": [],
@@ -4972,7 +4953,7 @@
         "europe": true,
         "mission": "Test flight of HyImpulse's SR75 sounding rocket.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6b89cfc8-8880-4b5b-856c-0e547d45b639/?format=json"
       },
       {
         "id": "61ba04f7-64c4-443d-836c-151f83954e85",
@@ -5048,7 +5029,7 @@
         "europe": true,
         "mission": "Maiden flight of Orbex's Prime rocket.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/1b11f81e-cdbf-49aa-a7ce-aa79f609046c/?format=json"
       }
     ],
     "Esrange": [
