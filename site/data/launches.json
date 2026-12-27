@@ -1,34 +1,8 @@
 {
-  "updated": "2026-12-27T00:30:58.687252+00:00",
-  "last_attempt": "2026-12-27T00:30:58.687252+00:00",
+  "updated": "2026-12-27T01:01:07.885321+00:00",
+  "last_attempt": "2026-12-27T01:01:07.885321+00:00",
   "errors": [],
   "upcoming": [
-    {
-      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-      "net": "2026-12-27T00:50:00Z",
-      "precision": "Hour",
-      "status": 1,
-      "status_name": "Go for Launch",
-      "window_start": "2026-12-27T00:41:00Z",
-      "window_end": "2026-12-27T01:02:00Z",
-      "updated": "2026-12-22T05:14:11Z",
-      "provider": "China Rocket Co. Ltd.",
-      "rocket": "Smart Dragon 3",
-      "pad": "Haiyang offshore launch location",
-      "location": "Haiyang Oriental Spaceport",
-      "europe": false,
-      "mission": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
-      "change": {
-        "previous_net": "2026-12-27T00:00:00Z",
-        "previous_precision": "Hour",
-        "previous_window_start": "2026-12-27T00:00:00Z",
-        "previous_window_end": "2026-12-27T04:00:00Z",
-        "detected": "2026-12-22T05:31:16.113813+00:00"
-      }
-    },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
       "name": "Electron | BlackSky Gen-3 7",
@@ -1063,7 +1037,7 @@
       "europe": false,
       "mission": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within 90 days. The 3rd satellite will be launched directly into a geostationary transfer orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
     },
     {
       "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
@@ -1381,7 +1355,7 @@
       "europe": false,
       "mission": "KOMPSAT-7 and 7A are the follow-up satellites of KOMPSAT-3A, whose mission is to provide high-resolution satellite images to satisfy South-Korea's governmental and institutional needs.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json"
     },
     {
       "id": "a2234679-5efe-4a00-9aff-cf82dbac22b0",
@@ -1502,7 +1476,7 @@
       "europe": false,
       "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
     },
     {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -1604,7 +1578,7 @@
       "europe": false,
       "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -1630,7 +1604,7 @@
       "europe": false,
       "mission": "36th commercial resupply services mission to the International Space Station operated by SpaceX. The flight will be conducted under the second Commercial Resupply Services contract with NASA.\r\n\r\nCargo Dragon 2 brings supplies and payloads, including critical materials to directly support science and research investigations that occur onboard the orbiting laboratory.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/?format=json"
     },
     {
       "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
@@ -1858,7 +1832,7 @@
       "europe": false,
       "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
     },
     {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -1896,7 +1870,7 @@
       "europe": false,
       "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
     },
     {
       "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -1953,7 +1927,7 @@
       "europe": false,
       "mission": "Classified payload for the US Space Force.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/06201706-da6b-467e-83b2-ef2ff8596e05/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/06201706-da6b-467e-83b2-ef2ff8596e05/"
     },
     {
       "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
@@ -1972,7 +1946,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
     },
     {
       "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -2097,6 +2071,32 @@
     }
   ],
   "previous": [
+    {
+      "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07",
+      "net": "2026-12-27T00:51:00Z",
+      "precision": "Minute",
+      "status": 6,
+      "status_name": "Launch in Flight",
+      "window_start": "2026-12-27T00:41:00Z",
+      "window_end": "2026-12-27T01:02:00Z",
+      "updated": "2026-12-27T00:56:06Z",
+      "provider": "China Rocket Co. Ltd.",
+      "rocket": "Smart Dragon 3",
+      "pad": "Haiyang offshore launch location",
+      "location": "Haiyang Oriental Spaceport",
+      "europe": false,
+      "mission": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+      "videos": [],
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
+      "change": {
+        "previous_net": "2026-12-27T00:50:00Z",
+        "previous_precision": "Hour",
+        "previous_window_start": "2026-12-27T00:41:00Z",
+        "previous_window_end": "2026-12-27T01:02:00Z",
+        "detected": "2026-12-27T01:01:07.885321+00:00"
+      }
+    },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -2504,7 +2504,7 @@
       "europe": false,
       "mission": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json",
       "change": {
         "previous_net": "2026-12-14T00:11:00Z",
         "previous_precision": "Minute",
@@ -2530,7 +2530,7 @@
       "europe": false,
       "mission": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json",
       "change": {
         "previous_net": "2026-12-11T14:00:00Z",
         "previous_precision": "Minute",
@@ -2589,32 +2589,6 @@
         "previous_window_start": "2026-12-11T03:03:00Z",
         "previous_window_end": "2026-12-11T03:31:00Z",
         "detected": "2026-12-11T04:01:01.334404+00:00"
-      }
-    },
-    {
-      "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-      "name": "Long March 4B | Yaogan 56-22 to 27",
-      "net": "2026-12-09T23:27:00Z",
-      "precision": "Minute",
-      "status": 3,
-      "status_name": "Launch Successful",
-      "window_start": "2026-12-09T23:19:00Z",
-      "window_end": "2026-12-09T23:41:00Z",
-      "updated": "2026-12-11T12:08:11Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 4B",
-      "pad": "Launch Area 94 (SLS-2 / 603)",
-      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "europe": false,
-      "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-      "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/",
-      "change": {
-        "previous_net": "2026-12-09T23:25:00Z",
-        "previous_precision": "Hour",
-        "previous_window_start": "2026-12-09T23:19:00Z",
-        "previous_window_end": "2026-12-09T23:41:00Z",
-        "detected": "2026-12-10T00:30:49.049121+00:00"
       }
     }
   ],
@@ -2679,14 +2653,14 @@
       },
       {
         "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-        "name": "Smart Dragon 3 | Geely Constellation Group 07?",
-        "net": "2026-12-27T00:50:00Z",
-        "precision": "Hour",
-        "status": 1,
-        "status_name": "Go for Launch",
+        "name": "Smart Dragon 3 | Geely Constellation Group 07",
+        "net": "2026-12-27T00:51:00Z",
+        "precision": "Minute",
+        "status": 6,
+        "status_name": "Launch in Flight",
         "window_start": "2026-12-27T00:41:00Z",
         "window_end": "2026-12-27T01:02:00Z",
-        "updated": "2026-12-22T05:14:11Z",
+        "updated": "2026-12-27T00:56:06Z",
         "provider": "China Rocket Co. Ltd.",
         "rocket": "Smart Dragon 3",
         "pad": "Haiyang offshore launch location",
@@ -3625,7 +3599,7 @@
         "europe": false,
         "mission": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within 90 days. The 3rd satellite will be launched directly into a geostationary transfer orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
       },
       {
         "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
@@ -3929,7 +3903,7 @@
         "europe": false,
         "mission": "KOMPSAT-7 and 7A are the follow-up satellites of KOMPSAT-3A, whose mission is to provide high-resolution satellite images to satisfy South-Korea's governmental and institutional needs.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/9642cfef-4687-495a-af2e-2ac81fa1e12a/?format=json"
       },
       {
         "id": "a2234679-5efe-4a00-9aff-cf82dbac22b0",
@@ -4043,7 +4017,7 @@
         "europe": false,
         "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
       },
       {
         "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -4138,7 +4112,7 @@
         "europe": false,
         "mission": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global indications, warning, tracking, and targeting of advanced missile threats, including hypersonic missile systems.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/dca8749f-1552-485a-8061-f1ad79055b8d/"
       },
       {
         "id": "e30e5e42-5612-4352-a99c-3168b75160e0",
@@ -4157,7 +4131,7 @@
         "europe": false,
         "mission": "36th commercial resupply services mission to the International Space Station operated by SpaceX. The flight will be conducted under the second Commercial Resupply Services contract with NASA.\r\n\r\nCargo Dragon 2 brings supplies and payloads, including critical materials to directly support science and research investigations that occur onboard the orbiting laboratory.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/e30e5e42-5612-4352-a99c-3168b75160e0/?format=json"
       },
       {
         "id": "fc1bd321-e502-4d0f-81f4-1926dece81c6",
@@ -4385,7 +4359,7 @@
         "europe": false,
         "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
       },
       {
         "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -4423,7 +4397,7 @@
         "europe": false,
         "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
       },
       {
         "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -4480,7 +4454,7 @@
         "europe": false,
         "mission": "Classified payload for the US Space Force.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/06201706-da6b-467e-83b2-ef2ff8596e05/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/06201706-da6b-467e-83b2-ef2ff8596e05/"
       },
       {
         "id": "0a07a23e-606a-4589-bf3e-c3e41bd4de51",
@@ -4499,7 +4473,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
       },
       {
         "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -4522,6 +4496,25 @@
       }
     ],
     "history": [
+      {
+        "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
+        "name": "Smart Dragon 3 | Geely Constellation Group 07",
+        "net": "2026-12-27T00:51:00Z",
+        "precision": "Minute",
+        "status": 6,
+        "status_name": "Launch in Flight",
+        "window_start": "2026-12-27T00:41:00Z",
+        "window_end": "2026-12-27T01:02:00Z",
+        "updated": "2026-12-27T00:56:06Z",
+        "provider": "China Rocket Co. Ltd.",
+        "rocket": "Smart Dragon 3",
+        "pad": "Haiyang offshore launch location",
+        "location": "Haiyang Oriental Spaceport",
+        "europe": false,
+        "mission": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
+        "videos": [],
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
+      },
       {
         "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
         "name": "Falcon 9 Block 5 | Starlink Group 15-21",
@@ -4824,7 +4817,7 @@
         "europe": false,
         "mission": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json"
       },
       {
         "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -4843,7 +4836,7 @@
         "europe": false,
         "mission": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/?format=json"
       },
       {
         "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
@@ -4882,25 +4875,6 @@
         "mission": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/"
-      },
-      {
-        "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
-        "name": "Long March 4B | Yaogan 56-22 to 27",
-        "net": "2026-12-09T23:27:00Z",
-        "precision": "Minute",
-        "status": 3,
-        "status_name": "Launch Successful",
-        "window_start": "2026-12-09T23:19:00Z",
-        "window_end": "2026-12-09T23:41:00Z",
-        "updated": "2026-12-11T12:08:11Z",
-        "provider": "China Aerospace Science and Technology Corporation",
-        "rocket": "Long March 4B",
-        "pad": "Launch Area 94 (SLS-2 / 603)",
-        "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-        "europe": false,
-        "mission": "6 Chinese military “remote sensing” satellite of unknown purposes.",
-        "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/269aaac7-1875-4fd8-88df-dadfdea16c50/"
       }
     ],
     "Andoya": [],
