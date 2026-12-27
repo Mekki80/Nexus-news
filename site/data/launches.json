@@ -1,7 +1,10 @@
 {
-  "updated": "2026-12-27T15:01:16.947079+00:00",
-  "last_attempt": "2026-12-27T15:01:16.947079+00:00",
-  "errors": [],
+  "updated": "2026-12-27T15:31:00.279111+00:00",
+  "last_attempt": "2026-12-27T15:31:00.279111+00:00",
+  "errors": [
+    "history: TimeoutError",
+    "Andoya: TimeoutError"
+  ],
   "upcoming": [
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -1806,7 +1809,7 @@
       "europe": false,
       "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
     },
     {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -1844,7 +1847,7 @@
       "europe": false,
       "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
     },
     {
       "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -1863,7 +1866,7 @@
       "europe": false,
       "mission": "Greek geostationary communications satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/"
     },
     {
       "id": "05864985-e660-4723-b489-32a78d4b53fc",
@@ -1977,7 +1980,7 @@
       "europe": false,
       "mission": "High-resolution optical Earth observation satellite.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/"
     },
     {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
@@ -2053,7 +2056,7 @@
       "europe": true,
       "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -2085,20 +2088,20 @@
   "previous": [
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
+      "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
       "net": "2026-12-27T13:56:00Z",
       "precision": "Minute",
-      "status": 6,
-      "status_name": "Launch in Flight",
+      "status": 3,
+      "status_name": "Launch Successful",
       "window_start": "2026-12-27T12:15:00Z",
       "window_end": "2026-12-27T15:00:00Z",
-      "updated": "2026-12-27T14:02:21Z",
+      "updated": "2026-12-27T15:29:28Z",
       "provider": "Rocket Lab",
       "rocket": "Electron",
-      "pad": "Unknown Pad",
+      "pad": "Rocket Lab Launch Complex 1A",
       "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
       "europe": false,
-      "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+      "mission": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "videos": [],
       "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "change": {
@@ -2646,20 +2649,20 @@
       },
       {
         "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-        "name": "Electron | BlackSky Gen-3 7",
+        "name": "Electron | The Fast And The Curious (BlackSky Gen-3 7)",
         "net": "2026-12-27T13:56:00Z",
         "precision": "Minute",
-        "status": 6,
-        "status_name": "Launch in Flight",
+        "status": 3,
+        "status_name": "Launch Successful",
         "window_start": "2026-12-27T12:15:00Z",
         "window_end": "2026-12-27T15:00:00Z",
-        "updated": "2026-12-27T14:02:21Z",
+        "updated": "2026-12-27T15:29:28Z",
         "provider": "Rocket Lab",
         "rocket": "Electron",
-        "pad": "Unknown Pad",
+        "pad": "Rocket Lab Launch Complex 1A",
         "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
         "europe": false,
-        "mission": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+        "mission": "Note: Payload and customer identities were not publicly announced.\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "videos": [],
         "url": "https://ll.thespacedevs.com/2.3.0/launches/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
       },
@@ -4333,7 +4336,7 @@
         "europe": false,
         "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
       },
       {
         "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -4371,7 +4374,7 @@
         "europe": false,
         "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
       },
       {
         "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -4390,7 +4393,7 @@
         "europe": false,
         "mission": "Greek geostationary communications satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/"
       },
       {
         "id": "05864985-e660-4723-b489-32a78d4b53fc",
@@ -4504,7 +4507,7 @@
         "europe": false,
         "mission": "High-resolution optical Earth observation satellite.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/"
       }
     ],
     "history": [
@@ -5005,7 +5008,7 @@
         "europe": true,
         "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json"
       }
     ],
     "Santa Maria": []
