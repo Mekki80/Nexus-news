@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-27T10:01:10.039462+00:00",
-  "last_attempt": "2026-12-27T10:01:10.039462+00:00",
+  "updated": "2026-12-27T10:30:59.132606+00:00",
+  "last_attempt": "2026-12-27T10:30:59.132606+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "b73bc3d7fdf637b887b3",
+      "title": "U.S. Spacewalk 103 - NASA+ (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JT2g2Z28zUHJrQUlmRmVsaWRBWHNsYjZ2c05BMi0xblNwekM5X2x1LVFYXzdhNC1JYlpJVlJQQ1FHVEdITWtnV3FfUElTaGRHYkVtM1lXNENrZXVwQnRDZEp1aW1pbjg?oc=5",
+      "summary": "U.S. Spacewalk 103 NASA+ (.gov)",
+      "published": "2026-12-27T08:58:03+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
     {
       "image": null,
       "id": "a3e34103926e1c54c991",
@@ -33,6 +49,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "d537e9228b20c6289e3e",
+      "title": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVFFGcXVFNFpqVm1kRkxCcHg0NjhhdlZOUmIxRmwwNUFGM2cwZ0l2RUYzS0ZJNmhZVENneUZVLWwtc2lXUllkSXdpQzM4QVBncmExRHdXdzh5M2kza1JFeVlOUkduajlKaWdXZHJDY3NTT3ExVTZHNW1RT3VXcXNqZWtNVXE0QVpmMkQtNjFPSWozUjhrOFhJdEdSYXB6bm02UkhvM2xaMA?oc=5",
+      "summary": "General Staff: Russia has lost 1,707,751 troops in Ukraine since Feb. 24, 2022 The Kyiv Independent",
+      "published": "2026-12-27T07:31:19+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -97,7 +129,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "67a3aac24e4b15b04e18",
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaW8yZ3JyakJZa3c2MnRIc2pPWW1vWjZMUUM3WjVXdnN6YUFMRjVqRXNuRjloeHVaak8waGtHX2VqR2pjeUFLMVdJLW9iYXR3NnpWUV90b0U5S1ltVFVBTzIyYjZiUDNQVHNiYmZ2bkdEQ2ZOY0FwV1FIdFRKdGxPcG9ia0w3MTRxOTh2dmJkRTJDWlBKR2Uyd3JXVU5hcmJxYlp0dDZ3?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-27T05:05:00+00:00",
+          "fi_summary": null,
+          "summary": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall NASA Science (.gov)"
+        }
+      ],
+      "event_id": "67a3aac24e4b15b04e18"
+    },
+    {
+      "image": null,
+      "id": "67a3aac24e4b15b04e18",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaW8yZ3JyakJZa3c2MnRIc2pPWW1vWjZMUUM3WjVXdnN6YUFMRjVqRXNuRjloeHVaak8waGtHX2VqR2pjeUFLMVdJLW9iYXR3NnpWUV90b0U5S1ltVFVBTzIyYjZiUDNQVHNiYmZ2bkdEQ2ZOY0FwV1FIdFRKdGxPcG9ia0w3MTRxOTh2dmJkRTJDWlBKR2Uyd3JXVU5hcmJxYlp0dDZ3?oc=5",
+      "summary": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall NASA Science (.gov)",
+      "published": "2026-12-27T05:05:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "e04410d5b0f6b77e309a",
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-27T05:05:00+00:00",
+          "fi_summary": null,
+          "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]"
+        }
+      ],
+      "event_id": "67a3aac24e4b15b04e18"
     },
     {
       "image": null,
@@ -209,6 +283,22 @@
       "score": 70,
       "language": null,
       "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "7a24220a7813bbdc51fa",
+      "title": "NASA “Go” For US Spacewalk 103 to Replace Pump Module - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOExGR1VwMHAyVVFKN3ZkMWRHeVdpSEdDN1ZhZXZaLUF0TTBDYS10Rl9iMk5XWXQyMmRvVFlyWGh0Q3BHQVN5ZzNOWFE0cnBtQmtyNDhWTG1DS2I4clpjcDR3WmJ5TEVtUER1Y2lUbzFBZ1BmM3BKTU55ZmN4MTJfMFVRZVYwWnkza1RUcm9sNnVxTlMwYVQzSUYyUk9PeEtBSEpucGpn?oc=5",
+      "summary": "NASA “Go” For US Spacewalk 103 to Replace Pump Module NASA (.gov)",
+      "published": "2026-12-26T23:26:11+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -667,6 +757,22 @@
       "event_id": "3c68e06b7a59ff86bde3"
     },
     {
+      "image": null,
+      "id": "fb8423d1b1039b851051",
+      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+      "summary": "US warship spotted off Cuba as fears of military strike mount Reuters",
+      "published": "2026-12-26T13:18:25+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
       "id": "1a50a51f4c0107d9313b",
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
@@ -841,6 +947,22 @@
     },
     {
       "image": null,
+      "id": "5645a3b63bb8179049b0",
+      "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+      "summary": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters",
+      "published": "2026-12-26T09:26:14+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "ac02786f1d0d6b0cc04c",
       "title": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGY1MG5idGxrT2U0WUpocE8yd1RzSXVGWm0wTGlzbUdpUF9yTmhYM012bHZoQl9iMHNFcDU5QkxfSDdPWDI2MU5od3pDMkI3MVF1NUdlanhuUjVlWGxMZWIxeDJSOVB6bnBwbDU3aElmaUE3OWhnZC1jallaN1AzYzRrSWtzZ3E1QTNudzkzY29KTlN2YWNNczY3MDRiTjRld0VTMVozWQ?oc=5",
@@ -933,22 +1055,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "5645a3b63bb8179049b0",
-      "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
-      "summary": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters",
-      "published": "2026-12-26T06:56:00+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -1103,22 +1209,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "fb8423d1b1039b851051",
-      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "summary": "US warship spotted off Cuba as fears of military strike mount Reuters",
-      "published": "2026-12-26T01:14:00+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -4837,22 +4927,6 @@
     },
     {
       "image": null,
-      "id": "fd57fa048924c0441ff5",
-      "title": "Russian Foreign Ministry says hopes for regular dialogue with Georgia in 2027",
-      "url": "https://tass.com/politics/2240839",
-      "summary": "According to Russian Foreign Ministry Spokeswoman Maria Zakharova, the dialogue was previously developing quite actively and brought tangible benefits to both sides",
-      "published": "2026-12-24T17:27:32+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "7d4a715e87ef99d0d05d",
       "title": "Why tech made us feel insane this year",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -5991,22 +6065,6 @@
     },
     {
       "image": null,
-      "id": "8e944c5143b34bd9a0de",
-      "title": "Latest updates: BepiColombo's arrival at Mercury - ESA",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzl6eHdXdFk5Q3BtOUhqLS02azhwaTNLN3hXRHZzQXIwV2djZFdGYTdzV2hNNXR6WmtPLWo3MlV3aGMtQ3dJYlhvd09MQzhwbmV0cDBRV0c1V3V5WldhZmxHYlFFLXpQTk1aZUNaTlc1TmpHT1ZzLUJzV3p3X2w0NkdmTDBacE01d3c3cFhYaFdxWEU0UGo1YkRQTzJUTlpCdkFaR2ljQkhTa1Q2RFBiODBtTmdyQVRpM1E?oc=5",
-      "summary": "Latest updates: BepiColombo's arrival at Mercury ESA",
-      "published": "2026-12-23T08:00:00+00:00",
-      "source": "ESA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "f4024758d5861f2bc176",
       "title": "Watch live: Italy expands IRIDE constellation - ESA",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaV9WVEpHeWRjZnA2dEZRQzZNWU9rOTlnUTZ2WnFGVXMyRVlHb3IyVUpXYUpGYmVIdUZUOEZKLURfMFhJRTh1NnQwSXpsOFJDM2ZIUXB1SU9TUGZIUW05dmtheUtYMzBMUXZuSXZfZTIxSGdvSG1TaDd4OXVKSGlBNGtQOGgzUjlFYWE2Qy1hbFdHbHJEN2NJVnRZaWk1TzA2NWw0U1BzcWZoa3NNejNMMTRKTWNibmpnVEFyQTNLVTRLYWF3N3hNRmh3?oc=5",
@@ -6554,22 +6612,6 @@
       "score": 70,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "b73bc3d7fdf637b887b3",
-      "title": "U.S. Spacewalk 103 - NASA+ (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JT2g2Z28zUHJrQUlmRmVsaWRBWHNsYjZ2c05BMi0xblNwekM5X2x1LVFYXzdhNC1JYlpJVlJQQ1FHVEdITWtnV3FfUElTaGRHYkVtM1lXNENrZXVwQnRDZEp1aW1pbjg?oc=5",
-      "summary": "U.S. Spacewalk 103 NASA+ (.gov)",
-      "published": "2026-12-22T23:05:08+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -7535,22 +7577,6 @@
     },
     {
       "image": null,
-      "id": "6c2c5cafbdf070089e6f",
-      "title": "ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand",
-      "url": "https://europeanspaceflight.com/arianegroup-expands-toulouse-facility-to-meet-growing-european-launch-demand/",
-      "summary": "ArianeGroup is expanding its production capacity for ammonium perchlorate, a key component of solid rocket propellant, by 60% at its facility in Toulouse. A spokesperson for the company said that an anticipated increase in the launch cadence of Europe’s Ariane 6 and Vega C rockets was one of the main drivers behind the expansion. In […] The post ArianeGroup Expands Toulouse Facility to Meet Growing European Launch Demand appeared first on Europea",
-      "published": "2026-12-22T06:00:46+00:00",
-      "source": "European Spaceflight",
-      "category": "space",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "3e45f4d8727ff3a88088",
       "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
       "url": "https://arxiv.org/abs/2612.31364",
@@ -7907,22 +7933,23 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T09:27:54.161762+00:00",
-      "failures": 1
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
+      "failures": 0
     },
     {
       "name": "SpaceNews",
@@ -7931,8 +7958,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -7942,8 +7969,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -7953,8 +7980,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -7964,20 +7991,19 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "fallback",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-27T10:01:10.039462+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meduza (EN)",
@@ -7986,8 +8012,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -7997,8 +8023,8 @@
       "count": 11,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8008,8 +8034,8 @@
       "count": 18,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8018,9 +8044,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-27T09:27:54.161762+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Reuters – uutishaku",
@@ -8029,8 +8055,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8040,8 +8066,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8051,19 +8077,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T09:27:54.161762+00:00",
-      "failures": 1
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -8072,8 +8099,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8083,8 +8110,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8094,8 +8121,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8105,8 +8132,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8116,29 +8143,31 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T09:27:54.161762+00:00",
-      "failures": 1
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
+      "failures": 0
     },
     {
       "name": "NATO – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T09:27:54.161762+00:00",
-      "failures": 1
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
+      "failures": 0
     },
     {
       "name": "EU – uutishaku",
@@ -8147,19 +8176,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T09:27:54.161762+00:00",
-      "failures": 1
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
+      "failures": 0
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -8168,8 +8198,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8179,42 +8209,39 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-27T10:01:10.039462+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NVIDIA – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-27T10:01:10.039462+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-27T10:01:10.039462+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8223,8 +8250,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8233,9 +8260,9 @@
       "ok": false,
       "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-21T21:01:20.910933+00:00",
-      "failures": 266
+      "failures": 267
     },
     {
       "name": "arXiv – tekoäly",
@@ -8243,9 +8270,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-26T04:30:58.723950+00:00",
-      "failures": 59
+      "failures": 60
     },
     {
       "name": "arXiv – robotiikka",
@@ -8253,19 +8280,20 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-26T04:30:58.723950+00:00",
-      "failures": 59
+      "failures": 60
     },
     {
       "name": "SpaceX – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T09:27:54.161762+00:00",
-      "failures": 1
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
+      "failures": 0
     },
     {
       "name": "JPL – uutishaku",
@@ -8274,8 +8302,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8285,20 +8313,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-27T10:01:10.039462+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -8307,8 +8334,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
-      "last_success": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
+      "last_success": "2026-12-27T10:30:59.132606+00:00",
       "failures": 0
     },
     {
@@ -8317,29 +8344,28 @@
       "ok": false,
       "error": "ValueError",
       "kind": "research",
-      "checked": "2026-12-27T10:01:10.039462+00:00",
+      "checked": "2026-12-27T10:30:59.132606+00:00",
       "last_success": "2026-12-26T04:30:58.723950+00:00",
-      "failures": 59
+      "failures": 60
     }
   ],
   "errors": [
-    "ESA",
+    "Kyiv Independent",
     "Yle – uutishaku",
-    "Google DeepMind",
-    "Suomen viranomaiset – uutishaku",
-    "NATO – uutishaku",
-    "Yhdysvaltain hallinto – uutishaku",
+    "Microsoft AI – uutishaku",
+    "NVIDIA – uutishaku",
+    "Meta AI – uutishaku",
     "The Robot Report",
     "arXiv – tekoäly",
     "arXiv – robotiikka",
-    "SpaceX – uutishaku",
+    "Arianespace – uutishaku",
     "arXiv – astrofysiikka"
   ],
   "ai_usage": {
     "day": "2026-12-27",
     "calls": 4,
     "last_call": "2026-12-27T10:01:10.039462+00:00",
-    "status": "TimeoutError"
+    "status": "scheduled_pause"
   },
   "digest": {
     "day": "2026-12-21",
