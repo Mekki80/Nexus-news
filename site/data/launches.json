@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T20:31:20.856563+00:00",
-  "last_attempt": "2026-12-28T20:31:20.856563+00:00",
+  "updated": "2026-12-28T21:01:18.508705+00:00",
+  "last_attempt": "2026-12-28T21:01:18.508705+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -20,7 +20,7 @@
       "europe": false,
       "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/",
       "change": {
         "previous_net": "2026-12-28T01:48:00Z",
         "previous_precision": "Minute",
@@ -46,7 +46,7 @@
       "europe": false,
       "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/",
       "change": {
         "previous_net": "2026-12-30T18:21:00Z",
         "previous_precision": "Minute",
@@ -1431,7 +1431,7 @@
       "europe": false,
       "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
     },
     {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -1635,7 +1635,7 @@
       "europe": false,
       "mission": "Wide-field gamma-ray telescope designed to study energetic phenomena in the Milky Way and beyond, including the creation and destruction of matter and antimatter and the final stages of the lives of stars. The mission is a collaboration between the University of California, Berkeley’s Space Sciences Laboratory, the University of California, San Diego, the Naval Research Laboratory, NASA’s Goddard Space Flight Center, and Northrop Grumman.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/?format=api"
     },
     {
       "id": "ac02da00-6e8b-45a0-b829-09d614891e6a",
@@ -1844,7 +1844,7 @@
       "europe": false,
       "mission": "Greek geostationary communications satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/?format=api"
     },
     {
       "id": "05864985-e660-4723-b489-32a78d4b53fc",
@@ -1999,23 +1999,23 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
     },
     {
-      "id": "1ce39fa1-5f79-4d7b-9aa9-9a5aad74a46a",
-      "name": "Falcon 9 Block 5 | Telesat Lightspeed 7",
+      "id": "19b106df-000a-486c-b82f-31574b47866d",
+      "name": "Falcon 9 Block 5 | CAPSTONE 02",
       "net": "2027-12-31T00:00:00Z",
       "precision": "Year",
       "status": 2,
       "status_name": "To Be Determined",
       "window_start": "2027-12-31T00:00:00Z",
       "window_end": "2027-12-31T00:00:00Z",
-      "updated": "2026-10-23T06:30:27Z",
+      "updated": "2026-12-28T20:46:19Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
+      "pad": "Space Launch Complex 40",
       "location": "Cape Canaveral SFS, FL, USA",
       "europe": false,
-      "mission": "Up to 18 satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
+      "mission": "NASA’s CAPSTONE 02 mission (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment 02) will demonstrate rendezvous and proximity operations, autonomous navigation, and cis-lunar communication capabilities while continuing to characterize the radiation environment at the Moon. \r\n\r\nBased on the original CAPSTONE mission launched in 2022, CAPSTONE 02 consists of 2 identical spacecraft of approximately 400 kg from Terran Orbital Systems, Inc. Mission operators will conduct a series of rendezvous and proximity operations and loitering – or formation flying – techniques in lunar orbit with each spacecraft to better u",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/1ce39fa1-5f79-4d7b-9aa9-9a5aad74a46a/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/19b106df-000a-486c-b82f-31574b47866d/"
     },
     {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
@@ -2680,7 +2680,7 @@
         "europe": false,
         "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0825dab9-0f0f-4855-818e-3e88038d5799/"
       },
       {
         "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -2699,7 +2699,7 @@
         "europe": false,
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/935c53f8-218c-425f-9644-6d083e9aa2fc/"
       },
       {
         "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -3972,7 +3972,7 @@
         "europe": false,
         "mission": "The Starship HLS pathfinder spacecraft in support of NASA's Artemis III mission in Low Earth Orbit will be a Version 3 vehicle equipped with a docking mechanism, but with no crew cabin or environmental control systems on board. This Starship HLS will launch after the Artemis III Orion has launched into LEO aboard SLS, and has completed its demonstrations with Blue Origin's Blue Moon lander. Once docked, Orion and Starship will spend about a day connected for checkouts and testing.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/b97ec300-56b8-49b1-9a17-43b06bcae6f1/?format=json"
       },
       {
         "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -4162,7 +4162,7 @@
         "europe": false,
         "mission": "Wide-field gamma-ray telescope designed to study energetic phenomena in the Milky Way and beyond, including the creation and destruction of matter and antimatter and the final stages of the lives of stars. The mission is a collaboration between the University of California, Berkeley’s Space Sciences Laboratory, the University of California, San Diego, the Naval Research Laboratory, NASA’s Goddard Space Flight Center, and Northrop Grumman.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/?format=api"
       },
       {
         "id": "ac02da00-6e8b-45a0-b829-09d614891e6a",
@@ -4371,7 +4371,7 @@
         "europe": false,
         "mission": "Greek geostationary communications satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/024ed75e-4dbd-46cc-bee0-d9a2ef75013e/?format=api"
       },
       {
         "id": "05864985-e660-4723-b489-32a78d4b53fc",
@@ -4526,23 +4526,23 @@
         "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
       },
       {
-        "id": "1ce39fa1-5f79-4d7b-9aa9-9a5aad74a46a",
-        "name": "Falcon 9 Block 5 | Telesat Lightspeed 7",
+        "id": "19b106df-000a-486c-b82f-31574b47866d",
+        "name": "Falcon 9 Block 5 | CAPSTONE 02",
         "net": "2027-12-31T00:00:00Z",
         "precision": "Year",
         "status": 2,
         "status_name": "To Be Determined",
         "window_start": "2027-12-31T00:00:00Z",
         "window_end": "2027-12-31T00:00:00Z",
-        "updated": "2026-10-23T06:30:27Z",
+        "updated": "2026-12-28T20:46:19Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
-        "pad": "Unknown Pad",
+        "pad": "Space Launch Complex 40",
         "location": "Cape Canaveral SFS, FL, USA",
         "europe": false,
-        "mission": "Up to 18 satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
+        "mission": "NASA’s CAPSTONE 02 mission (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment 02) will demonstrate rendezvous and proximity operations, autonomous navigation, and cis-lunar communication capabilities while continuing to characterize the radiation environment at the Moon. \r\n\r\nBased on the original CAPSTONE mission launched in 2022, CAPSTONE 02 consists of 2 identical spacecraft of approximately 400 kg from Terran Orbital Systems, Inc. Mission operators will conduct a series of rendezvous and proximity operations and loitering – or formation flying – techniques in lunar orbit with each spacecraft to better u",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/1ce39fa1-5f79-4d7b-9aa9-9a5aad74a46a/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/19b106df-000a-486c-b82f-31574b47866d/"
       }
     ],
     "history": [
