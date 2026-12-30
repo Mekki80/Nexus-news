@@ -1,8 +1,84 @@
 {
-  "updated": "2026-12-30T09:01:11.318994+00:00",
-  "last_attempt": "2026-12-30T09:01:11.318994+00:00",
+  "updated": "2026-12-30T09:31:20.262580+00:00",
+  "last_attempt": "2026-12-30T09:31:20.262580+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "91db011ab1f35b2395c0",
+      "title": "Iran calls on parliaments in Russia, other countries to condemn US aggression on Cuba",
+      "url": "https://tass.com/world/2243291",
+      "summary": "The letter was sent to parliament speakers in Russia, China, Turkey, Belarus, Algeria, Bolivia, Uruguay, Mexico, Venezuela, Tunisia and Nicaragua",
+      "published": "2026-12-30T09:23:14+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 45,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Iran kehottaa Venäjän ja muiden maiden parlamentteja tuomitsemaan Yhdysvaltojen toimet Kuubassa",
+      "fi_summary": "Venäjän valtiollisen median mukaan Iran on lähettänyt kirjeen Venäjän, Kiinan ja useiden muiden maiden parlamenttien puhemiehille kehottaen tuomitsemaan Yhdysvaltain toimet.",
+      "ai_caution": "Valtiollisen median raportoima väite diplomaattisesta kirjeestä."
+    },
+    {
+      "image": null,
+      "id": "aedc6a8727ce0826026c",
+      "title": "Putin sends New Year greetings to Xi Jinping",
+      "url": "https://tass.com/politics/2243275",
+      "summary": "The Russian president also extended New Year greetings to the leaders of other BRICS founding countries",
+      "published": "2026-12-30T09:07:31+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 30,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Putin toivotti hyvää uutta vuotta Xi Jinpingille",
+      "fi_summary": "Venäjän valtiollisen median mukaan presidentti Putin lähetti uudenvuodentoivotukset Kiinan Xi Jinpingille sekä muiden BRICS-maiden johtajille.",
+      "ai_caution": "Valtiollisen median tiedote rutiininomaisesta tervehdyksestä."
+    },
+    {
+      "image": null,
+      "id": "99c093ca89bf7b7b1853",
+      "title": "Number of injured in Ukrainian strike on bus, Zaporozhye Region houses up to 14",
+      "url": "https://tass.com/politics/2243255",
+      "summary": "The Ukrainian armed forces attacked the center of Ivanovka on December 29",
+      "published": "2026-12-30T09:05:33+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 50,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Venäjän väite: Ukrainan iskuissa bussiin ja asuintaloihin haavoittuneita Zaporižžjassa",
+      "fi_summary": "Venäjän valtiollisen median mukaan Ukrainan asevoimien iskussa Ivanivkan keskustaan Zaporižžjan alueella haavoittui 14 ihmistä.",
+      "ai_caution": "Valtiollisen median vahvistamaton sotauutisointi ja väite iskusta."
+    },
+    {
+      "image": null,
+      "id": "624d70d0136df73bf520",
+      "title": "Major failure occurs in Ukraine’s power grid — agency",
+      "url": "https://tass.com/world/2243257",
+      "summary": "The media outlet also reported widespread power outages in Krivoy Rog",
+      "published": "2026-12-30T09:03:58+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 45,
+      "language": null,
+      "feed_mode": "direct",
+      "related": [],
+      "fi_title": "Venäjän media väittää Ukrainan sähköverkossa tapahtuneen suuren toimintahäiriön",
+      "fi_summary": "Venäjän valtiollinen media väittää Ukrainan sähköverkossa ilmenneen laaja häiriö ja raportoi laajoista sähkökatkoista Kryvyi Rihissä.",
+      "ai_caution": "Venäjän valtiollisen median esittämä väite ilman riippumatonta vahvistusta."
+    },
     {
       "image": null,
       "id": "92326e670d0fc44acdd2",
@@ -14,10 +90,13 @@
       "category": "ukraine",
       "kind": "state",
       "topic_hint": null,
-      "score": 55,
+      "score": 50,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Pääsihteeri Rutte: Naton tavoite on pysyä aina askeleen edellä Venäjää",
+      "fi_summary": "Venäjän valtiollinen media siteeraa Naton pääsihteeri Mark Ruttea, jonka mukaan puolustusliiton ja sen jäsenten tavoitteena on pysyä aina askeleen edellä Venäjää.",
+      "ai_caution": "Venäjän valtiollisen median uutisoima lausunto."
     },
     {
       "image": "https://meduza.io/imgly/share/1798620167/en/news/2026/12/30/kremlin-warned-elon-musk-that-russia-could-target-starlink-satellites-over-ukrainian-strikes-wsj-reports",
@@ -30,10 +109,12 @@
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 80,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "WSJ: Kreml varoitti Elon Muskia Starlink-satelliittien joutumisesta kohteeksi",
+      "fi_summary": "WSJ raportoi Venäjän varoittaneen Elon Muskia siitä, että Starlink-satelliitit voisivat olla kohteita, mikäli Ukraina jatkaa niiden käyttöä sotilaallisiin iskuihin."
     },
     {
       "image": null,
@@ -174,10 +255,12 @@
       "category": "space",
       "kind": "media",
       "topic_hint": null,
-      "score": 55,
+      "score": 65,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Britannian hallitus ei anna takeita siitä, ettei sen pääsyä Starshieldiin rajoitettaisi",
+      "fi_summary": "Britannian hallitus ei ole antanut takeita siitä, että maan pääsy SpaceX:n Starshield-palveluun säilyisi rajoituksetta, vastauksena parlamentin kysymykseen sopimussuojista."
     },
     {
       "image": null,
@@ -254,10 +337,12 @@
       "category": "space",
       "kind": "official",
       "topic_hint": null,
-      "score": 55,
+      "score": 15,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Päivän tähtitiedekuva: Geminidit uuden vuoden tiellä",
+      "fi_summary": "Nasan APOD-sivuston julkaisu esittelee päivän tähtitiedekuvan, jossa geminidien meteoriparvi näkyy taivaalla."
     },
     {
       "image": null,
@@ -286,10 +371,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Preferenssien määrittäminen ilman kiinteää menetelmää aineistoon sovitetulla verkolla",
+      "fi_summary": "Tutkimuksessa ehdotetaan mallia, jolla monikriteerisen päätöksenteon kriteerit ja parametrit päätellään suoraan ilman etukäteen lukittua menetelmää."
     },
     {
       "image": null,
@@ -302,10 +389,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": null,
-      "score": 55,
+      "score": 35,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Monelleko agentille kielimalli voi reitittää? Tarkkuus, viive ja kustannukset tuotannossa",
+      "fi_summary": "Artikkelissa tutkitaan laajojen kielimallien kykyä reitittää tehtäviä tehokkaasti moniagenttijärjestelmissä ilman liiallisia latenssi- tai kustannusongelmia."
     },
     {
       "image": null,
@@ -366,10 +455,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": null,
-      "score": 70,
+      "score": 30,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "ORPilot 0.2 parantaa mallinnuksen luotettavuutta ratkaisujen validoinnilla ja RAG-menetelmällä",
+      "fi_summary": "Tutkimus esittelee ORPilot 0.2 -järjestelmän, joka hyödyntää ratkaisujen validointia ja RAG-menetelmää parantaakseen operaatiotutkimuksen AI-mallinnuksen luotettavuutta."
     },
     {
       "image": null,
@@ -462,10 +553,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": "robots",
-      "score": 70,
+      "score": 35,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "FlashMimic: Nopeaa ja tarkkaa humanoidin liikkeenseurantaa mallivapaalla vahvistusoppimisella",
+      "fi_summary": "Uusi tutkimus esittelee FlashMimic-menetelmän, joka mahdollistaa humanoidirobottien tarkan kokovartaloliikkeiden seurannan ilman mallipohjaista vahvistusoppimista."
     },
     {
       "image": null,
@@ -494,10 +587,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": "robots",
-      "score": 70,
+      "score": 30,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "MapNavBench: Navigoinnin diagnosointi näkö- ja kielimalleilla karttojen puutteista huolimatta",
+      "fi_summary": "Tutkimuksessa tarkastellaan, miten robotit pystyvät navigoimaan ihmisille tarkoitettujen karttojen tai luonnosten avulla MapNavBench-vertailutestin avulla."
     },
     {
       "image": null,
@@ -526,10 +621,12 @@
       "category": "ai",
       "kind": "research",
       "topic_hint": "robots",
-      "score": 70,
+      "score": 40,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Voivatko suuret kielimallit luoda suoraan neuroverkkoja robottien ohjauskäytännöille?",
+      "fi_summary": "Tutkijat esittelevät LAW-menetelmän, jossa suuria kielimalleja käytetään luomaan suoraan painot pienemmille robotiikan manipulointitehtäviä suorittaville neuroverkoille."
     },
     {
       "image": null,
@@ -542,10 +639,12 @@
       "category": "space",
       "kind": "research",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Tarkat laajennetut gradienttimenetelmät verkotonta magnetohydrodynamiikkaa varten",
+      "fi_summary": "Tutkimuksessa esitellään EMG-menetelmä, joka auttaa hallitsemaan magneettikentän divergenssiä verkottomissa magnetohydrodynamiikan simulaatioissa."
     },
     {
       "image": null,
@@ -558,10 +657,12 @@
       "category": "space",
       "kind": "research",
       "topic_hint": null,
-      "score": 55,
+      "score": 25,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Kehotemuotoilua vuorovesipurkaustapahtumien tunnistamiseen WFST-kartoituksessa",
+      "fi_summary": "Tutkimus käsittelee kehotemuotoilun käyttöä vuorovesipurkausten (TDE) monimodaalisessa tunnistamisessa laajoista tähtitieteellisistä havaintoaineistoista."
     },
     {
       "image": null,
@@ -574,10 +675,12 @@
       "category": "space",
       "kind": "research",
       "topic_hint": null,
-      "score": 55,
+      "score": 25,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Gravitaatioaaltotaustan kartoitus pulsariryhmillä ja Gaussin säde -viitekehyksellä",
+      "fi_summary": "Uudessa tutkimuksessa esitellään tilastollinen Gaussin säde -malli pulsariryhmillä havaittavan gravitaatioaaltotaustan anisotropian analysoimiseksi."
     },
     {
       "image": null,
@@ -590,10 +693,12 @@
       "category": "space",
       "kind": "research",
       "topic_hint": null,
-      "score": 55,
+      "score": 20,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [],
+      "fi_title": "Molekyylipilvien pintatiheyksien korjaaminen Herschel-kuvista",
+      "fi_summary": "Tutkijat esittävät korjausmenetelmän Herschel-teleskoopin aliarvioiduille molekyylipilvien pintatiheyksille, jotka johtuvat yksilämpötilasovituksen virheistä."
     },
     {
       "image": null,
@@ -687,6 +792,38 @@
         }
       ],
       "event_id": "a0cefe0d34f3a438a95b"
+    },
+    {
+      "image": null,
+      "id": "f59e09407ab86df7c609",
+      "title": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVNjc1dYSHoxeU1ULTNxR0duQWRTeGg2Tk9ZcXRYVF8yOE5nNEJIS1l6UEtDb0M2VHRneFNEQU9aUU1PdHFiMTdYRElCb3FzZXA1WGl4M3plaDJqd0pnUURhbzBfQWRMbW9TMUt2SV9VSE14MktJV1c4VE5QNFBUNi1BOURhSjJ3OEptTXJHLUJwSVpFaW1vaW9RQzZLcldTd1FxS2EybEwzMzdFVDcwVDNjOWF5cjIwS0t6bzZlaFFUOW9lNzVqbFpIUGVSY1BHT0FrWGplOE95VjRT?oc=5",
+      "summary": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne The Kyiv Independent",
+      "published": "2026-12-30T04:53:48+00:00",
+      "source": "Kyiv Independent – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "889f7df722b185c40455",
+      "title": "Anti-Houthi Counteroffensive in Taiz and Lahij Governorates as of December 29, 2026 at 2:00 PM ET - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3V2ZnVlelF6b1pPVS1BUGhSa2FRdWRRSU52SmFUWXpUMzZVZ2hXMEI1ZTRoc1kzaDZDVWxaTTA3M2xmNE1oYkNGSDJkX3F3QmZ2UWpvTXBHckdJUUMtSU9JLU5lQkVCN0h5dlRsTDRleXpTZzZReTkwZHFCRUZDcFM1algxbGs3MDlzQ19nMGJZVGZZTk16N25OMkxRUEYwVFpLU1ZUakQ1VFBIOUZJZGJlYV9hb29JMzA1Z1g3WEU1VklSTzBWcw?oc=5",
+      "summary": "Anti-Houthi Counteroffensive in Taiz and Lahij Governorates as of December 29, 2026 at 2:00 PM ET Institute for the Study of War",
+      "published": "2026-12-30T03:23:21+00:00",
+      "source": "ISW – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
     },
     {
       "image": null,
@@ -816,9 +953,9 @@
     {
       "image": null,
       "id": "851b6fa630bb00a41fe0",
-      "title": "Casualties, blackouts reported as Russia targets Ukrainian cities with missiles, drones hours before New Year's ceasefire begins - The Kyiv Independent",
+      "title": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTJsaXJNcmNJdmdLMEttTmZSZ0JsckJ6TlRCT196SE5ORDRCMjk1Rm9PZDZqTzVhYVdiU3NjTGFoWGRWbFFxNjNKcTYtcjNUUUpOYVRRQkctS1FEdnZJV0Nac1pzRG9CeERtWGxJd09jdFBUaWlKU2g3TFJvVWhiRjVrb0Q0dnlpVWRZM19SbnFmSVE?oc=5",
-      "summary": "Casualties, blackouts reported as Russia targets Ukrainian cities with missiles, drones hours before New Year's ceasefire begins The Kyiv Independent",
+      "summary": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins The Kyiv Independent",
       "published": "2026-12-29T23:18:46+00:00",
       "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
@@ -2226,6 +2363,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "a65c24e792428fd7283a",
+      "title": "Senior Russian defence official has jail term extended after new corruption conviction - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTnR2NjdhbmZ4ZTRxTkhlVXd3aGxwdU9NX20xZkVsTWxnc2NFMmFtZG05SnhuQ3U2VnJSd1pKeExRMDJ5dmFvclAyQ0cxS2ttZ0NNMWNzYzF2Zk1XdDh6bmNTRGJ0SklyTFVjZFZPTFBMXzVDdHNVR2JHQkRSQkVjMERoUjVWV01tVnBGRjBXY1JHaFpzXzRXM2Iyc1RtV0ZIWnItV2dzeUtPVDBHd201T1F2NzVVUzlu?oc=5",
+      "summary": "Senior Russian defence official has jail term extended after new corruption conviction Reuters",
+      "published": "2026-12-29T14:21:06+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -4320,6 +4473,22 @@
     },
     {
       "image": null,
+      "id": "2aa40320fd9c76708901",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+      "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+      "published": "2026-12-28T22:28:17+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "94bb7772b65dd6af0dec",
       "title": "Russia forcibly relocates over 30 civilians from Kinburn Spit after Ukrainian humanitarian mission delivers aid, Ukrainian military says - The Kyiv Independent",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ0JZQlIzUlhEQlZWYzZpZ292MzM1MzNLdUNfUGQ3VktuM2NtX1FNdE56bFJhajhDcVk5NzBsbjdyVFMtejlTY2lqYV90cWVsOVgyRE9rVG9BZnU4TzhTc1ZPX3BPQ3JjSUpONld5cjNkcVE4M3ZuTUtScktsZnJMSlUtM2hSVE8yeGFrRXVQNE1NRnVwSV9MZU5ZNlNzYVgtRk5yUTgtWWN6UUtTbXJpTEtmb0xkczZ2ejNDZ3NGTkpwYnFqTFhBMkhUdDdzQ1JfdWVTVkM1UjhkRTR0R0gyUzgza01HamMwSTNscVRsb3F6VTBOV0Qw?oc=5",
@@ -5206,86 +5375,6 @@
       "related": []
     },
     {
-      "image": "https://meduza.io/image/attachments/images/013/153/965/small/KeMG29cE7cn0kMVs_P8CnA",
-      "id": "cc73b6e676e0dfaab558",
-      "title": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
-      "url": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say",
-      "summary": "Ukraine regularly strikes targets in Russia with long-range Flamingo missiles. Ukraine used the missiles in its latest attacks on the Crimean Bridge. You can read more about Flamingo missiles here. The photos below show the launch of a Flamingo missile.",
-      "published": "2026-12-28T15:42:37+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1798472312/en/news/2026/12/28/azerbaijan-frees-russian-student-dmitry-fedorov-sentenced-to-three-years-on-drug-charges-after-his-arrest-during-a-crisis-with-moscow-says-kremlin-human-rights-council-member",
-      "id": "b52e9a7a00e4aeee97d3",
-      "title": "Azerbaijan frees Russian student Dmitry Fedorov, sentenced to three years on drug charges after his arrest during a crisis with Moscow, says Kremlin human rights council member",
-      "url": "https://meduza.io/en/news/2026/12/28/azerbaijan-frees-russian-student-dmitry-fedorov-sentenced-to-three-years-on-drug-charges-after-his-arrest-during-a-crisis-with-moscow-says-kremlin-human-rights-council-member",
-      "summary": "Dmitry Fedorov, a 23-year-old Russian student convicted of drug possession in Azerbaijan, has been released from prison in Baku, according to Eva Merkacheva, a member of Russia’s Presidential Human Rights Council.",
-      "published": "2026-12-28T15:38:32+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "8b67d4d4bd9a2a81a2db",
-      "title": "President Trump on America's successful strikes on Cuba's attack drones and missile program. - The White House (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMlRReXdHeHpXSmhBR2tjanRCZFdpVDdjOHZWR2R2TkZSa0thLW1pczNON0phblJxczl4TmVla182MTVMMXVPUzB3RjltcFNveW9Dal9ZTXI3azd5cVZ6cHRnRmp4QU55RjR1TFNCV09UZEtpUGMyc1lwTzZDOU1UYjl6VzhTWG1ZYnQ3a1FqNlgwczk3MWZCTmUxT29EdC0zS3Nua1JoNElqbUZhbXhDLU81cHRFQ3RrdzdZZ052MEluZw?oc=5",
-      "summary": "President Trump on America's successful strikes on Cuba's attack drones and missile program. The White House (.gov)",
-      "published": "2026-12-28T15:38:06+00:00",
-      "source": "Yhdysvaltain hallinto – uutishaku",
-      "category": "ukraine",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": "https://meduza.io/imgly/share/1798471791/en/news/2026/12/28/lithuania-bans-russian-journalist-leonid-ragozin-until-2031-under-its-magnitsky-human-rights-law-following-his-expulsion-from-latvia",
-      "id": "b4066c54d5285b9d42a1",
-      "title": "Lithuania bans Russian journalist Leonid Ragozin until 2031 under its Magnitsky human rights law, following his expulsion from Latvia",
-      "url": "https://meduza.io/en/news/2026/12/28/lithuania-bans-russian-journalist-leonid-ragozin-until-2031-under-its-magnitsky-human-rights-law-following-his-expulsion-from-latvia",
-      "summary": "Lithuanian authorities have added Russian journalist Leonid Ragozin to the country’s “Magnitsky list,” Ragozin told Meduza. Lithuania’s Interior Ministry confirmed the listing.",
-      "published": "2026-12-28T15:29:51+00:00",
-      "source": "Meduza (EN)",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89fe/live/26e3d5c0-02d2-11f2-857b-116d6e26972c.jpg",
-      "id": "1023de636be78b049bbe",
-      "title": "What Russia thinks of US strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\".",
-      "published": "2026-12-28T15:26:43+00:00",
-      "source": "BBC – Europe",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
       "image": null,
       "id": "54a1067bace669f93807",
       "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
@@ -5299,54 +5388,6 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "4274aacdef6dcf77cafb",
-      "title": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
-      "url": "https://tass.com/defense/2242361",
-      "summary": "The focus was on production and supplies of items that are in particular demand for needs of the Special Military Operation, Denis Manturov said",
-      "published": "2026-12-28T15:25:33+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "b8b79a87bc7f7e58273d",
-      "title": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUHRyMEVfVWhxaE1wWnR1UjVVaUdVdUxFTGFOcnFYRVhxUEkzV3NoV04zWVpRS0FYY2tYeG5KczZZVXdwNXRKbDYyQXBlQWRuVkQ0R3JxTTVsYzd5d243ZklNTGtZREt6bWhHdnU4d1BLQ1VGTlpMZDJxZTNBX2FINVcxdEZ6a0R1VXZndXM0YmdYWi1KMEVWOUtzTTF5dk9pWEZ6bFNmdXNwT2U2QU9Bekp2eVJZYTNDSjJiNnk2dHQwSURT?oc=5",
-      "summary": "Ukraine reports Starshield disruptions on Zaporizhzhia front, Russian electronic warfare suspected The Kyiv Independent",
-      "published": "2026-12-28T15:23:05+00:00",
-      "source": "Kyiv Independent – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "5a4dd8f062538a3761e6",
-      "title": "Venäjä lopetti radiohiljaisuuden ohjuksista: ”Jos Nato iskee, teemme vastaiskut Puolan ja Romanian tutka-asemiin” - Yle",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAydV9JOGNOY1FjZV9jeHU3SmxyZUZKMS1udE1uSTh2YnZVcVlpVVB5NG5yc3JnVmMwVUdJa19JTi1tQQ?oc=5",
-      "summary": "Venäjä lopetti radiohiljaisuuden ohjuksista: ”Jos Nato iskee, teemme vastaiskut Puolan ja Romanian tutka-asemiin” Yle",
-      "published": "2026-12-28T15:20:46+00:00",
-      "source": "Yle – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": "fi",
-      "feed_mode": "search",
       "related": []
     },
     {
@@ -7524,8 +7565,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7535,8 +7576,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7546,20 +7587,19 @@
       "count": 9,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "ok": false,
+      "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
       "last_success": "2026-12-30T09:01:11.318994+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "European Spaceflight",
@@ -7568,8 +7608,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7579,8 +7619,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7589,9 +7629,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
       "last_success": "2026-12-30T08:31:03.484025+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Meduza (EN)",
@@ -7600,8 +7640,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7611,8 +7651,8 @@
       "count": 13,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7622,8 +7662,8 @@
       "count": 17,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7633,8 +7673,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7644,8 +7684,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7655,8 +7695,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7666,8 +7706,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7677,8 +7717,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7688,8 +7728,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7699,20 +7739,19 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "Anthropic – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
       "last_success": "2026-12-30T09:01:11.318994+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "MIT Technology Review – AI",
@@ -7721,19 +7760,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T08:01:11.818273+00:00",
-      "failures": 2
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
+      "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
@@ -7742,8 +7782,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7753,19 +7793,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T08:31:03.484025+00:00",
-      "failures": 1
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
+      "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -7774,19 +7815,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T08:31:03.484025+00:00",
-      "failures": 1
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
+      "failures": 0
     },
     {
       "name": "Mistral AI – uutishaku",
@@ -7795,19 +7837,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T08:31:03.484025+00:00",
-      "failures": 1
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
+      "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
@@ -7816,19 +7859,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T08:01:11.818273+00:00",
-      "failures": 2
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
+      "failures": 0
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -7837,8 +7881,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7848,8 +7892,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7859,8 +7903,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7870,8 +7914,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7881,8 +7925,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7892,20 +7936,19 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
       "last_success": "2026-12-30T09:01:11.318994+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
@@ -7914,8 +7957,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7925,8 +7968,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     },
     {
@@ -7936,24 +7979,23 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-30T09:01:11.318994+00:00",
-      "last_success": "2026-12-30T09:01:11.318994+00:00",
+      "checked": "2026-12-30T09:31:20.262580+00:00",
+      "last_success": "2026-12-30T09:31:20.262580+00:00",
       "failures": 0
     }
   ],
   "errors": [
+    "NASASpaceflight",
     "Kyiv Independent",
-    "BOFIT – uutishaku",
-    "EU – uutishaku",
-    "Kyiv Independent – uutishaku",
-    "Microsoft AI – uutishaku",
-    "Meta AI – uutishaku"
+    "Anthropic – uutishaku",
+    "Blue Origin – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-30",
-    "calls": 3,
-    "last_call": "2026-12-30T06:01:19.316671+00:00",
-    "status": "scheduled_pause"
+    "calls": 4,
+    "last_call": "2026-12-30T09:31:20.262580+00:00",
+    "status": "ok",
+    "last_translated": 18
   },
   "digest": {
     "day": "2026-12-21",
