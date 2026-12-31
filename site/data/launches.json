@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T00:01:32.731291+00:00",
-  "last_attempt": "2026-12-31T00:01:32.731291+00:00",
+  "updated": "2026-12-31T00:30:55.141050+00:00",
+  "last_attempt": "2026-12-31T00:30:55.141050+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -200,7 +200,7 @@
       "europe": false,
       "mission": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -219,7 +219,7 @@
       "europe": false,
       "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Month",
@@ -335,7 +335,7 @@
       "europe": false,
       "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Year",
@@ -1037,7 +1037,7 @@
       "europe": false,
       "mission": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within 90 days. The 3rd satellite will be launched directly into a geostationary transfer orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/"
     },
     {
       "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
@@ -1056,7 +1056,7 @@
       "europe": false,
       "mission": "Twelfth Wideband Global SATCOM (WGS) encrypted military communication satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/"
     },
     {
       "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
@@ -1222,7 +1222,7 @@
       "europe": false,
       "mission": "The Electro-Optical/Infrared Weather System (EWS) Operational Demonstration-1 (OD-1) is a weather satellite for the United States Space Force. It is a prototype satellite made by General Atomics that will be place in LEO for a three-year demonstration mission of new EO/IR sensor technologies to various US military branches, and to act as a stop-gap for Defense Department needs for weather data.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/?format=json"
     },
     {
       "id": "6b89cfc8-8880-4b5b-856c-0e547d45b639",
@@ -1260,7 +1260,7 @@
       "europe": false,
       "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
     },
     {
       "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -1374,7 +1374,7 @@
       "europe": false,
       "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/"
     },
     {
       "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
@@ -1832,7 +1832,7 @@
       "europe": false,
       "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
     },
     {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -1870,7 +1870,7 @@
       "europe": false,
       "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
     },
     {
       "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -1946,7 +1946,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
     },
     {
       "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -2041,7 +2041,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
     },
     {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
@@ -2554,7 +2554,7 @@
       "europe": false,
       "mission": "2 satellites launched on ride-share to 530 km, 55° LEO:\r\n\r\n* Taijing-6 SAR Earth observation satellite\r\n* China Mobile 03 prototype LEO communications satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/",
       "change": {
         "previous_net": "2026-12-16T03:15:00Z",
         "previous_precision": "Hour",
@@ -2580,7 +2580,7 @@
       "europe": false,
       "mission": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/",
       "change": {
         "previous_net": "2026-12-14T12:15:00Z",
         "previous_precision": "Minute",
@@ -2606,7 +2606,7 @@
       "europe": false,
       "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/",
       "change": {
         "previous_net": "2026-12-14T07:25:00Z",
         "previous_precision": "Hour",
@@ -2839,7 +2839,7 @@
         "europe": false,
         "mission": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
       },
       {
         "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -2858,7 +2858,7 @@
         "europe": false,
         "mission": "Second of EUMETSAT's second generation of Metop weather satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/22e117bf-041c-49d5-9d09-7b180036e143/?format=json"
       },
       {
         "id": "3ac1bd74-bf9a-4afe-ae00-3e1d180142dd",
@@ -2953,7 +2953,7 @@
         "europe": false,
         "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
       },
       {
         "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
@@ -3599,7 +3599,7 @@
         "europe": false,
         "mission": "Trinity is a three-spacecraft mission from US satellite manufacturer K2 Space, with each satellite deploying to a different orbital regime to prove out K2 Space’s multi-orbit satellite platform. 2 satellites will be dropped off in LEO, 1 remaining in LEO for a period before raising itself to MEO, while the other will immediately begin climbing to MEO and will aim to complete orbit raising within 90 days. The 3rd satellite will be launched directly into a geostationary transfer orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/02e34864-4363-4056-b884-9d4a7a9cd5e8/"
       },
       {
         "id": "06648c69-704b-439b-bcf5-cb394809b3b0",
@@ -3618,7 +3618,7 @@
         "europe": false,
         "mission": "Twelfth Wideband Global SATCOM (WGS) encrypted military communication satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/06648c69-704b-439b-bcf5-cb394809b3b0/"
       },
       {
         "id": "11e5e716-ba29-4472-815b-0ebf4a126c6e",
@@ -3770,7 +3770,7 @@
         "europe": false,
         "mission": "The Electro-Optical/Infrared Weather System (EWS) Operational Demonstration-1 (OD-1) is a weather satellite for the United States Space Force. It is a prototype satellite made by General Atomics that will be place in LEO for a three-year demonstration mission of new EO/IR sensor technologies to various US military branches, and to act as a stop-gap for Defense Department needs for weather data.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/63b7d43c-2711-4191-aa1e-344f9339ff34/?format=json"
       },
       {
         "id": "6b89cfc8-8880-4b5b-856c-0e547d45b639",
@@ -3808,7 +3808,7 @@
         "europe": false,
         "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
       },
       {
         "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -3922,7 +3922,7 @@
         "europe": false,
         "mission": "Second flight of the upgraded Japanese HTV-X spacecraft designed to resupply the International Space Station.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a2234679-5efe-4a00-9aff-cf82dbac22b0/"
       },
       {
         "id": "a67b40f9-cfcc-4614-a355-a156280b4bb3",
@@ -4359,7 +4359,7 @@
         "europe": false,
         "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
       },
       {
         "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -4397,7 +4397,7 @@
         "europe": false,
         "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
       },
       {
         "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -4473,7 +4473,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
       },
       {
         "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -4568,7 +4568,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
       }
     ],
     "history": [
@@ -4874,7 +4874,7 @@
         "europe": false,
         "mission": "2 satellites launched on ride-share to 530 km, 55° LEO:\r\n\r\n* Taijing-6 SAR Earth observation satellite\r\n* China Mobile 03 prototype LEO communications satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/987c220c-0e1f-41ed-95b4-5980efa8e907/"
       },
       {
         "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -4893,7 +4893,7 @@
         "europe": false,
         "mission": "Note: Payload and customer identities were not publicly announced.\r\n\r\n6th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/548df42c-ae26-4cc9-921a-f0042941911a/"
       },
       {
         "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -4912,7 +4912,7 @@
         "europe": false,
         "mission": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/5ce59e3a-c343-430f-ae4e-e608ba536754/"
       },
       {
         "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
