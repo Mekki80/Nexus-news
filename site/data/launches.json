@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T18:01:09.839176+00:00",
-  "last_attempt": "2026-12-31T18:01:09.839176+00:00",
+  "updated": "2026-12-31T18:30:58.339428+00:00",
+  "last_attempt": "2026-12-31T18:30:58.339428+00:00",
   "errors": [],
   "upcoming": [
     {
@@ -12,7 +12,7 @@
       "status_name": "Go for Launch",
       "window_start": "2027-01-07T23:59:00Z",
       "window_end": "2027-01-08T04:10:00Z",
-      "updated": "2026-12-31T17:58:21Z",
+      "updated": "2026-12-31T18:03:25Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 40",
@@ -155,7 +155,7 @@
       "europe": false,
       "mission": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json",
       "change": {
         "previous_net": "2027-01-14T00:00:00Z",
         "previous_precision": "Day",
@@ -245,7 +245,7 @@
       "europe": false,
       "mission": "First flight of Astra Space's second generation small satellite launch vehicle.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -290,7 +290,7 @@
       "europe": false,
       "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/?format=json"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -335,7 +335,7 @@
       "europe": false,
       "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Year",
@@ -387,7 +387,7 @@
       "europe": false,
       "mission": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
     },
     {
       "id": "d1a3807e-f304-467c-a095-e08b86924347",
@@ -425,7 +425,7 @@
       "europe": false,
       "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json",
       "change": {
         "previous_net": "2027-02-27T00:00:00Z",
         "previous_precision": "Day",
@@ -451,7 +451,7 @@
       "europe": false,
       "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/?format=json"
     },
     {
       "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
@@ -579,7 +579,7 @@
       "europe": false,
       "mission": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json"
     },
     {
       "id": "11b218b1-5e40-4b9d-854e-50320299239d",
@@ -731,7 +731,7 @@
       "europe": false,
       "mission": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/?format=json"
     },
     {
       "id": "b5a9bccb-30d7-4af6-8ad1-fabb563be53c",
@@ -1094,7 +1094,7 @@
       "europe": false,
       "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
     },
     {
       "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
@@ -1158,7 +1158,7 @@
       "europe": true,
       "mission": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
     },
     {
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -1260,7 +1260,7 @@
       "europe": false,
       "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
     },
     {
       "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -1393,7 +1393,7 @@
       "europe": false,
       "mission": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/?format=json"
     },
     {
       "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
@@ -1521,7 +1521,7 @@
       "europe": false,
       "mission": "Classified payload for the US National Reconnaissance Office",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/?format=json"
     },
     {
       "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
@@ -1540,7 +1540,7 @@
       "europe": false,
       "mission": "Classified payload for the US Space Force.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/?format=json"
     },
     {
       "id": "cb926da0-0247-4534-845f-76c1d3e093f4",
@@ -1559,7 +1559,7 @@
       "europe": false,
       "mission": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/?format=json"
     },
     {
       "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -1623,7 +1623,7 @@
       "europe": false,
       "mission": "A new Tactically Responsive Space (TacRS) mission by the United States Space Force Space Systems Command to deliver responsive space delivery. The mission consists of an Impulse Space Mira orbital transfer vehicle that will operate in Geosynchronous Transfer Orbit (GTO), which would be transferred from Low Earth Orbit (LEO) on an Impulse Space Helios kick stage. A Helios rideshare payload will also be delivered to GEO.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/?format=json"
     },
     {
       "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
@@ -1661,7 +1661,7 @@
       "europe": false,
       "mission": "First crewed mission of VAST Space's future commercial space station Haven-1. The crew of four will remain in orbit for 10 days.\r\n\r\nThe crew will include ESA/CNES astronaut Arnaud Prost, as well as potentially ESA/UKSA astronaut John McFall.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/?format=json"
     },
     {
       "id": "50a054f3-4e03-4158-af80-18f0b25ad644",
@@ -1680,7 +1680,7 @@
       "europe": false,
       "mission": "Wide-field gamma-ray telescope designed to study energetic phenomena in the Milky Way and beyond, including the creation and destruction of matter and antimatter and the final stages of the lives of stars. The mission is a collaboration between the University of California, Berkeley’s Space Sciences Laboratory, the University of California, San Diego, the Naval Research Laboratory, NASA’s Goddard Space Flight Center, and Northrop Grumman.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/?format=json"
     },
     {
       "id": "ac02da00-6e8b-45a0-b829-09d614891e6a",
@@ -1718,7 +1718,7 @@
       "europe": false,
       "mission": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json"
     },
     {
       "id": "a831a433-f60c-4229-864c-b1b0429b1890",
@@ -1756,7 +1756,7 @@
       "europe": false,
       "mission": "Geostationary communications satellite",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/?format=json"
     },
     {
       "id": "0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee",
@@ -1794,7 +1794,7 @@
       "europe": false,
       "mission": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirement",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/?format=json"
     },
     {
       "id": "5756f935-71f4-44de-a5e9-ecf1fb04ca3c",
@@ -1832,7 +1832,7 @@
       "europe": false,
       "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
     },
     {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -1851,7 +1851,7 @@
       "europe": false,
       "mission": "",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/?format=json"
     },
     {
       "id": "01ca3653-126a-4c01-94fb-a9467b39cdac",
@@ -1870,7 +1870,7 @@
       "europe": false,
       "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
     },
     {
       "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -1946,7 +1946,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
     },
     {
       "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -1965,7 +1965,7 @@
       "europe": false,
       "mission": "Classified payload for the US Space Force.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a399395-31f6-424f-9718-4958f7d3867c/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0a399395-31f6-424f-9718-4958f7d3867c/"
     },
     {
       "id": "0a8cb805-3004-468e-bea6-743368af3253",
@@ -2003,7 +2003,7 @@
       "europe": false,
       "mission": "High-resolution optical Earth observation satellite.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/"
     },
     {
       "id": "0cf92611-82a8-4095-a0b4-dda2e74b1fff",
@@ -2041,7 +2041,7 @@
       "europe": false,
       "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/?format=json"
     },
     {
       "id": "61ba04f7-64c4-443d-836c-151f83954e85",
@@ -2117,7 +2117,7 @@
       "europe": true,
       "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/",
       "change": {
         "previous_net": "2026-12-31T00:00:00Z",
         "previous_precision": "Quarter 4",
@@ -2242,7 +2242,7 @@
       "europe": false,
       "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "change": {
         "previous_net": "2026-12-26T22:13:09Z",
         "previous_precision": "Second",
@@ -2372,7 +2372,7 @@
       "europe": false,
       "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
       "change": {
         "previous_net": "2026-12-21T21:13:56Z",
         "previous_precision": "Second",
@@ -2450,7 +2450,7 @@
       "europe": false,
       "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
       "change": {
         "previous_net": "2026-12-19T10:52:00Z",
         "previous_precision": "Minute",
@@ -2502,7 +2502,7 @@
       "europe": false,
       "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/",
       "change": {
         "previous_net": "2026-12-17T04:16:56Z",
         "previous_precision": "Second",
@@ -2632,7 +2632,7 @@
       "europe": false,
       "mission": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient",
       "videos": [],
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/",
       "change": {
         "previous_net": "2026-12-14T00:11:00Z",
         "previous_precision": "Minute",
@@ -2679,7 +2679,7 @@
         "status_name": "Go for Launch",
         "window_start": "2027-01-07T23:59:00Z",
         "window_end": "2027-01-08T04:10:00Z",
-        "updated": "2026-12-31T17:58:21Z",
+        "updated": "2026-12-31T18:03:25Z",
         "provider": "SpaceX",
         "rocket": "Falcon 9 Block 5",
         "pad": "Space Launch Complex 40",
@@ -2801,7 +2801,7 @@
         "europe": false,
         "mission": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
       },
       {
         "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
@@ -2877,7 +2877,7 @@
         "europe": false,
         "mission": "First flight of Astra Space's second generation small satellite launch vehicle.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3ac1bd74-bf9a-4afe-ae00-3e1d180142dd/?format=json"
       },
       {
         "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -2915,7 +2915,7 @@
         "europe": false,
         "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/602dd99f-c8da-43cb-b984-424ce57a50de/?format=json"
       },
       {
         "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -2953,7 +2953,7 @@
         "europe": false,
         "mission": "Ride-share launch of multiple satellites, including the in-orbit refueling demonstration satellite AayulSAT-1A from OrbitAID Aerospace. Other payload's identities TBD.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/e59ff9a4-f72f-4841-8546-3c94346ecdba/?format=json"
       },
       {
         "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
@@ -2991,7 +2991,7 @@
         "europe": false,
         "mission": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb0c27fd-496c-4f74-aa04-9c0e5af33e3c/?format=json"
       },
       {
         "id": "d1a3807e-f304-467c-a095-e08b86924347",
@@ -3029,7 +3029,7 @@
         "europe": false,
         "mission": "Dedicated Space Domain Awareness (SDA) satellite for the Japan Self-Defense Forces (JSDF) for monitoring other in-orbit spacecraft, developed in collaboration with JAXA.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2cbdca30-7ede-47c3-bc09-61edc815dfb8/?format=json"
       },
       {
         "id": "0b85fcca-5252-48d7-9ccb-c10b1da9d183",
@@ -3048,7 +3048,7 @@
         "europe": false,
         "mission": "Payload consists of two satellites for Europe's Galileo navigation system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0b85fcca-5252-48d7-9ccb-c10b1da9d183/?format=json"
       },
       {
         "id": "22023c17-c196-4b56-bfd4-7fc5e9db84c0",
@@ -3162,7 +3162,7 @@
         "europe": false,
         "mission": "Soyuz MS-30 will carry two cosmonauts and one astronaut to the International Space Station aboard the Soyuz spacecraft from the Baikonur Cosmodrome in Kazakhstan. The crew consists of Roscosmos cosmonauts Dmitri Petelin and Konstantin Borisov, as well as NASA astronaut Deniz Burnham.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json"
       },
       {
         "id": "11b218b1-5e40-4b9d-854e-50320299239d",
@@ -3314,7 +3314,7 @@
         "europe": false,
         "mission": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/?format=json"
       },
       {
         "id": "b5a9bccb-30d7-4af6-8ad1-fabb563be53c",
@@ -3656,7 +3656,7 @@
         "europe": false,
         "mission": "Astroscale's ISSA-J1 (In-situ Space Situational Awareness-Japan 1) mission will diagnose and inspect two large satellite debris in orbit by imaging and diagnosing them in close proximity after rendezvous. The satellite is built on Astroscale’s heritage in rendezvous and proximity operations, inspection and characterization capabilities",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/13db71e3-2f7e-4a95-8d51-b096bac36e74/?format=json"
       },
       {
         "id": "1c4ac109-3f35-42a0-9105-3205ae4a38d4",
@@ -3713,7 +3713,7 @@
         "europe": true,
         "mission": "Two satellites designed to demonstrate rendezvous and capture operations essential for Infinite Orbits's in-orbit servicing capabilities.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3631c659-b638-45bc-9115-a2cb7373b9d0/?format=json"
       },
       {
         "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -3808,7 +3808,7 @@
         "europe": false,
         "mission": "First satellite of a medium Earth orbit missile-warning and missile-tracking constellation.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/6ef4751b-ac96-450c-8072-ac1ef368d2ec/?format=json"
       },
       {
         "id": "7c891a0b-7194-4425-8cfd-2e8c75af2924",
@@ -3941,7 +3941,7 @@
         "europe": false,
         "mission": "First flight of the Dream Chaser Spaceplane, on a free-flying mission in Low Earth Orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/a67b40f9-cfcc-4614-a355-a156280b4bb3/?format=json"
       },
       {
         "id": "a8c191e1-b231-4b2e-aefd-5e8ad55c7a82",
@@ -4055,7 +4055,7 @@
         "europe": false,
         "mission": "Classified payload for the US National Reconnaissance Office",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c6cd904e-9770-474d-912a-e7bdfd6ca953/?format=json"
       },
       {
         "id": "c75c006e-43f7-4abd-9c48-2252c2284586",
@@ -4074,7 +4074,7 @@
         "europe": false,
         "mission": "Classified payload for the US Space Force.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c75c006e-43f7-4abd-9c48-2252c2284586/?format=json"
       },
       {
         "id": "cb926da0-0247-4534-845f-76c1d3e093f4",
@@ -4093,7 +4093,7 @@
         "europe": false,
         "mission": "The IGS Optical 9 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/cb926da0-0247-4534-845f-76c1d3e093f4/?format=json"
       },
       {
         "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -4150,7 +4150,7 @@
         "europe": false,
         "mission": "A new Tactically Responsive Space (TacRS) mission by the United States Space Force Space Systems Command to deliver responsive space delivery. The mission consists of an Impulse Space Mira orbital transfer vehicle that will operate in Geosynchronous Transfer Orbit (GTO), which would be transferred from Low Earth Orbit (LEO) on an Impulse Space Helios kick stage. A Helios rideshare payload will also be delivered to GEO.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/fc1bd321-e502-4d0f-81f4-1926dece81c6/?format=json"
       },
       {
         "id": "f3a1a032-5cca-4733-9ca8-04a5a1dba222",
@@ -4188,7 +4188,7 @@
         "europe": false,
         "mission": "First crewed mission of VAST Space's future commercial space station Haven-1. The crew of four will remain in orbit for 10 days.\r\n\r\nThe crew will include ESA/CNES astronaut Arnaud Prost, as well as potentially ESA/UKSA astronaut John McFall.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/99875c7b-400c-40e2-b16c-bb9b2a02a0d8/?format=json"
       },
       {
         "id": "50a054f3-4e03-4158-af80-18f0b25ad644",
@@ -4207,7 +4207,7 @@
         "europe": false,
         "mission": "Wide-field gamma-ray telescope designed to study energetic phenomena in the Milky Way and beyond, including the creation and destruction of matter and antimatter and the final stages of the lives of stars. The mission is a collaboration between the University of California, Berkeley’s Space Sciences Laboratory, the University of California, San Diego, the Naval Research Laboratory, NASA’s Goddard Space Flight Center, and Northrop Grumman.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/50a054f3-4e03-4158-af80-18f0b25ad644/?format=json"
       },
       {
         "id": "ac02da00-6e8b-45a0-b829-09d614891e6a",
@@ -4245,7 +4245,7 @@
         "europe": false,
         "mission": "First two satellites manufactured by MDA for Canadian satellite operator Telesat's Lightspeed constellation.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/ce1317de-ec94-4479-9b28-38ebf11f13ae/?format=json"
       },
       {
         "id": "a831a433-f60c-4229-864c-b1b0429b1890",
@@ -4283,7 +4283,7 @@
         "europe": false,
         "mission": "Geostationary communications satellite",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/c07cac30-849b-4e24-91e2-c064e6db456e/?format=json"
       },
       {
         "id": "0dd110e8-afc2-4a91-b4b1-b7d2d1f5c1ee",
@@ -4321,7 +4321,7 @@
         "europe": false,
         "mission": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirement",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/2b33643b-681b-4616-96a2-f1e986e03615/?format=json"
       },
       {
         "id": "5756f935-71f4-44de-a5e9-ecf1fb04ca3c",
@@ -4359,7 +4359,7 @@
         "europe": false,
         "mission": "This is the fourth mission to the Moon for Intuitive Machines with its Nova-C lunar lander. This mission also carries two lunar data relay satellites.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01642f58-d8a9-4322-87b9-f051591ee165/?format=json"
       },
       {
         "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
@@ -4378,7 +4378,7 @@
         "europe": false,
         "mission": "",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0196fba7-dd6c-4ba0-bf71-e1460930ffde/?format=json"
       },
       {
         "id": "01ca3653-126a-4c01-94fb-a9467b39cdac",
@@ -4397,7 +4397,7 @@
         "europe": false,
         "mission": "Inmarsat-7 is the seventh generation of satellites for the London-based global mobile satellite communications operator Inmarsat. The three satellites of the series - GX-7, 8 & 9 - will have an improved fully reconfigurable Ka-band payload for Inmarsat's Global Xpress services. They are optimized for real-time mobility and feature thousands of dynamically-formed beams that direct capacity with laser-like precision over high-demand areas, to provide HTS (High Throughput) broadband connectivity for the mobility market.\r\n\r\nThe satellites will be based on Airbus’ new standard and fully reconfigurable satellite product line OneSat. Fully reconfigu",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/01ca3653-126a-4c01-94fb-a9467b39cdac/?format=json"
       },
       {
         "id": "024ed75e-4dbd-46cc-bee0-d9a2ef75013e",
@@ -4473,7 +4473,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a07a23e-606a-4589-bf3e-c3e41bd4de51/?format=json"
       },
       {
         "id": "0a399395-31f6-424f-9718-4958f7d3867c",
@@ -4492,7 +4492,7 @@
         "europe": false,
         "mission": "Classified payload for the US Space Force.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a399395-31f6-424f-9718-4958f7d3867c/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0a399395-31f6-424f-9718-4958f7d3867c/"
       },
       {
         "id": "0a8cb805-3004-468e-bea6-743368af3253",
@@ -4530,7 +4530,7 @@
         "europe": false,
         "mission": "High-resolution optical Earth observation satellite.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/0ceb26c9-5dde-48ca-9a9e-4b9d9b6c8f0b/"
       },
       {
         "id": "0cf92611-82a8-4095-a0b4-dda2e74b1fff",
@@ -4568,7 +4568,7 @@
         "europe": false,
         "mission": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Tracking Layer.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/104004ff-a363-441a-8aa5-9b363080d05b/?format=json"
       }
     ],
     "history": [
@@ -4646,7 +4646,7 @@
         "europe": false,
         "mission": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
       },
       {
         "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -4741,7 +4741,7 @@
         "europe": false,
         "mission": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, as",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
       },
       {
         "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -4798,7 +4798,7 @@
         "europe": false,
         "mission": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/9b9db235-8ffb-4569-b09b-0e852ad231a0/"
       },
       {
         "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -4836,7 +4836,7 @@
         "europe": false,
         "mission": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and fut",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
       },
       {
         "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -4931,7 +4931,7 @@
         "europe": false,
         "mission": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/204d06d4-dc38-4551-9f8b-129db30504c5/"
       },
       {
         "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -5069,7 +5069,7 @@
         "europe": true,
         "mission": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
         "videos": [],
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/?format=json"
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/3b94ad50-3505-496e-8a95-b0bc4c0dadc6/"
       }
     ],
     "Santa Maria": []
