@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-31T14:54:59.494994+00:00",
-  "last_attempt": "2026-12-31T14:54:59.494994+00:00",
-  "trigger": "schedule",
+  "updated": "2026-12-31T15:31:00.529423+00:00",
+  "last_attempt": "2026-12-31T15:31:00.529423+00:00",
+  "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "2cd0905832f2930179b8",
+      "title": "Russian forces down drone with armed warhead heading for Rylsk on December 30 — governor",
+      "url": "https://tass.com/emergencies/2243959",
+      "summary": "According to the Russian Investigative Committee, a December 30 strike on a grocery store on the railway station square and a police department in Lgov killed 23 people, including one minor, and injured 39 others",
+      "published": "2026-12-31T15:29:09+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "id": "4ac98e53006750fd798b",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "published": "2026-12-31T14:55:56+00:00",
+      "source": "BBC – Europe",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "7e52ab0f5b871f1058be",
+      "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+      "summary": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged Reuters",
+      "published": "2026-12-31T14:35:37+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
     {
       "image": null,
       "id": "a121f79b3c6609a19c23",
@@ -31,22 +79,6 @@
       "kind": "media",
       "topic_hint": null,
       "score": 70,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "7e52ab0f5b871f1058be",
-      "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-      "summary": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged Reuters",
-      "published": "2026-12-31T13:33:34+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
       "language": null,
       "feed_mode": "search",
       "related": []
@@ -152,24 +184,6 @@
       "related": [],
       "fi_title": "Venäjä palauttanut lähes 6 000 sotilasta Ukrainan vankeudesta 18 kuukaudessa — edustaja",
       "fi_summary": "Venäläisedustajan väitteen mukaan solmitut sopimukset ovat mahdollistaneet lähes 6 000 venäläissotilaan vapauttamisen ukrainalaisesta vankeudesta 18 kuukaudessa."
-    },
-    {
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "id": "4ac98e53006750fd798b",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "published": "2026-12-31T11:25:36+00:00",
-      "source": "BBC – Europe",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 85,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [],
-      "fi_title": "Venäjä ja Ukraina vaihtavat satoja vankeja lisää uudenvuoden tulitauon näyttäessä pitävän",
-      "fi_summary": "Venäjä ja Ukraina ovat vaihtaneet lisää satoja vankeja vuodenvaihteen tulitauon aikana kummankin osapuolen tekemien kuolettavien iskujen jälkeen."
     },
     {
       "image": null,
@@ -1613,6 +1627,22 @@
       "kind": "media",
       "topic_hint": null,
       "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "dd6af9da31febca1ec55",
+      "title": "Ukrainian prisoner of war proposes to girlfriend on camera after release - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFndF9DcGZpNXBVNk9tRFF4cE1zaUM4VXVHVnJ2dmUzTDExOWdhcFBrbElxYnZmQ3ZjRG5jWnRWV1J2ci11NFlZQWl3aEp2SlRRXy1lT3gxQkM0RlZnUjE2a280ZF94dU9yVHhZMUt1THdIdG90Q0ZUS2RCQ0NOZmV6T1NNTkJQeV9NaDJwQjRidXRnanRJWkdZTzBJYjVvUFY0Qi1WV1I?oc=5",
+      "summary": "Ukrainian prisoner of war proposes to girlfriend on camera after release Reuters",
+      "published": "2026-12-30T22:10:04+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 70,
       "language": null,
       "feed_mode": "search",
       "related": []
@@ -4524,13 +4554,13 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVNjc1dYSHoxeU1ULTNxR0duQWRTeGg2Tk9ZcXRYVF8yOE5nNEJIS1l6UEtDb0M2VHRneFNEQU9aUU1PdHFiMTdYRElCb3FzZXA1WGl4M3plaDJqd0pnUURhbzBfQWRMbW9TMUt2SV9VSE14MktJV1c4VE5QNFBUNi1BOURhSjJ3OEptTXJHLUJwSVpFaW1vaW9RQzZLcldTd1FxS2EybEwzMzdFVDcwVDNjOWF5cjIwS0t6bzZlaFFUOW9lNzVqbFpIUGVSY1BHT0FrWGplOE95VjRT?oc=5",
       "summary": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne The Kyiv Independent",
       "published": "2026-12-30T04:53:48+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 55,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -5299,13 +5329,13 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2FXWHZzd3BacUFrcklQU2RQN1RqUHNaLUc2OWhnN3VndDNMejdaS0M5WEVaUGgtZkNsdll3bFVPc2dfV2F4bHhVVWxKNWZYTExqeUNqM0doenIxWWF2eGxQVFV6akJ4OXU3dFhrS1V0Q194NHhsQlBMZnV5RWx5ZjRpOVRIYU5tWkpzYnRfQTBrQk5yWDFkMnRVRDhpOHUxeFFNa1E2eWgtY1hKcW1KWk5Sa3FRMkI1MlFvQkI1Rnoxb08wNnVoTE0xUmlQdmF5bjBv?oc=5",
       "summary": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says The Kyiv Independent",
       "published": "2026-12-29T18:54:59+00:00",
-      "source": "Kyiv Independent",
+      "source": "Kyiv Independent – uutishaku",
       "category": "ukraine",
       "kind": "media",
       "topic_hint": null,
       "score": 70,
       "language": null,
-      "feed_mode": "fallback",
+      "feed_mode": "search",
       "related": []
     },
     {
@@ -5464,38 +5494,6 @@
         }
       ],
       "event_id": "277fbd28582e25398fb5"
-    },
-    {
-      "image": null,
-      "id": "24ed7a8014661ad83387",
-      "title": "China denies using Cuba for intelligence, calls US allegations fabricated — UN envoy",
-      "url": "https://tass.com/world/2243093",
-      "summary": "Fu Cong also stressed that fabrications and smears cannot justify US military strikes, sanctions, and embargo against Cuba",
-      "published": "2026-12-29T17:32:43+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "622937c2cdc588c1675c",
-      "title": "Russia increases duties for seafood, confectionery from unfriendly countries — ministry",
-      "url": "https://tass.com/economy/2243087",
-      "summary": "The changes will take effect three days after the promulgation date of the relevant decree",
-      "published": "2026-12-29T17:25:21+00:00",
-      "source": "TASS",
-      "category": "ukraine",
-      "kind": "state",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
     },
     {
       "image": null,
@@ -7705,8 +7703,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7716,8 +7714,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7727,8 +7725,8 @@
       "count": 9,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7738,8 +7736,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7749,8 +7747,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7760,8 +7758,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7771,8 +7769,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7782,8 +7780,8 @@
       "count": 28,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7793,31 +7791,30 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
       "name": "TASS",
       "category": "ukraine",
       "ok": true,
-      "count": 17,
+      "count": 18,
       "mode": "direct",
       "kind": "state",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
       "last_success": "2026-12-31T14:54:59.494994+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Reuters – uutishaku",
@@ -7826,20 +7823,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
       "last_success": "2026-12-31T14:54:59.494994+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "OpenAI",
@@ -7848,19 +7844,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:01:11.575083+00:00",
-      "failures": 2
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7869,8 +7866,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7880,8 +7877,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7891,8 +7888,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7902,19 +7899,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
       "name": "BOFIT – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:31:05.510665+00:00",
-      "failures": 1
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
+      "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
@@ -7923,8 +7921,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7934,8 +7932,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7945,8 +7943,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7956,8 +7954,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7967,8 +7965,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7978,8 +7976,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -7989,8 +7987,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8000,20 +7998,19 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
       "last_success": "2026-12-31T14:54:59.494994+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -8022,8 +8019,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8033,8 +8030,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8044,8 +8041,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8055,8 +8052,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8066,8 +8063,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8077,8 +8074,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8088,8 +8085,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8099,8 +8096,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8110,8 +8107,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     },
     {
@@ -8121,14 +8118,15 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2026-12-31T14:54:59.494994+00:00",
-      "last_success": "2026-12-31T14:54:59.494994+00:00",
+      "checked": "2026-12-31T15:31:00.529423+00:00",
+      "last_success": "2026-12-31T15:31:00.529423+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Google DeepMind",
-    "BOFIT – uutishaku"
+    "Yle – uutishaku",
+    "ISW – uutishaku",
+    "Meta AI – uutishaku"
   ],
   "ai_usage": {
     "day": "2026-12-31",
