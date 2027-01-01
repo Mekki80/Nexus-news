@@ -1,8 +1,24 @@
 {
-  "updated": "2027-01-01T02:01:17.299848+00:00",
-  "last_attempt": "2027-01-01T02:01:17.299848+00:00",
+  "updated": "2027-01-01T02:30:59.682238+00:00",
+  "last_attempt": "2027-01-01T02:30:59.682238+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "0e306225e9e81ab25b41",
+      "title": "Russia’s main New Year’s spruce: symbol’s journey from forest to Kremlin",
+      "url": "https://tass.com/society/2243519",
+      "summary": "This year’s symbol is a 95-year-old fir tree from the village of Sogolevo in the Moscow Region’s Klinsky Municipal District",
+      "published": "2027-01-01T02:13:01+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "c8729f51f52e5fc1727e",
@@ -372,6 +388,35 @@
       "related": []
     },
     {
+      "image": null,
+      "id": "e0c76e872526f6e9a2ad",
+      "title": "Artemis III SLS Short Stack Rolls Out - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YV2E1dnhlblBlTEhqQnFWUldkNE9JZ1c1YUZ2MzYxdm9XUXVwOW04eEJVZy1FbFVaaC1ENE5HajlqYXk4MEFSWFIwSzY3UzJUUHllMUZQSG1lWHhGYVRhcHNBQjFUVzd5WGtsUjE1Q1lzYWtESDNscXdpNzBxZw?oc=5",
+      "summary": "Artemis III SLS Short Stack Rolls Out NASA (.gov)",
+      "published": "2026-12-31T17:33:25+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "868d8377dc25b4ec4538",
+          "title": "Artemis III SLS Short Stack Rolls Out",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-31T15:38:20+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]"
+        }
+      ],
+      "event_id": "868d8377dc25b4ec4538"
+    },
+    {
       "image": "https://meduza.io/image/attachments/images/013/121/055/small/32iar0r40kkJP7kan2rnBQ",
       "id": "35ca122350c544db2168",
       "title": "The best New Year’s Eve is often the one you can’t go back to. Meduza’s readers tell their holiday stories.",
@@ -417,7 +462,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "7ddc942de680f5c1b2b0",
+          "title": "What’s Up: January 2027 Skywatching Tips from NASA - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXVqUVY5ZngzbGZHSndnZlBVRkpwRjZuRlRnQ2hTMlE4b1RCTHlZNG02LUMzWDk3Yjl5R3cwT09nOUtBOFY2clhtR1BRNHg0eFBRUVBPNGpIeVhKU2tuVEQ5bjJIQngyRlZJQXdscGd6TjlQVG5kZGhQRmFpcUJrcnlaZDUtWmFRd2J3MEFvQzJrWjhpUjFhenJ1XzZUeE9VMThZT2RUNHkyVGt3Vi1BVlFDWmtNcTQ?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T07:37:03+00:00",
+          "fi_summary": null,
+          "summary": "What’s Up: January 2027 Skywatching Tips from NASA NASA Science (.gov)"
+        }
+      ],
+      "event_id": "22f4483aac813a014664"
     },
     {
       "image": "https://meduza.io/image/attachments/images/013/169/212/small/lWmnbO-yCS-Tc6PVybwl-w",
@@ -593,7 +651,20 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "e0c76e872526f6e9a2ad",
+          "title": "Artemis III SLS Short Stack Rolls Out - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YV2E1dnhlblBlTEhqQnFWUldkNE9JZ1c1YUZ2MzYxdm9XUXVwOW04eEJVZy1FbFVaaC1ENE5HajlqYXk4MEFSWFIwSzY3UzJUUHllMUZQSG1lWHhGYVRhcHNBQjFUVzd5WGtsUjE1Q1lzYWtESDNscXdpNzBxZw?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-31T17:33:25+00:00",
+          "fi_summary": null,
+          "summary": "Artemis III SLS Short Stack Rolls Out NASA (.gov)"
+        }
+      ],
+      "event_id": "868d8377dc25b4ec4538"
     },
     {
       "image": null,
@@ -641,6 +712,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "2df8a5a28e92b213d0d0",
+      "title": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVFhKTDYtbWlpRXFsQm5tZDI5amNNWUp3ZHRZT01aYmNndEZPTzNmVXFBVTZSd0xWZDlfSGNISnpCa044Tmotb3R6Wjl1Q2NNLTJYMUFqU2VpNUJmaFE3cjROM3o0WTVPYW5jU0xka3FsdG1jaXo2Q0tINmxrXzJGUjFWczktcWFmRzBYeGxBZzRoU3J5VjNnb2Rybnhnc0thbTVCR2t3NlNjUnRsYkh3VUpHNWI1eE9WRDBzQzFSQ2Q4MTA1d1pnOQ?oc=5",
+      "summary": "Most Notable 2027 Astronomical Events: Your Yearlong Guide to the Night Sky NASA (.gov)",
+      "published": "2026-12-31T15:00:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -806,22 +893,6 @@
       "related": [],
       "fi_title": "Jerusalemin patriarkka toivoo jatkavansa Venäjän ja Ukrainan vuoropuhelun edistämistä vuonna 2027",
       "fi_summary": "Venäjän valtiollisen median mukaan Jerusalemin patriarkka toivoo jatkavansa vuoropuhelun edistämistä tavattuaan aiemmin muun muassa Putinin ja Trumpin."
-    },
-    {
-      "image": null,
-      "id": "3b9ba9367f746a4bf2d5",
-      "title": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-      "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts Reuters",
-      "published": "2026-12-31T12:54:08+00:00",
-      "source": "Reuters – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
     },
     {
       "image": null,
@@ -1405,6 +1476,22 @@
     },
     {
       "image": null,
+      "id": "3f6a9cf23ef8c83a645b",
+      "title": "APOD: 2026 December 31 - A Year of Launches - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ3NhOFlIWTJOdzdUVU5oZEI0aTRMeTBUdEhLZ3dYWTd6ZHNkWWNEVjhKQzVpRmY2eTVvQWd1Vlprcl9NVzRicFprYWd6bEZzUVhOaXFkZjBHV0VZbUFpdi1wSF9UQWpoWlF2QXl3eWZhaEh0eXBOVG5zZEo1NUw3TUpjTWlfSEE?oc=5",
+      "summary": "APOD: 2026 December 31 - A Year of Launches NASA Science (.gov)",
+      "published": "2026-12-31T05:05:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "0706c566f5cbd20fbbe2",
       "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
       "url": "https://arxiv.org/abs/2612.45468",
@@ -1972,6 +2059,35 @@
     },
     {
       "image": null,
+      "id": "078d360e3df3545c83f5",
+      "title": "Counting Down to 2027: One - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzd3OEhHQ1JnUU9IZFo2dzBfTDJPTEUzbnBpdEtiTUNqamtoVXdoWG1weWltM29kd3lUS1Y3MENKOUhkUmRYZGNmTFVZdzdKS3ZEeDM2ZWxoWW51WTZFT2t4b0VVdXU1Wjdwdm01TldkZ29JakRieFJDZ2ZzX3o3bQ?oc=5",
+      "summary": "Counting Down to 2027: One NASA Science (.gov)",
+      "published": "2026-12-31T05:00:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "7567661fda697400e212",
+          "title": "Counting Down to 2027: Two - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzkzSmJlQVJleHRxQW5EVUdXdlJ0SFNzalYzLWcyN3JJU3JRUTcwVnpuVmpqa0NNVDlGUTdVZXczX01nNGFETVY4NC0zSjhoVzFEM09OVG9MSmxRNTZFT3ZwZllYU3JOb2RXQUFTNmlUY2pNNl8tc0hCVUE3NDJWOA?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T05:00:00+00:00",
+          "fi_summary": null,
+          "summary": "Counting Down to 2027: Two NASA Science (.gov)"
+        }
+      ],
+      "event_id": "078d360e3df3545c83f5"
+    },
+    {
+      "image": null,
       "id": "50f6e4026ac4cb8cba5e",
       "title": "Russia emerges as driving force in shaping Eurasian security architecture",
       "url": "https://tass.com/politics/2243801",
@@ -2401,6 +2517,22 @@
     },
     {
       "image": null,
+      "id": "3b9ba9367f746a4bf2d5",
+      "title": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
+      "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts Reuters",
+      "published": "2026-12-30T21:26:00+00:00",
+      "source": "Reuters – uutishaku",
+      "category": "ukraine",
+      "kind": "media",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "search",
+      "related": []
+    },
+    {
+      "image": null,
       "id": "c8139012ed7b84f48826",
       "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
       "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
@@ -2541,7 +2673,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "b87c9e6754e1b8858add",
+          "title": "2026 NASA Engineering & Safety Center Honor Awards - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFptUTRidk5pRXFJemVJMWkwaVVXZXVzb0M1NTUyVUdlQWUxMmdEWmdIZ21rcm1WM2phUnZZYkJ0RGdJZy14aGRmSWpMcVJtMGk2X1RBYnhnV25qYXlTdmVfOHc3b1BuQTljZGUwMEVRVTBzTzNyelVKUzBmN1RVc29UMWFjbnEwamhScUlJR096YW1GRzVmSU1oc2pBMEU?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T20:20:27+00:00",
+          "fi_summary": null,
+          "summary": "2026 NASA Engineering & Safety Center Honor Awards NASA (.gov)"
+        }
+      ],
+      "event_id": "b87c9e6754e1b8858add"
+    },
+    {
+      "image": null,
+      "id": "b87c9e6754e1b8858add",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFptUTRidk5pRXFJemVJMWkwaVVXZXVzb0M1NTUyVUdlQWUxMmdEWmdIZ21rcm1WM2phUnZZYkJ0RGdJZy14aGRmSWpMcVJtMGk2X1RBYnhnV25qYXlTdmVfOHc3b1BuQTljZGUwMEVRVTBzTzNyelVKUzBmN1RVc29UMWFjbnEwamhScUlJR096YW1GRzVmSU1oc2pBMEU?oc=5",
+      "summary": "2026 NASA Engineering & Safety Center Honor Awards NASA (.gov)",
+      "published": "2026-12-30T20:20:27+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "ef13f578d656179c02b6",
+          "title": "2026 NASA Engineering & Safety Center Honor Awards",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T20:20:27+00:00",
+          "fi_summary": null,
+          "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadershi"
+        }
+      ],
+      "event_id": "b87c9e6754e1b8858add"
     },
     {
       "image": null,
@@ -2669,7 +2843,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "43fb0bb343a3b67cc891",
+          "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR25yU3M2N1dFcnZtSTBCcDA4cDFfbzNfQ3VmNUhTSUlreTRXRW9kdXdSVGxWWm1hSVNMd3ZxTmdnQm9NVmxZa1dtSnVNM20zX29pc2owUk5SQ3VxVmFGRFlESk83RUl4VUp1VGpEOWliYUE1dkp3bUF6YXlQay1oQ21zQ2lHaGM1MGt3TFdSNF9VWE9nYVdab09XUWpJTDQxQ0Nv?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T19:21:39+00:00",
+          "fi_summary": null,
+          "summary": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained NASA (.gov)"
+        }
+      ],
+      "event_id": "43fb0bb343a3b67cc891"
+    },
+    {
+      "image": null,
+      "id": "43fb0bb343a3b67cc891",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR25yU3M2N1dFcnZtSTBCcDA4cDFfbzNfQ3VmNUhTSUlreTRXRW9kdXdSVGxWWm1hSVNMd3ZxTmdnQm9NVmxZa1dtSnVNM20zX29pc2owUk5SQ3VxVmFGRFlESk83RUl4VUp1VGpEOWliYUE1dkp3bUF6YXlQay1oQ21zQ2lHaGM1MGt3TFdSNF9VWE9nYVdab09XUWpJTDQxQ0Nv?oc=5",
+      "summary": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained NASA (.gov)",
+      "published": "2026-12-30T19:21:39+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "7f54bf699954e8087974",
+          "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T19:21:39+00:00",
+          "fi_summary": null,
+          "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]"
+        }
+      ],
+      "event_id": "43fb0bb343a3b67cc891"
     },
     {
       "image": null,
@@ -2701,7 +2917,49 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
-      "related": []
+      "related": [
+        {
+          "id": "ab3c5e38b5ae4eb621d5",
+          "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment - NASA (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUZHN1VzaVJ0TXRkS1BCaWlEQzRKblI5ZEtINGNBMUNvcUVhMWhYY2V6MHFpN0trRzJoMVI0d2V1Q2dwS3BPSWdEaEJ4UjhfcUd1VHpkcG1La09YSm5FLWxfb01oUThKal9hWGlYSEtlLThZeFdKeEhVakFjZUFuMTRWVzAtaHBjMFJOMmIzZ0NkSG5YLVJENUh2NDg0TnJnd1BCenlvR3FiZ0Ex?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T19:07:59+00:00",
+          "fi_summary": null,
+          "summary": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment NASA (.gov)"
+        }
+      ],
+      "event_id": "ab3c5e38b5ae4eb621d5"
+    },
+    {
+      "image": null,
+      "id": "ab3c5e38b5ae4eb621d5",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUZHN1VzaVJ0TXRkS1BCaWlEQzRKblI5ZEtINGNBMUNvcUVhMWhYY2V6MHFpN0trRzJoMVI0d2V1Q2dwS3BPSWdEaEJ4UjhfcUd1VHpkcG1La09YSm5FLWxfb01oUThKal9hWGlYSEtlLThZeFdKeEhVakFjZUFuMTRWVzAtaHBjMFJOMmIzZ0NkSG5YLVJENUh2NDg0TnJnd1BCenlvR3FiZ0Ex?oc=5",
+      "summary": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment NASA (.gov)",
+      "published": "2026-12-30T19:07:59+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "e8f330877bcfaa6066e1",
+          "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+          "fi_title": null,
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-30T19:07:59+00:00",
+          "fi_summary": null,
+          "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]"
+        }
+      ],
+      "event_id": "ab3c5e38b5ae4eb621d5"
     },
     {
       "image": null,
@@ -3194,6 +3452,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "c10150634e097dbca677",
+      "title": "Snowy Chicago - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oTy1yMlpMbHItRTZmWEstcWlwOXdrTlFVNlpRSFc2Vm5QcGFXUVlGUkRUWFZyRl9hZk9pZkpMdFFwaEZhZHdNelFsNlczdS1HbnQtZEhxc3hpRFZyZEE?oc=5",
+      "summary": "Snowy Chicago NASA (.gov)",
+      "published": "2026-12-30T16:33:18+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -4793,6 +5067,35 @@
     },
     {
       "image": null,
+      "id": "7ddc942de680f5c1b2b0",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXVqUVY5ZngzbGZHSndnZlBVRkpwRjZuRlRnQ2hTMlE4b1RCTHlZNG02LUMzWDk3Yjl5R3cwT09nOUtBOFY2clhtR1BRNHg0eFBRUVBPNGpIeVhKU2tuVEQ5bjJIQngyRlZJQXdscGd6TjlQVG5kZGhQRmFpcUJrcnlaZDUtWmFRd2J3MEFvQzJrWjhpUjFhenJ1XzZUeE9VMThZT2RUNHkyVGt3Vi1BVlFDWmtNcTQ?oc=5",
+      "summary": "What’s Up: January 2027 Skywatching Tips from NASA NASA Science (.gov)",
+      "published": "2026-12-30T07:37:03+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "22f4483aac813a014664",
+          "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "fi_title": null,
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-31T17:00:05+00:00",
+          "fi_summary": null,
+          "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]"
+        }
+      ],
+      "event_id": "22f4483aac813a014664"
+    },
+    {
+      "image": null,
       "id": "04d4a4d9b4871c7dc36a",
       "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
       "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
@@ -4954,22 +5257,6 @@
       "related": [],
       "fi_title": "Päivän tähtitiedekuva: Geminidit uuden vuoden tiellä",
       "fi_summary": "Nasan APOD-sivuston julkaisu esittelee päivän tähtitiedekuvan, jossa geminidien meteoriparvi näkyy taivaalla."
-    },
-    {
-      "image": null,
-      "id": "03d6649858287f904735",
-      "title": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTg2dUJNdmxUQUgwTjVhVExudHJ2NU9OTXJ4dVRyd1JJcjluN0hOWUtTR2MwSlBVYURuajJZaWxMTXc4MTFwalpEYXlvbTI5RDM5VF9zTFBLWUs5MVJuM2VLYzFGUHRkd1hIeTFfbTA4ZVBqS05XZWRudW9WWmRhUlFqWTVibzFBM2pILUgtS0F4R192VDQ1OHBQQVJPSDdpUEE?oc=5",
-      "summary": "Russia's Arctic LNG fleet is empty with nowhere to go days before EU ban The Kyiv Independent",
-      "published": "2026-12-30T05:00:47+00:00",
-      "source": "Kyiv Independent – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
     },
     {
       "image": null,
@@ -5286,18 +5573,18 @@
       "feed_mode": "fallback",
       "related": [
         {
-          "id": "e299792739ade052b45a",
-          "title": "Counting Down to 2027: Three - NASA Science (.gov)",
+          "id": "078d360e3df3545c83f5",
+          "title": "Counting Down to 2027: One - NASA Science (.gov)",
           "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOazdQaVhFeUc1UFZoTjFlclFHT0xRR2ZkSFA1X0s2TU1nWndxV1c0a3ZHT1c0b0o3WEtXV3JCNFJOYjdhZkw1SS1PRmhaa2JtRi1OcWlHWnhvSHlzNlhTYzdPOWlnMnd6WGFKUHdybm1raHVqM1ZERjlXSWRqaHhEczdqRQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzd3OEhHQ1JnUU9IZFo2dzBfTDJPTEUzbnBpdEtiTUNqamtoVXdoWG1weWltM29kd3lUS1Y3MENKOUhkUmRYZGNmTFVZdzdKS3ZEeDM2ZWxoWW51WTZFT2t4b0VVdXU1Wjdwdm01TldkZ29JakRieFJDZ2ZzX3o3bQ?oc=5",
           "source": "NASA",
           "kind": "official",
-          "published": "2026-12-29T05:00:00+00:00",
+          "published": "2026-12-31T05:00:00+00:00",
           "fi_summary": null,
-          "summary": "Counting Down to 2027: Three NASA Science (.gov)"
+          "summary": "Counting Down to 2027: One NASA Science (.gov)"
         }
       ],
-      "event_id": "7567661fda697400e212"
+      "event_id": "078d360e3df3545c83f5"
     },
     {
       "image": null,
@@ -5393,6 +5680,22 @@
       "score": 55,
       "language": null,
       "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "856c8e725cf4bca9954f",
+      "title": "Second NASA Balloon Ready for Antarctica Flight - NASA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZjRCYll6eEJzYXlab0xMRkpHWjRGcjNuSnZOQks4UW5BWTBNUXdzMzNPcTdoNnp6MEowWTdSYjZHWXVmUHJYaWJSQVBibFBqMXJHLVY0NDN3SlFMSFZlb2Fxd1B5SGpSNW4yUVdoX2RnakgyZEV4bnlsaHlyZGFxSmQ5NElMM0RHYXVDbnRhTnBtbVBFbUpKRjcwRHBDWlZfd2VLM1o3WEVtZw?oc=5",
+      "summary": "Second NASA Balloon Ready for Antarctica Flight NASA (.gov)",
+      "published": "2026-12-29T21:48:30+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
       "related": []
     },
     {
@@ -5507,7 +5810,7 @@
       "title": "NASA’s Boeing Starliner-1: Spacecraft Fueling Begins - NASA (.gov)",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHBucFFuX1pDaHRibjl2ZzN3M0JXV2JHOUs0OXZxWU9VczdaeDhQQm9XS3dfQ2M5bkxSZjBhOTRMc3gyV0hSTWFtVVB4SUxFSTZacWtFSVEzUDZoYkoxN21vUHZvc25BM3hkdktHZ2xIV2w1SzlwclpUSnUwaGZpMlR3QU9PRGF6OW1UTlVHS2VHcGlKOWVuRVBCMDh1OGNENkhRVWltVQ?oc=5",
       "summary": "NASA’s Boeing Starliner-1: Spacecraft Fueling Begins NASA (.gov)",
-      "published": "2026-12-29T19:31:49+00:00",
+      "published": "2026-12-29T19:40:51+00:00",
       "source": "NASA",
       "category": "space",
       "kind": "official",
@@ -5718,6 +6021,35 @@
       "language": null,
       "feed_mode": "fallback",
       "related": []
+    },
+    {
+      "image": null,
+      "id": "21fe2c2222a96ffd232c",
+      "title": "Counting Down to 2027: Four - NASA Science (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFk0RWFPSkFRSTdDNUJENWlFSGxsRlc1V2J4LU4zUks3U2JQWjZrTDNYbkdwSVlZSHNWVm05V3g2eFQ0ZzBnOS1aV3B1YThyWnRzUXJhU1RoQ3c4MzcyeHVqQUtwRUF5ZnVBcVQtU05Fb0d1eTAxUWw3ZHdKOGo5cHdR?oc=5",
+      "summary": "Counting Down to 2027: Four NASA Science (.gov)",
+      "published": "2026-12-29T08:00:00+00:00",
+      "source": "NASA",
+      "category": "space",
+      "kind": "official",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "fallback",
+      "related": [
+        {
+          "id": "e299792739ade052b45a",
+          "title": "Counting Down to 2027: Three - NASA Science (.gov)",
+          "fi_title": null,
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOazdQaVhFeUc1UFZoTjFlclFHT0xRR2ZkSFA1X0s2TU1nWndxV1c0a3ZHT1c0b0o3WEtXV3JCNFJOYjdhZkw1SS1PRmhaa2JtRi1OcWlHWnhvSHlzNlhTYzdPOWlnMnd6WGFKUHdybm1raHVqM1ZERjlXSWRqaHhEczdqRQ?oc=5",
+          "source": "NASA",
+          "kind": "official",
+          "published": "2026-12-29T05:00:00+00:00",
+          "fi_summary": null,
+          "summary": "Counting Down to 2027: Three NASA Science (.gov)"
+        }
+      ],
+      "event_id": "21fe2c2222a96ffd232c"
     },
     {
       "image": null,
@@ -6183,18 +6515,18 @@
       "feed_mode": "fallback",
       "related": [
         {
-          "id": "7567661fda697400e212",
-          "title": "Counting Down to 2027: Two - NASA Science (.gov)",
+          "id": "21fe2c2222a96ffd232c",
+          "title": "Counting Down to 2027: Four - NASA Science (.gov)",
           "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYzkzSmJlQVJleHRxQW5EVUdXdlJ0SFNzalYzLWcyN3JJU3JRUTcwVnpuVmpqa0NNVDlGUTdVZXczX01nNGFETVY4NC0zSjhoVzFEM09OVG9MSmxRNTZFT3ZwZllYU3JOb2RXQUFTNmlUY2pNNl8tc0hCVUE3NDJWOA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFk0RWFPSkFRSTdDNUJENWlFSGxsRlc1V2J4LU4zUks3U2JQWjZrTDNYbkdwSVlZSHNWVm05V3g2eFQ0ZzBnOS1aV3B1YThyWnRzUXJhU1RoQ3c4MzcyeHVqQUtwRUF5ZnVBcVQtU05Fb0d1eTAxUWw3ZHdKOGo5cHdR?oc=5",
           "source": "NASA",
           "kind": "official",
-          "published": "2026-12-30T05:00:00+00:00",
+          "published": "2026-12-29T08:00:00+00:00",
           "fi_summary": null,
-          "summary": "Counting Down to 2027: Two NASA Science (.gov)"
+          "summary": "Counting Down to 2027: Four NASA Science (.gov)"
         }
       ],
-      "event_id": "7567661fda697400e212"
+      "event_id": "21fe2c2222a96ffd232c"
     },
     {
       "image": null,
@@ -6696,22 +7028,6 @@
     },
     {
       "image": null,
-      "id": "21fe2c2222a96ffd232c",
-      "title": "Counting Down to 2027: Four - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeFk0RWFPSkFRSTdDNUJENWlFSGxsRlc1V2J4LU4zUks3U2JQWjZrTDNYbkdwSVlZSHNWVm05V3g2eFQ0ZzBnOS1aV3B1YThyWnRzUXJhU1RoQ3c4MzcyeHVqQUtwRUF5ZnVBcVQtU05Fb0d1eTAxUWw3ZHdKOGo5cHdR?oc=5",
-      "summary": "Counting Down to 2027: Four NASA Science (.gov)",
-      "published": "2026-12-28T05:01:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "e6b366331e2cf3d56f48",
       "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
       "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
@@ -7026,96 +7342,6 @@
     },
     {
       "image": null,
-      "id": "84173384101dfd603f4d",
-      "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
-      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
-      "summary": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftoff occurred at 2:28 p.m. PST (5:28 p.m. EST / 2228 UTC).",
-      "published": "2026-12-26T16:07:23+00:00",
-      "source": "Spaceflight Now",
-      "category": "space",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "b73bc3d7fdf637b887b3",
-      "title": "U.S. Spacewalk 103 - NASA+ (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JT2g2Z28zUHJrQUlmRmVsaWRBWHNsYjZ2c05BMi0xblNwekM5X2x1LVFYXzdhNC1JYlpJVlJQQ1FHVEdITWtnV3FfUElTaGRHYkVtM1lXNENrZXVwQnRDZEp1aW1pbjg?oc=5",
-      "summary": "U.S. Spacewalk 103 NASA+ (.gov)",
-      "published": "2026-12-26T08:00:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "0d6532f1a7a839a6e37c",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
-      "published": "2026-12-26T05:05:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "6cd1306dc4d438fdc4d8",
-          "title": "APOD: 2026 December 26 - Starry Night by Jean-François Millet - NASA Science (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnkxRGFZTi1KbGlGWkE4X0pMcjdIVXJYaVdUbzFLQ051TW9ZdVFLYXROZ1M4OFdVeTBnUjhDeUxHMGx0VnlUTEEwcFZLaUs2cE5HZ09vU3J6V1hUVWdIWXRtZDlyUno4ZnNiREJ5NWd3WDBlbnNSSEdLcEViaWRSVlp5RjVYcmY4WW5LbEZjY1Z5cWIyeXBwRnh4Z0lIM2M?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-26T05:05:00+00:00",
-          "fi_summary": null,
-          "summary": "APOD: 2026 December 26 - Starry Night by Jean-François Millet NASA Science (.gov)"
-        }
-      ],
-      "event_id": "0d6532f1a7a839a6e37c"
-    },
-    {
-      "image": null,
-      "id": "6cd1306dc4d438fdc4d8",
-      "title": "APOD: 2026 December 26 - Starry Night by Jean-François Millet - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMnkxRGFZTi1KbGlGWkE4X0pMcjdIVXJYaVdUbzFLQ051TW9ZdVFLYXROZ1M4OFdVeTBnUjhDeUxHMGx0VnlUTEEwcFZLaUs2cE5HZ09vU3J6V1hUVWdIWXRtZDlyUno4ZnNiREJ5NWd3WDBlbnNSSEdLcEViaWRSVlp5RjVYcmY4WW5LbEZjY1Z5cWIyeXBwRnh4Z0lIM2M?oc=5",
-      "summary": "APOD: 2026 December 26 - Starry Night by Jean-François Millet NASA Science (.gov)",
-      "published": "2026-12-26T05:05:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "0d6532f1a7a839a6e37c",
-          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-          "fi_title": null,
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-26T05:05:00+00:00",
-          "fi_summary": null,
-          "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]"
-        }
-      ],
-      "event_id": "0d6532f1a7a839a6e37c"
-    },
-    {
-      "image": null,
       "id": "fb66b7d2b18afd171836",
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -7145,80 +7371,6 @@
       "language": null,
       "feed_mode": "direct",
       "related": []
-    },
-    {
-      "image": null,
-      "id": "a87bfd12645aa63763c3",
-      "title": "Ground view: liftoff of first Ariane 6 with P160C-based boosters - ESA",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX1M3c1lSRE04Snl1QUxTdjZzdGpKYTd2ZHpHbFM2OGxROGJFT2dpRjJFSFNJazFaZGhvTWtIejNKZTJBMjNGNmgtT0lldF91ZDlCMWRlLUdmSFJlNldPQlc0UWtzSTJMbUVjbFJhc2JjN1lTYjUtRzFzYkNiVUxOeTBNM1FjcVUxSzBQbmNPbDdwOW8?oc=5",
-      "summary": "Ground view: liftoff of first Ariane 6 with P160C-based boosters ESA",
-      "published": "2026-12-25T11:31:52+00:00",
-      "source": "ESA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "8d0a388468812d0c4afb",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-      "published": "2026-12-25T05:05:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": [
-        {
-          "id": "42354ce5f3c2943ca586",
-          "title": "APOD: 2026 December 25 - Star Forming Region S106: The Celestial Snow Angel - NASA Science (.gov)",
-          "fi_title": null,
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUF6T0w3MlBUTXc0M3NybVJiODhZUDVIbERaYmQ5VldnUkdleFVQT0tZV0ZNd0dBRk51LXEwQXA5bVhTYlluNV9YVnlzeFZybVNVS0tGWmFIWnR3MmxrS1dtZHZkS2FjMDBCMWtxU0EzM05vcWJDOHNsSWFqMkswdUZIWFNaSkhMWFpXSnJsdEpyN1hjRDRSQ1VKdlRRMTJ6VUppWVRydy1fVThLZlpNWA?oc=5",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-25T05:05:00+00:00",
-          "fi_summary": null,
-          "summary": "APOD: 2026 December 25 - Star Forming Region S106: The Celestial Snow Angel NASA Science (.gov)"
-        }
-      ],
-      "event_id": "42354ce5f3c2943ca586"
-    },
-    {
-      "image": null,
-      "id": "42354ce5f3c2943ca586",
-      "title": "APOD: 2026 December 25 - Star Forming Region S106: The Celestial Snow Angel - NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTUF6T0w3MlBUTXc0M3NybVJiODhZUDVIbERaYmQ5VldnUkdleFVQT0tZV0ZNd0dBRk51LXEwQXA5bVhTYlluNV9YVnlzeFZybVNVS0tGWmFIWnR3MmxrS1dtZHZkS2FjMDBCMWtxU0EzM05vcWJDOHNsSWFqMkswdUZIWFNaSkhMWFpXSnJsdEpyN1hjRDRSQ1VKdlRRMTJ6VUppWVRydy1fVThLZlpNWA?oc=5",
-      "summary": "APOD: 2026 December 25 - Star Forming Region S106: The Celestial Snow Angel NASA Science (.gov)",
-      "published": "2026-12-25T05:05:00+00:00",
-      "source": "NASA",
-      "category": "space",
-      "kind": "official",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "fallback",
-      "related": [
-        {
-          "id": "8d0a388468812d0c4afb",
-          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-          "fi_title": null,
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-          "source": "NASA",
-          "kind": "official",
-          "published": "2026-12-25T05:05:00+00:00",
-          "fi_summary": null,
-          "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]"
-        }
-      ],
-      "event_id": "42354ce5f3c2943ca586"
     },
     {
       "image": null,
@@ -7478,54 +7630,6 @@
     },
     {
       "image": null,
-      "id": "76fbedcbe47c6038bc06",
-      "title": "Doing More for Less in Space",
-      "url": "https://arxiv.org/abs/2612.40021",
-      "summary": "arXiv:2612.40021v1 Announce Type: new Abstract: The United States faces a fundamental challenge in space exploration: how to maximize scientific and operational returns in an environment of increasingly constrained resources. Doing more for less is not simply trying to reduce mission costs whenever possible. It also demands a critical examination of the institutional practices, technical requirements, and funding mechanisms that determine how eff",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "1fb552955ad509175158",
-      "title": "Conversion of a Telecommunications Antenna into a Radio Telescope: Laser-Scanning Metrology of the Complete Cassegrain Beam-Waveguide System",
-      "url": "https://arxiv.org/abs/2612.40293",
-      "summary": "arXiv:2612.40293v1 Announce Type: new Abstract: Redundant telecommunications antennas are increasingly being converted into radio telescopes, but the surface accuracy and optical alignment of their reflectors often remain unverified after decades of operation. Radio telescope efficiency estimates commonly consider only the main reflector (MR), sometimes including the sub-reflector (SR), while beam-waveguide (BWG) mirrors are rarely assessed. We r",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "3ae6fb653ae43388aa67",
-      "title": "Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy",
-      "url": "https://arxiv.org/abs/2612.40552",
-      "summary": "arXiv:2612.40552v1 Announce Type: new Abstract: Next-generation radio observatories such as the Square Kilometre Array Observatory (SKAO) combine unprecedented instrumental complexity with data rates measured in terabytes per second. The software stacks that control these arrays, the operations teams that run them, and the scientific workflows that exploit their data are all approaching the limits of what conventional human-scale practice can sus",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source": "arXiv – astrofysiikka",
-      "category": "space",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "7e12c791861cb19e1b33",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -7674,22 +7778,23 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
       "name": "ESA",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T01:31:01.464445+00:00",
-      "failures": 1
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
+      "failures": 0
     },
     {
       "name": "SpaceNews",
@@ -7698,8 +7803,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7709,8 +7814,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7720,8 +7825,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7731,19 +7836,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T01:31:01.464445+00:00",
-      "failures": 1
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
+      "failures": 0
     },
     {
       "name": "Meduza (EN)",
@@ -7752,8 +7858,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7763,8 +7869,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7774,19 +7880,20 @@
       "count": 19,
       "mode": "direct",
       "kind": "state",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T01:01:36.147440+00:00",
-      "failures": 2
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
+      "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
@@ -7795,19 +7902,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T01:31:01.464445+00:00",
-      "failures": 1
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
+      "failures": 0
     },
     {
       "name": "OpenAI",
@@ -7816,19 +7924,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T01:31:01.464445+00:00",
-      "failures": 1
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7837,8 +7946,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7848,8 +7957,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7859,8 +7968,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7870,8 +7979,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7881,8 +7990,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7892,8 +8001,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7903,19 +8012,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
       "name": "EU – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T01:31:01.464445+00:00",
-      "failures": 1
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
+      "failures": 0
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -7924,8 +8034,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7935,8 +8045,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7946,8 +8056,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7957,8 +8067,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7968,8 +8078,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7979,8 +8089,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -7990,8 +8100,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8001,8 +8111,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8012,8 +8122,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8023,8 +8133,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8034,8 +8144,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8045,8 +8155,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8056,8 +8166,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8067,8 +8177,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8078,8 +8188,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     },
     {
@@ -8089,19 +8199,12 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-01T02:01:17.299848+00:00",
-      "last_success": "2027-01-01T02:01:17.299848+00:00",
+      "checked": "2027-01-01T02:30:59.682238+00:00",
+      "last_success": "2027-01-01T02:30:59.682238+00:00",
       "failures": 0
     }
   ],
-  "errors": [
-    "ESA",
-    "Kyiv Independent",
-    "Yle – uutishaku",
-    "ISW – uutishaku",
-    "Google DeepMind",
-    "EU – uutishaku"
-  ],
+  "errors": [],
   "ai_usage": {
     "day": "2027-01-01",
     "calls": 1,
