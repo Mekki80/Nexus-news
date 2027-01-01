@@ -1,8 +1,24 @@
 {
-  "updated": "2027-01-01T00:30:59.813485+00:00",
-  "last_attempt": "2027-01-01T00:30:59.813485+00:00",
+  "updated": "2027-01-01T01:01:36.147440+00:00",
+  "last_attempt": "2027-01-01T01:01:36.147440+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "c8729f51f52e5fc1727e",
+      "title": "Russian troops liberate 321 populated areas in 2026",
+      "url": "https://tass.com/politics/2243991",
+      "summary": "By the end of 2026, major cities were also liberated, including Konstantinovka, Dobropolye, Gulyaypole, and Orekhov",
+      "published": "2026-12-31T23:14:00+00:00",
+      "source": "TASS",
+      "category": "ukraine",
+      "kind": "state",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "8aa28e8b0a9482f59d60",
@@ -5285,22 +5301,6 @@
     },
     {
       "image": null,
-      "id": "f59e09407ab86df7c609",
-      "title": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne - The Kyiv Independent",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVNjc1dYSHoxeU1ULTNxR0duQWRTeGg2Tk9ZcXRYVF8yOE5nNEJIS1l6UEtDb0M2VHRneFNEQU9aUU1PdHFiMTdYRElCb3FzZXA1WGl4M3plaDJqd0pnUURhbzBfQWRMbW9TMUt2SV9VSE14MktJV1c4VE5QNFBUNi1BOURhSjJ3OEptTXJHLUJwSVpFaW1vaW9RQzZLcldTd1FxS2EybEwzMzdFVDcwVDNjOWF5cjIwS0t6bzZlaFFUOW9lNzVqbFpIUGVSY1BHT0FrWGplOE95VjRT?oc=5",
-      "summary": "Court sentences man to 15 years in prison for attempting to coordinate Russian strikes on military targets in Rivne The Kyiv Independent",
-      "published": "2026-12-30T04:53:48+00:00",
-      "source": "Kyiv Independent – uutishaku",
-      "category": "ukraine",
-      "kind": "media",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "search",
-      "related": []
-    },
-    {
-      "image": null,
       "id": "6786eb116754e9ca5290",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -7677,8 +7677,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7688,8 +7688,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7699,20 +7699,19 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "ok": false,
+      "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
       "last_success": "2027-01-01T00:30:59.813485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "European Spaceflight",
@@ -7721,8 +7720,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7732,19 +7731,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
+      "failures": 0
     },
     {
       "name": "Meduza (EN)",
@@ -7753,8 +7753,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7764,8 +7764,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7775,19 +7775,20 @@
       "count": 20,
       "mode": "direct",
       "kind": "state",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
+      "failures": 0
     },
     {
       "name": "Reuters – uutishaku",
@@ -7796,19 +7797,20 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "ISW – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
+      "failures": 0
     },
     {
       "name": "OpenAI",
@@ -7817,8 +7819,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7827,9 +7829,9 @@
       "ok": false,
       "error": "ValueError",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
       "last_success": "2026-12-31T23:31:00.617088+00:00",
-      "failures": 2
+      "failures": 3
     },
     {
       "name": "Hugging Face",
@@ -7838,8 +7840,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7849,8 +7851,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7860,8 +7862,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7871,8 +7873,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7882,41 +7884,40 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
       "last_success": "2027-01-01T00:30:59.813485+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NATO – uutishaku",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
-      "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
-    },
-    {
-      "name": "EU – uutishaku",
-      "category": "ukraine",
       "ok": true,
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
+    },
+    {
+      "name": "EU – uutishaku",
+      "category": "ukraine",
+      "ok": false,
+      "error": "HTTPError 429",
+      "kind": "official",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "failures": 1
     },
     {
       "name": "Yhdysvaltain hallinto – uutishaku",
@@ -7924,9 +7925,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
       "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Kyiv Independent – uutishaku",
@@ -7935,8 +7936,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7946,19 +7947,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "Microsoft AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
+      "failures": 0
     },
     {
       "name": "NVIDIA – uutishaku",
@@ -7967,19 +7969,20 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "Meta AI – uutishaku",
       "category": "ai",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2026-12-31T23:31:00.617088+00:00",
-      "failures": 2
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
+      "failures": 0
     },
     {
       "name": "IEEE Spectrum – Robotics",
@@ -7988,8 +7991,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -7999,8 +8002,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -8010,8 +8013,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -8021,8 +8024,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -8032,29 +8035,31 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
       "name": "JPL – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
+      "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 12,
+      "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
+      "failures": 0
     },
     {
       "name": "Arianespace – uutishaku",
@@ -8062,9 +8067,9 @@
       "ok": false,
       "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
       "last_success": "2027-01-01T00:01:28.979102+00:00",
-      "failures": 1
+      "failures": 2
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -8073,8 +8078,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     },
     {
@@ -8084,22 +8089,17 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-01T00:30:59.813485+00:00",
-      "last_success": "2027-01-01T00:30:59.813485+00:00",
+      "checked": "2027-01-01T01:01:36.147440+00:00",
+      "last_success": "2027-01-01T01:01:36.147440+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Kyiv Independent",
-    "Yle – uutishaku",
-    "ISW – uutishaku",
+    "NASASpaceflight",
     "Google DeepMind",
-    "NATO – uutishaku",
+    "Suomen viranomaiset – uutishaku",
+    "EU – uutishaku",
     "Yhdysvaltain hallinto – uutishaku",
-    "Microsoft AI – uutishaku",
-    "Meta AI – uutishaku",
-    "JPL – uutishaku",
-    "Blue Origin – uutishaku",
     "Arianespace – uutishaku"
   ],
   "ai_usage": {
