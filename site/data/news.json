@@ -1,8 +1,136 @@
 {
-  "updated": "2027-01-02T04:30:54.431849+00:00",
-  "last_attempt": "2027-01-02T04:30:54.431849+00:00",
+  "updated": "2027-01-02T05:01:07.141791+00:00",
+  "last_attempt": "2027-01-02T05:01:07.141791+00:00",
   "trigger": "workflow_dispatch",
   "items": [
+    {
+      "image": null,
+      "id": "485af53fde999bc47125",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typic",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "ba0a228608fda3dd98ec",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "b65ad9d3af34449a2afb",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on syntheti",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "2ae24ef105e29c020c97",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomp",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "ab514f9576452e7ef678",
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 eva",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "a08aeae5eb2a99c72e0d",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an arti",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "88c61c1528db3b575e62",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglei",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 55,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
+    {
+      "image": null,
+      "id": "6570ac13f8cb99410f8e",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a st",
+      "published": "2027-01-02T05:00:00+00:00",
+      "source": "arXiv – tekoäly",
+      "category": "ai",
+      "kind": "research",
+      "topic_hint": null,
+      "score": 70,
+      "language": null,
+      "feed_mode": "direct",
+      "related": []
+    },
     {
       "image": null,
       "id": "b2c8602fec773d8723e5",
@@ -851,134 +979,6 @@
       "kind": "official",
       "topic_hint": null,
       "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "485af53fde999bc47125",
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-      "url": "https://arxiv.org/abs/2612.49216",
-      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typic",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "ba0a228608fda3dd98ec",
-      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-      "url": "https://arxiv.org/abs/2612.49247",
-      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "b65ad9d3af34449a2afb",
-      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "url": "https://arxiv.org/abs/2612.49257",
-      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on syntheti",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "2ae24ef105e29c020c97",
-      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-      "url": "https://arxiv.org/abs/2612.49295",
-      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomp",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "ab514f9576452e7ef678",
-      "title": "On the reliability of introspective self-reports in language models",
-      "url": "https://arxiv.org/abs/2612.49305",
-      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 eva",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 70,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "a08aeae5eb2a99c72e0d",
-      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
-      "url": "https://arxiv.org/abs/2612.49306",
-      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an arti",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "88c61c1528db3b575e62",
-      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
-      "url": "https://arxiv.org/abs/2612.49312",
-      "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglei",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 55,
-      "language": null,
-      "feed_mode": "direct",
-      "related": []
-    },
-    {
-      "image": null,
-      "id": "6570ac13f8cb99410f8e",
-      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
-      "url": "https://arxiv.org/abs/2612.49335",
-      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a st",
-      "published": "2027-01-01T05:00:00+00:00",
-      "source": "arXiv – tekoäly",
-      "category": "ai",
-      "kind": "research",
-      "topic_hint": null,
-      "score": 70,
       "language": null,
       "feed_mode": "direct",
       "related": []
@@ -7787,11 +7787,11 @@
       "name": "NASA",
       "category": "space",
       "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "count": 35,
+      "mode": "fallback",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7801,8 +7801,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7812,8 +7812,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7823,8 +7823,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7834,8 +7834,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7845,19 +7845,20 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
       "name": "Kyiv Independent",
       "category": "ukraine",
-      "ok": false,
-      "error": "HTTPError 429",
+      "ok": true,
+      "count": 35,
+      "mode": "fallback",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:01:07.088822+00:00",
-      "failures": 1
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
+      "failures": 0
     },
     {
       "name": "Meduza (EN)",
@@ -7866,8 +7867,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7877,8 +7878,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7888,31 +7889,29 @@
       "count": 1,
       "mode": "direct",
       "kind": "state",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
       "name": "Yle – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
       "last_success": "2027-01-02T04:30:54.431849+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Reuters – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
       "last_success": "2027-01-02T04:30:54.431849+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "ISW – uutishaku",
@@ -7921,8 +7920,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7932,8 +7931,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7943,8 +7942,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7954,8 +7953,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7965,8 +7964,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7976,8 +7975,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7987,8 +7986,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -7998,20 +7997,19 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
       "name": "Suomen viranomaiset – uutishaku",
       "category": "ukraine",
-      "ok": true,
-      "count": 35,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
       "last_success": "2027-01-02T04:30:54.431849+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "NATO – uutishaku",
@@ -8020,8 +8018,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8031,8 +8029,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8042,8 +8040,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8053,8 +8051,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8064,8 +8062,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8075,8 +8073,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8086,8 +8084,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8097,8 +8095,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8108,8 +8106,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8119,8 +8117,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8130,20 +8128,19 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
       "name": "arXiv – robotiikka",
       "category": "ai",
-      "ok": true,
-      "count": 8,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "research",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
       "last_success": "2027-01-02T04:30:54.431849+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "SpaceX – uutishaku",
@@ -8152,8 +8149,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
@@ -8163,31 +8160,29 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
       "name": "Blue Origin – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
       "last_success": "2027-01-02T04:30:54.431849+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Arianespace – uutishaku",
       "category": "space",
-      "ok": true,
-      "count": 12,
-      "mode": "search",
+      "ok": false,
+      "error": "HTTPError 429",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
       "last_success": "2027-01-02T04:30:54.431849+00:00",
-      "failures": 0
+      "failures": 1
     },
     {
       "name": "Euroopan avaruusteollisuus – uutishaku",
@@ -8196,24 +8191,29 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
-      "last_success": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
+      "last_success": "2027-01-02T05:01:07.141791+00:00",
       "failures": 0
     },
     {
       "name": "arXiv – astrofysiikka",
       "category": "space",
-      "ok": true,
-      "count": 8,
-      "mode": "direct",
+      "ok": false,
+      "error": "ValueError",
       "kind": "research",
-      "checked": "2027-01-02T04:30:54.431849+00:00",
+      "checked": "2027-01-02T05:01:07.141791+00:00",
       "last_success": "2027-01-02T04:30:54.431849+00:00",
-      "failures": 0
+      "failures": 1
     }
   ],
   "errors": [
-    "Kyiv Independent"
+    "Yle – uutishaku",
+    "Reuters – uutishaku",
+    "Suomen viranomaiset – uutishaku",
+    "arXiv – robotiikka",
+    "Blue Origin – uutishaku",
+    "Arianespace – uutishaku",
+    "arXiv – astrofysiikka"
   ],
   "ai_usage": {
     "day": "2027-01-02",
