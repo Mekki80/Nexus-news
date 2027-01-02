@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-02T03:29:55.444390+00:00",
-  "last_attempt": "2027-01-02T03:29:55.444390+00:00",
-  "trigger": "schedule",
+  "updated": "2027-01-02T03:32:05.170921+00:00",
+  "last_attempt": "2027-01-02T03:32:05.170921+00:00",
+  "trigger": "workflow_dispatch",
   "items": [
     {
       "image": null,
@@ -7790,8 +7790,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7801,8 +7801,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7812,20 +7812,19 @@
       "count": 8,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
       "name": "NASASpaceflight",
       "category": "space",
-      "ok": true,
-      "count": 10,
-      "mode": "direct",
+      "ok": false,
+      "error": "HTTPError 403",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
-      "failures": 0
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:01:04.157515+00:00",
+      "failures": 1
     },
     {
       "name": "European Spaceflight",
@@ -7834,8 +7833,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7845,8 +7844,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7856,8 +7855,8 @@
       "count": 35,
       "mode": "fallback",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7867,8 +7866,8 @@
       "count": 27,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7878,8 +7877,8 @@
       "count": 12,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7889,8 +7888,8 @@
       "count": 2,
       "mode": "direct",
       "kind": "state",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7900,8 +7899,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7911,8 +7910,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7922,8 +7921,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7933,19 +7932,20 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "error": "ValueError",
+      "ok": true,
+      "count": 35,
+      "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T02:01:07.745310+00:00",
-      "failures": 3
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
+      "failures": 0
     },
     {
       "name": "Hugging Face",
@@ -7954,8 +7954,8 @@
       "count": 35,
       "mode": "direct",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7965,8 +7965,8 @@
       "count": 20,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7976,8 +7976,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7987,8 +7987,8 @@
       "count": 10,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -7998,8 +7998,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8009,8 +8009,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8020,8 +8020,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8031,8 +8031,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8042,8 +8042,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8053,8 +8053,8 @@
       "count": 35,
       "mode": "search",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8064,8 +8064,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8075,8 +8075,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8086,8 +8086,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8097,8 +8097,8 @@
       "count": 35,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8108,8 +8108,8 @@
       "count": 30,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8119,8 +8119,8 @@
       "count": 15,
       "mode": "direct",
       "kind": "media",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8130,8 +8130,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8141,8 +8141,8 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8152,8 +8152,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8163,8 +8163,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8174,8 +8174,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8185,8 +8185,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8196,8 +8196,8 @@
       "count": 12,
       "mode": "search",
       "kind": "official",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     },
     {
@@ -8207,122 +8207,144 @@
       "count": 8,
       "mode": "direct",
       "kind": "research",
-      "checked": "2027-01-02T03:29:55.444390+00:00",
-      "last_success": "2027-01-02T03:29:55.444390+00:00",
+      "checked": "2027-01-02T03:32:05.170921+00:00",
+      "last_success": "2027-01-02T03:32:05.170921+00:00",
       "failures": 0
     }
   ],
   "errors": [
-    "Google DeepMind"
+    "NASASpaceflight"
   ],
   "ai_usage": {
     "day": "2027-01-02",
     "calls": 2,
-    "last_call": "2027-01-02T03:29:55.444390+00:00",
+    "last_call": "2027-01-02T03:32:05.170921+00:00",
     "status": "scheduled_pause"
   },
   "digest": {
-    "day": "2027-01-01",
-    "generated": "2027-01-01T03:30:55.952026+00:00",
-    "period_start": "2026-12-31T03:30:55.952026+00:00",
-    "previous_start": "2026-12-30T03:30:55.952026+00:00",
+    "day": "2027-01-02",
+    "generated": "2027-01-02T03:32:05.170921+00:00",
+    "period_start": "2027-01-01T03:32:05.170921+00:00",
+    "previous_start": "2026-12-31T03:32:05.170921+00:00",
     "sections": {
       "space": [
         {
           "type": "havainto",
-          "text": "Yhdysvalloissa presidentti on allekirjoittanut vuoden 2026 NASA-valtuutuslain, joka antaa lainsäädännöllistä suuntaa ja valtuuttaa virastolle rahoitustasot tilikaudelle 2027.",
+          "text": "Italian rahoitusmarkkinavalvoja CONSOB on jatkanut suomalaisen ICEYEn tekemän 2,05 miljardin euron Avio-ostotarjouksen tarkastelua 15 päivän keskeytyksen jälkeen. ICEYEn mukaan viranomainen on määrännyt käsittelyn jatkumaan.",
           "sources": [
-            "dfdce0165ba5a48d1566"
+            "06d575f3d0dc4da52a07"
           ]
         },
         {
-          "type": "epävarmuus",
-          "text": "Britannian hallitus ei ole esittänyt nimenomaisia takeita siitä, ettei maan pääsyä SpaceX:n Starshield-satelliittiviestintäpalveluun rajoitettaisi.",
+          "type": "havainto",
+          "text": "Tutkijat ovat julkaisseet avoimen lähdekoodin PROTEUS-mallinnuskehyksen, joka simuloi kiviplaneettojen sisäosien ja kaasukehän kytkettyä kehitystä. Aineistosta ei voida kuitenkaan päätellä sen laajempaa käytännön merkitystä avaruusohjelmien aikatauluille.",
           "sources": [
-            "04d4a4d9b4871c7dc36a"
+            "0b25bd9085a0005aa5cf"
           ]
         }
       ],
       "ukraine": [
         {
-          "type": "epävarmuus",
-          "text": "Uudenvuoden tulitauon raportoidaan pitävän suurelta osin, vaikka molemmat osapuolet väittävät toistensa tehneen rikkomuksia. Ukrainan mukaan iskujen seurauksena on tullut uhreja ja energiainfrastruktuuriin kohdistuneet iskut ovat aiheuttaneet laajoja sähkökatkoja.",
+          "type": "muutos",
+          "text": "Edeltävällä jaksolla osapuolten välisen 48 tunnin uudenvuoden tulitauon raportoitiin pitkälti pitävän vankienvaihdon yhteydessä rikkomusväitteistä huolimatta. Viimeisen 24 tunnin aikana tilanne muuttui, ja osapuolet syyttivät toisiaan tuhansista tulitaukorikkomuksista ennen sopimuksen umpeutumista.",
           "sources": [
             "4ac98e53006750fd798b",
-            "c07b2285260cc29cec09",
-            "fa394f9ba96aba0afbba"
+            "9bfc2d524e22d6e1603c"
           ]
         },
         {
           "type": "propaganda",
-          "text": "Venäjän valtiollisen median mukaan Kurskin alueen kuvernööri väittää ukrainalaisiskun uhriluvun Lgovissa nousseen 21 henkilöön. Väitteelle ei ole aineistossa riippumatonta vahvistusta.",
+          "text": "Venäjän valtiollinen uutistoimisto TASS väittää Ukrainan rikkoneen tulitaukoa 4 007 kertaa tammikuun 1. päivään mennessä. Väitettä ei voida aineiston perusteella riippumattomasti vahvistaa, ja se edustaa Venäjän valtionjohdon tiedotuslinjaa.",
           "sources": [
-            "d149bd9cf672b9d6a36f"
+            "6e1ae4534427d0b286e3"
+          ]
+        },
+        {
+          "type": "merkitys",
+          "text": "Puolan pääministeri Donald Tusk varoitti uutislähteen mukaan Venäjän hybridioperaatioiden mahdollisesta merkittävästä kiihtymisestä vuonna 2027. Aineisto ei kuitenkaan sisällä arvioita konkreettisista rintamamuutoksista tai Naton vastatoimista.",
+          "sources": [
+            "b8ae7820eaa6aad8e486"
           ]
         }
       ],
       "ai": [
         {
           "type": "havainto",
-          "text": "Lääketieteellisessä tutkimuksessa selvitetään suoritettavien hoitosuositusgraafien kykyä parantaa suurten kielimallien päätöksentekoa akuutin myelooisen leukemian hoidon arvioinnissa.",
+          "text": "Mistral AI on esitellyt Crashtral-nimisen perusmallin fysiikan mallinnukseen (Mistral Crash Dynamics). Mallin teknisestä suorituskyvystä tai käytännön sovelluskohteista ei ole aineistossa tarkempia tietoja.",
           "sources": [
-            "56754c85d34fe5ae64a6"
+            "e9f7ab861f1d42194251"
           ]
         },
         {
           "type": "havainto",
-          "text": "Robotiikkatutkimuksessa tuodaan esille, että puhtailla laboratoriomateriaaleilla koulutetut visio-kieli-toiminta-mallit heikkenevät jyrkästi kohdatessaan uusia tekstuureja, valaistusmuutoksia ja epäjärjestystä fyysisessä ympäristössä.",
+          "text": "Uusissa tutkimusjulkaisuissa esiteltiin SLMCoach-menetelmä pienten kielimallien päättelyn tehostamiseksi reunalaitteilla sekä OpenLAM-perusmalli robottien ohjaukseen. Tutkimukset keskittyvät muistinkäytön optimointiin ja toimintojen oppimiseen merkitsemättömästä videomateriaalista.",
           "sources": [
-            "d10d695d935cb159a114"
-          ]
-        },
-        {
-          "type": "merkitys",
-          "text": "Tekoälyprojekteja ja -tuotteita arvioivissa katsauksissa nostetaan esille vaikeudet kaupallistamisessa sekä odotusten alitukset useiden hankkeiden ja yritysten sulkeutuessa tai kohdatessa viivästyksiä.",
-          "sources": [
-            "6d27551caca933060fb2"
+            "485af53fde999bc47125",
+            "4db45550db8661ae0734"
           ]
         }
       ]
     },
     "sources": {
-      "dfdce0165ba5a48d1566": {
-        "id": "dfdce0165ba5a48d1566",
+      "06d575f3d0dc4da52a07": {
+        "id": "06d575f3d0dc4da52a07",
         "category": "space",
         "period": "current",
-        "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
-        "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aero",
-        "source": "NASA",
-        "kind": "official",
-        "published": "2027-01-01T03:02:03+00:00",
-        "url": "https://www.nasa.gov/news-release/nasa/"
-      },
-      "04d4a4d9b4871c7dc36a": {
-        "id": "04d4a4d9b4871c7dc36a",
-        "category": "space",
-        "period": "previous",
-        "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
-        "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguards protecting the country’s access to St",
+        "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+        "summary": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. In a 30 December announcement, ICEYE confirmed that “CONSOB has ordered the resumpti",
         "source": "European Spaceflight",
         "kind": "media",
-        "published": "2026-12-30T07:29:00+00:00",
-        "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/"
+        "published": "2027-01-01T06:00:51+00:00",
+        "url": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/"
       },
-      "d149bd9cf672b9d6a36f": {
-        "id": "d149bd9cf672b9d6a36f",
+      "0b25bd9085a0005aa5cf": {
+        "id": "0b25bd9085a0005aa5cf",
+        "category": "space",
+        "period": "current",
+        "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
+        "summary": "arXiv:2612.49162v1 Announce Type: new Abstract: PROTEUS (https://proteus-framework.org) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time. A simulation begins in the magma ocean ep",
+        "source": "arXiv – astrofysiikka",
+        "kind": "research",
+        "published": "2027-01-01T05:00:00+00:00",
+        "url": "https://arxiv.org/abs/2612.49162"
+      },
+      "6e1ae4534427d0b286e3": {
+        "id": "6e1ae4534427d0b286e3",
         "category": "ukraine",
         "period": "current",
-        "title": "Death toll from Ukrainian attack on Lgov increased to 21 — governor",
-        "summary": "A day of mourning will be declared in the Kursk Region on January 2",
+        "title": "New Year ceasefire ends",
+        "summary": "As of January 1, Ukraine violated the ceasefire 4,007 times",
         "source": "TASS",
         "kind": "state",
-        "published": "2026-12-31T11:01:14+00:00",
-        "url": "https://tass.com/emergencies/2243899"
+        "published": "2027-01-01T21:25:26+00:00",
+        "url": "https://tass.com/defense/2244141"
+      },
+      "9bfc2d524e22d6e1603c": {
+        "id": "9bfc2d524e22d6e1603c",
+        "category": "ukraine",
+        "period": "current",
+        "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
+        "summary": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires Reuters",
+        "source": "Reuters – uutishaku",
+        "kind": "media",
+        "published": "2027-01-01T22:42:59+00:00",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5"
+      },
+      "b8ae7820eaa6aad8e486": {
+        "id": "b8ae7820eaa6aad8e486",
+        "category": "ukraine",
+        "period": "current",
+        "title": "Hybrid warfare from Russia 'may intensify significantly' in 2027, Donald Tusk says - The Kyiv Independent",
+        "summary": "Hybrid warfare from Russia 'may intensify significantly' in 2027, Donald Tusk says The Kyiv Independent",
+        "source": "Kyiv Independent – uutishaku",
+        "kind": "media",
+        "published": "2027-01-01T20:10:34+00:00",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDF4XzJRaWY4THBiV1NNb0dYUzZBRnc4TEZtY1ZybEhQSTJPbzJDTWNEYXAwU2FJUUxDVmxQX1NfeUJrdUl3dEhla3diWU9uYlVNYURDbXBQbS1yZmJ6T1B5VUZwT28zckxSNkR6eHFIMklYU0MtX1J0Tl9YS252SGRlWWs4LVM1UzI0WXlReEFZU0hBTjVXOWZIaThTdXI3cGVvc0RUOTR3alBB?oc=5"
       },
       "4ac98e53006750fd798b": {
         "id": "4ac98e53006750fd798b",
         "category": "ukraine",
-        "period": "current",
+        "period": "previous",
         "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
         "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
         "source": "BBC – Europe",
@@ -8330,65 +8352,43 @@
         "published": "2026-12-31T20:15:31+00:00",
         "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
       },
-      "fa394f9ba96aba0afbba": {
-        "id": "fa394f9ba96aba0afbba",
-        "category": "ukraine",
-        "period": "current",
-        "title": "Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire - The Kyiv Independent",
-        "summary": "Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire The Kyiv Independent",
-        "source": "Kyiv Independent – uutishaku",
-        "kind": "media",
-        "published": "2026-12-31T14:46:52+00:00",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTEg2WUJXdnpBdTZHS002NGcwelJQZGhadjNXYjR5em1vd1pZal9sdFNwdzc3dVJ6ZTNFU0hRdGs4M3pmanBrSF9OUFlkQUt3UXJLb0lIdGVyVFJuRTZVcElUTGh4blk3dTFTZXFNczVpOWpGRFEtNnNNdFJBQWczNGF0M2I4MHp6UnJLMkQ3WXFqZ3FXU2hQWmVCbEliWXVsMXNySllvU0YxSnd2NllGYVhHNDVVcC1mZHVmaGlSdXYxZ0doMDRXWVJmeXVrdnhEODluNzdEU1czd00?oc=5"
-      },
-      "c07b2285260cc29cec09": {
-        "id": "c07b2285260cc29cec09",
-        "category": "ukraine",
-        "period": "current",
-        "title": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire - The Kyiv Independent",
-        "summary": "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire The Kyiv Independent",
-        "source": "Kyiv Independent – uutishaku",
-        "kind": "media",
-        "published": "2026-12-31T13:34:51+00:00",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVdVQVp1QjJOQUNib1gwcUhJVTd4NmxtLVJaalhNeFlSVG03WmVkNXBVVGIyOG5XNWp5SHBXSzRVRzhaS3JKSVhqVkt1V0FCc0JwOVlHX3podV9fekdoQURObUhVaTRwU0xkZHpkNWZpQ1czdnRMVmtQaEdUY1cyVlJ3R0Exd05tbWZZYVJsNzdNUUlhNWN6eW92QVM1dF9RM0w2TGxjbjJvSXRWSS0tUW1RNjc?oc=5"
-      },
-      "56754c85d34fe5ae64a6": {
-        "id": "56754c85d34fe5ae64a6",
+      "e9f7ab861f1d42194251": {
+        "id": "e9f7ab861f1d42194251",
         "category": "ai",
         "period": "current",
-        "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
-        "summary": "arXiv:2612.47207v1 Announce Type: new Abstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Method",
+        "title": "Mistral Crash Dynamics (Crashtral): physics foundation model - Mistral AI",
+        "summary": "Mistral Crash Dynamics (Crashtral): physics foundation model Mistral AI",
+        "source": "Mistral AI – uutishaku",
+        "kind": "official",
+        "published": "2027-01-01T13:17:23+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5"
+      },
+      "485af53fde999bc47125": {
+        "id": "485af53fde999bc47125",
+        "category": "ai",
+        "period": "current",
+        "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+        "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead",
         "source": "arXiv – tekoäly",
         "kind": "research",
-        "published": "2026-12-31T05:00:00+00:00",
-        "url": "https://arxiv.org/abs/2612.47207"
+        "published": "2027-01-01T05:00:00+00:00",
+        "url": "https://arxiv.org/abs/2612.49216"
       },
-      "6d27551caca933060fb2": {
-        "id": "6d27551caca933060fb2",
+      "4db45550db8661ae0734": {
+        "id": "4db45550db8661ae0734",
         "category": "ai",
         "period": "current",
-        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-        "source": "TechCrunch – AI",
-        "kind": "media",
-        "published": "2026-12-31T18:30:00+00:00",
-        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
-      },
-      "d10d695d935cb159a114": {
-        "id": "d10d695d935cb159a114",
-        "category": "ai",
-        "period": "current",
-        "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
-        "summary": "arXiv:2612.47340v1 Announce Type: new Abstract: Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clea",
+        "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+        "summary": "arXiv:2612.49308v1 Announce Type: new Abstract: Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across emb",
         "source": "arXiv – robotiikka",
         "kind": "research",
-        "published": "2026-12-31T05:00:00+00:00",
-        "url": "https://arxiv.org/abs/2612.47340"
+        "published": "2027-01-01T05:00:00+00:00",
+        "url": "https://arxiv.org/abs/2612.49308"
       }
     },
     "coverage": {
       "space": {
-        "current": 8,
+        "current": 7,
         "previous": 4
       },
       "ukraine": {
@@ -8401,14 +8401,12 @@
       }
     },
     "source_errors": [
-      "Google DeepMind",
-      "Anthropic – uutishaku",
-      "NVIDIA – uutishaku"
+      "NASASpaceflight"
     ]
   },
   "digest_attempt": {
     "day": "2027-01-02",
     "calls": 2,
-    "status": "TimeoutError"
+    "status": "ok"
   }
 }
